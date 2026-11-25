@@ -1,0 +1,1765 @@
+{
+  "league": "master-mega",
+  "records": [
+    {
+      "time": 1795540760.649,
+      "set_key": "agtnb2JhdHRsZWxvZ3I5CxIEVXNlciIcQlRleUI3RmtaR2FMa3BxMHNjM2RCVlhqZktlMgwLEgZCYXR0bGUYgICI-e7pjQoM",
+      "idx": 0,
+      "result": "L",
+      "rating": 2400,
+      "note": "",
+      "team": "zacian_crowned_sword:behemoth_blade,close_combat,metal_claw/ho_oh:brave_bird,incinerate,sacred_fire/gyarados_mega:aqua_tail,crunch,dragon_breath",
+      "oppo_team": "mewtwo_mega_x:dynamic_punch_plus,psycho_cut,psystrike,thunderbolt/zacian_crowned_sword:behemoth_blade,close_combat,metal_claw/?:"
+    },
+    {
+      "time": 1795540596.406,
+      "set_key": "agtnb2JhdHRsZWxvZ3I5CxIEVXNlciIcQlRleUI3RmtaR2FMa3BxMHNjM2RCVlhqZktlMgwLEgZCYXR0bGUYgICIheW4nAoM",
+      "idx": 0,
+      "result": "L",
+      "rating": 2300,
+      "note": "",
+      "team": "zacian_crowned_sword:behemoth_blade,close_combat,metal_claw/ho_oh:brave_bird,incinerate,sacred_fire/gyarados_mega:aqua_tail,crunch,dragon_breath",
+      "oppo_team": "dialga_origin:dragon_breath,iron_head,roar_of_time/reshiram:draco_meteor,dragon_breath,fusion_flare/groudon_primal:dragon_tail,fire_punch,precipice_blades"
+    },
+    {
+      "time": 1795540305.856,
+      "set_key": "agtnb2JhdHRsZWxvZ3I5CxIEVXNlciIcQlRleUI3RmtaR2FMa3BxMHNjM2RCVlhqZktlMgwLEgZCYXR0bGUYgICI-cibgQoM",
+      "idx": 0,
+      "result": "W",
+      "rating": 2300,
+      "note": "",
+      "team": "zacian_crowned_sword:behemoth_blade,close_combat,metal_claw/ho_oh:brave_bird,incinerate,sacred_fire/gyarados_mega:aqua_tail,crunch,dragon_breath",
+      "oppo_team": "palkia_origin:aqua_tail,dragon_tail/melmetal:double_iron_bash,dynamic_punch,thunder_shock/gyarados_mega:aqua_tail,crunch,dragon_breath"
+    },
+    {
+      "time": 1795540069.626,
+      "set_key": "agtnb2JhdHRsZWxvZ3I5CxIEVXNlciIcQlRleUI3RmtaR2FMa3BxMHNjM2RCVlhqZktlMgwLEgZCYXR0bGUYgICIxbPahwoM",
+      "idx": 0,
+      "result": "W",
+      "rating": 2300,
+      "note": "",
+      "team": "zacian_crowned_sword:behemoth_blade,close_combat,metal_claw/ho_oh:brave_bird,incinerate,sacred_fire/gyarados_mega:aqua_tail,crunch,dragon_breath",
+      "oppo_team": "garchomp_mega:earth_power,mud_shot,twister/lugia:aeroblast,dragon_tail,earth_power/dialga_origin:dragon_breath,iron_head,roar_of_time"
+    },
+    {
+      "time": 1795539822.432,
+      "set_key": "agtnb2JhdHRsZWxvZ3I5CxIEVXNlciIcQlRleUI3RmtaR2FMa3BxMHNjM2RCVlhqZktlMgwLEgZCYXR0bGUYgICIhZbn0AoM",
+      "idx": 0,
+      "result": "L",
+      "rating": 2300,
+      "note": "",
+      "team": "zacian_crowned_sword:behemoth_blade,close_combat,metal_claw/ho_oh:brave_bird,incinerate,sacred_fire/gyarados_mega:aqua_tail,crunch,dragon_breath",
+      "oppo_team": "palkia_origin:dragon_breath,fire_blast/xerneas:close_combat,geomancy,moonblast/mewtwo_mega_y:future_sight_plus,psycho_cut,psystrike,thunderbolt"
+    },
+    {
+      "time": 1795527153.347,
+      "set_key": "agtnb2JhdHRsZWxvZ3I5CxIEVXNlciIcWkFOSVpIeTNtZVZQYmNZbmU0VEF6ekdCOU4wMgwLEgZCYXR0bGUYgICIxdjmlAoM",
+      "idx": 0,
+      "result": "",
+      "rating": 3500,
+      "note": "",
+      "team": "melmetal:double_iron_bash,dynamic_punch,thunder_shock/?:/?:",
+      "oppo_team": "bewear:low_kick,stomp,super_power/?:/?:"
+    },
+    {
+      "time": 1795527021.154,
+      "set_key": "agtnb2JhdHRsZWxvZ3I5CxIEVXNlciIcWkFOSVpIeTNtZVZQYmNZbmU0VEF6ekdCOU4wMgwLEgZCYXR0bGUYgICI2c2uhgoM",
+      "idx": 0,
+      "result": "",
+      "rating": 3500,
+      "note": "",
+      "team": "melmetal:double_iron_bash,dynamic_punch,thunder_shock/?:/?:",
+      "oppo_team": "hydreigon:brutal_swing,dragon_breath,fly/?:/?:"
+    },
+    {
+      "time": 1795527011.373,
+      "set_key": "agtnb2JhdHRsZWxvZ3I5CxIEVXNlciIcWkFOSVpIeTNtZVZQYmNZbmU0VEF6ekdCOU4wMgwLEgZCYXR0bGUYgICI-ZLohwoM",
+      "idx": 0,
+      "result": "",
+      "rating": 3500,
+      "note": "",
+      "team": "melmetal:double_iron_bash,dynamic_punch,thunder_shock/?:/?:",
+      "oppo_team": "melmetal:double_iron_bash,dynamic_punch,thunder_shock/?:/?:"
+    },
+    {
+      "time": 1795526986.063,
+      "set_key": "agtnb2JhdHRsZWxvZ3I5CxIEVXNlciIcWkFOSVpIeTNtZVZQYmNZbmU0VEF6ekdCOU4wMgwLEgZCYXR0bGUYgICIhaXzlAoM",
+      "idx": 0,
+      "result": "",
+      "rating": 3500,
+      "note": "",
+      "team": "melmetal:double_iron_bash,dynamic_punch,thunder_shock/?:/?:",
+      "oppo_team": "melmetal:double_iron_bash,dynamic_punch,thunder_shock/?:/?:"
+    },
+    {
+      "time": 1795522908.582,
+      "set_key": "agtnb2JhdHRsZWxvZ3I5CxIEVXNlciIcdVNDRTZWeHlHUmdGaElhODM1TEFuMkxMNXg0MgwLEgZCYXR0bGUYgICI2dyQwAoM",
+      "idx": 0,
+      "result": "L",
+      "rating": 2900,
+      "note": "",
+      "team": "mewtwo_mega_y:future_sight_plus,psycho_cut,psystrike,thunderbolt/dialga:draco_meteor,dragon_breath,iron_head/zacian_crowned_sword:behemoth_blade,close_combat,metal_claw",
+      "oppo_team": "xerneas:close_combat,geomancy,moonblast/mewtwo_mega_x:dynamic_punch_plus,psycho_cut,psystrike,thunderbolt/garchomp_mega:dragon_tail,earth_power,twister"
+    },
+    {
+      "time": 1795522908.582,
+      "set_key": "agtnb2JhdHRsZWxvZ3I5CxIEVXNlciIcdVNDRTZWeHlHUmdGaElhODM1TEFuMkxMNXg0MgwLEgZCYXR0bGUYgICI2dyQwAoM",
+      "idx": 1,
+      "result": "",
+      "rating": 2900,
+      "note": "",
+      "team": "mewtwo_mega_y:future_sight_plus,psycho_cut,psystrike,thunderbolt/dialga:draco_meteor,dragon_breath,iron_head/zacian_crowned_sword:behemoth_blade,close_combat,metal_claw",
+      "oppo_team": "palkia_origin:aqua_tail,dragon_breath,spacial_rend/mewtwo_mega_x:dynamic_punch_plus,psycho_cut,psystrike,thunderbolt/?:"
+    },
+    {
+      "time": 1795522908.582,
+      "set_key": "agtnb2JhdHRsZWxvZ3I5CxIEVXNlciIcdVNDRTZWeHlHUmdGaElhODM1TEFuMkxMNXg0MgwLEgZCYXR0bGUYgICI2dyQwAoM",
+      "idx": 2,
+      "result": "W",
+      "rating": 2900,
+      "note": "",
+      "team": "mewtwo_mega_y:future_sight_plus,psycho_cut,psystrike,thunderbolt/dialga:draco_meteor,dragon_breath,iron_head/zacian_crowned_sword:behemoth_blade,close_combat,metal_claw",
+      "oppo_team": "keldeo_resolute:aqua_jet,low_kick,secret_sword/lugia:aeroblast,dragon_tail,earth_power/mewtwo_mega_y:future_sight_plus,psycho_cut,psystrike,thunderbolt"
+    },
+    {
+      "time": 1795520748.753,
+      "set_key": "agtnb2JhdHRsZWxvZ3I5CxIEVXNlciIcdVNDRTZWeHlHUmdGaElhODM1TEFuMkxMNXg0MgwLEgZCYXR0bGUYgICI-e7EmAkM",
+      "idx": 0,
+      "result": "W",
+      "rating": 2900,
+      "note": "",
+      "team": "mewtwo_mega_y:future_sight_plus,psycho_cut,psystrike,thunderbolt/dialga:draco_meteor,dragon_breath,iron_head/zacian_crowned_sword:behemoth_blade,close_combat,metal_claw",
+      "oppo_team": "dialga_origin:dragon_breath,iron_head,roar_of_time/necrozma_dusk_mane:dark_pulse,shadow_claw,sunsteel_strike/groudon_primal:dragon_tail,fire_punch,precipice_blades"
+    },
+    {
+      "time": 1795520569.47,
+      "set_key": "agtnb2JhdHRsZWxvZ3I5CxIEVXNlciIcdVNDRTZWeHlHUmdGaElhODM1TEFuMkxMNXg0MgwLEgZCYXR0bGUYgICI2c2ymwoM",
+      "idx": 0,
+      "result": "W",
+      "rating": 2900,
+      "note": "",
+      "team": "mewtwo_mega_y:future_sight_plus,psycho_cut,psystrike,thunderbolt/dialga:draco_meteor,dragon_breath,iron_head/zacian_crowned_sword:behemoth_blade,close_combat,metal_claw",
+      "oppo_team": "garchomp_mega:mud_shot/yveltal:dark_pulse,oblivion_wing,sucker_punch/zekrom:dragon_breath,fusion_bolt,outrage"
+    },
+    {
+      "time": 1795519673.655,
+      "set_key": "agtnb2JhdHRsZWxvZ3I5CxIEVXNlciIcQlRleUI3RmtaR2FMa3BxMHNjM2RCVlhqZktlMgwLEgZCYXR0bGUYgICIhczixwkM",
+      "idx": 0,
+      "result": "W",
+      "rating": 2300,
+      "note": "",
+      "team": "zacian_crowned_sword:behemoth_blade,close_combat,metal_claw/ho_oh:brave_bird,incinerate,sacred_fire/gyarados_mega:aqua_tail,crunch,dragon_breath",
+      "oppo_team": "mewtwo_mega_y:future_sight_plus,psycho_cut,psystrike,thunderbolt/zekrom:dragon_breath,fusion_bolt,outrage/zacian_crowned_sword:behemoth_blade,close_combat,metal_claw"
+    },
+    {
+      "time": 1795519295.071,
+      "set_key": "agtnb2JhdHRsZWxvZ3I5CxIEVXNlciIcQlRleUI3RmtaR2FMa3BxMHNjM2RCVlhqZktlMgwLEgZCYXR0bGUYgICIxfGRiQkM",
+      "idx": 0,
+      "result": "W",
+      "rating": 2300,
+      "note": "",
+      "team": "zacian_crowned_sword:behemoth_blade,close_combat,metal_claw/ho_oh:brave_bird,incinerate,sacred_fire/gyarados_mega:aqua_tail,crunch,dragon_breath",
+      "oppo_team": "kyurem_white:dragon_breath,fusion_flare,ice_burn/zacian_crowned_sword:behemoth_blade,close_combat,metal_claw/kyogre_primal:avalanche,thunder,waterfall"
+    },
+    {
+      "time": 1795509795.895,
+      "set_key": "agtnb2JhdHRsZWxvZ3I5CxIEVXNlciIcZWxOSWxicnNNQU5oNWVMTEF1TTNCWGpiZUpBMwwLEgZCYXR0bGUYgICI-a61gQsM",
+      "idx": 0,
+      "result": "L",
+      "rating": 3000,
+      "note": "",
+      "team": "yveltal:focus_blast,oblivion_wing,sucker_punch/necrozma_dusk_mane:dark_pulse,shadow_claw,sunsteel_strike/mewtwo_mega_x:counter,dynamic_punch_plus,psystrike,thunderbolt",
+      "oppo_team": "kyogre_primal:avalanche,thunder,waterfall/kyurem_white:dragon_breath,fusion_flare,ice_burn/zacian_crowned_sword:behemoth_blade,close_combat,metal_claw"
+    },
+    {
+      "time": 1795509795.895,
+      "set_key": "agtnb2JhdHRsZWxvZ3I5CxIEVXNlciIcZWxOSWxicnNNQU5oNWVMTEF1TTNCWGpiZUpBMwwLEgZCYXR0bGUYgICI-a61gQsM",
+      "idx": 1,
+      "result": "W",
+      "rating": 3000,
+      "note": "",
+      "team": "yveltal:focus_blast,oblivion_wing,sucker_punch/necrozma_dusk_mane:dark_pulse,shadow_claw,sunsteel_strike/mewtwo_mega_x:counter,dynamic_punch_plus,psystrike,thunderbolt",
+      "oppo_team": "mewtwo_mega_x:counter/kingambit:iron_head,kowtow_cleave,low_kick/zacian_crowned_sword:behemoth_blade,close_combat,metal_claw"
+    },
+    {
+      "time": 1795509795.895,
+      "set_key": "agtnb2JhdHRsZWxvZ3I5CxIEVXNlciIcZWxOSWxicnNNQU5oNWVMTEF1TTNCWGpiZUpBMwwLEgZCYXR0bGUYgICI-a61gQsM",
+      "idx": 2,
+      "result": "W",
+      "rating": 3000,
+      "note": "",
+      "team": "yveltal:focus_blast,oblivion_wing,sucker_punch/necrozma_dusk_mane:dark_pulse,shadow_claw,sunsteel_strike/mewtwo_mega_x:counter,dynamic_punch_plus,psystrike,thunderbolt",
+      "oppo_team": "lugia:aeroblast,dragon_tail,earth_power/kingambit:iron_head,kowtow_cleave,low_kick/mewtwo_mega_x:counter"
+    },
+    {
+      "time": 1795509795.895,
+      "set_key": "agtnb2JhdHRsZWxvZ3I5CxIEVXNlciIcZWxOSWxicnNNQU5oNWVMTEF1TTNCWGpiZUpBMwwLEgZCYXR0bGUYgICI-a61gQsM",
+      "idx": 3,
+      "result": "W",
+      "rating": 3000,
+      "note": "",
+      "team": "yveltal:focus_blast,oblivion_wing,sucker_punch/necrozma_dusk_mane:dark_pulse,shadow_claw,sunsteel_strike/mewtwo_mega_x:counter,dynamic_punch_plus,psystrike,thunderbolt",
+      "oppo_team": "necrozma_dusk_mane:dark_pulse,shadow_claw,sunsteel_strike/dialga:draco_meteor,dragon_breath,iron_head/mewtwo_mega_y:future_sight_plus,psycho_cut,psystrike,thunderbolt"
+    },
+    {
+      "time": 1795509795.895,
+      "set_key": "agtnb2JhdHRsZWxvZ3I5CxIEVXNlciIcZWxOSWxicnNNQU5oNWVMTEF1TTNCWGpiZUpBMwwLEgZCYXR0bGUYgICI-a61gQsM",
+      "idx": 4,
+      "result": "W",
+      "rating": 3000,
+      "note": "",
+      "team": "yveltal:focus_blast,oblivion_wing,sucker_punch/necrozma_dusk_mane:dark_pulse,shadow_claw,sunsteel_strike/mewtwo_mega_x:counter,dynamic_punch_plus,psystrike,thunderbolt",
+      "oppo_team": "kyogre_primal:avalanche,thunder,waterfall/zacian_crowned_sword:behemoth_blade,close_combat,metal_claw/kyurem_white:dragon_breath,fusion_flare,ice_burn"
+    },
+    {
+      "time": 1795509795.895,
+      "set_key": "agtnb2JhdHRsZWxvZ3I5CxIEVXNlciIcZWxOSWxicnNNQU5oNWVMTEF1TTNCWGpiZUpBMwwLEgZCYXR0bGUYgICI-a61gQsM",
+      "idx": 5,
+      "result": "W",
+      "rating": 3000,
+      "note": "",
+      "team": "yveltal:focus_blast,oblivion_wing,sucker_punch/necrozma_dusk_mane:dark_pulse,shadow_claw,sunsteel_strike/mewtwo_mega_x:counter,dynamic_punch_plus,psystrike,thunderbolt",
+      "oppo_team": "dialga_origin:dragon_breath,iron_head,roar_of_time/groudon_primal:mud_shot/zekrom:dragon_breath,fusion_bolt,outrage"
+    },
+    {
+      "time": 1795509795.895,
+      "set_key": "agtnb2JhdHRsZWxvZ3I5CxIEVXNlciIcZWxOSWxicnNNQU5oNWVMTEF1TTNCWGpiZUpBMwwLEgZCYXR0bGUYgICI-a61gQsM",
+      "idx": 6,
+      "result": "W",
+      "rating": 3000,
+      "note": "",
+      "team": "yveltal:focus_blast,oblivion_wing,sucker_punch/necrozma_dusk_mane:dark_pulse,shadow_claw,sunsteel_strike/mewtwo_mega_x:counter,dynamic_punch_plus,psystrike,thunderbolt",
+      "oppo_team": "zekrom:dragon_breath,fusion_bolt,outrage/lunala:moonblast,shadow_ball,shadow_claw/gyarados_mega:aqua_tail,crunch,dragon_breath"
+    },
+    {
+      "time": 1795509795.895,
+      "set_key": "agtnb2JhdHRsZWxvZ3I5CxIEVXNlciIcZWxOSWxicnNNQU5oNWVMTEF1TTNCWGpiZUpBMwwLEgZCYXR0bGUYgICI-a61gQsM",
+      "idx": 7,
+      "result": "W",
+      "rating": 3000,
+      "note": "",
+      "team": "yveltal:focus_blast,oblivion_wing,sucker_punch/necrozma_dusk_mane:dark_pulse,shadow_claw,sunsteel_strike/mewtwo_mega_x:counter,dynamic_punch_plus,psystrike,thunderbolt",
+      "oppo_team": "dialga_origin:dragon_breath,iron_head,roar_of_time/ho_oh:brave_bird,incinerate,sacred_fire/kyogre_primal:avalanche,thunder,waterfall"
+    },
+    {
+      "time": 1795509795.895,
+      "set_key": "agtnb2JhdHRsZWxvZ3I5CxIEVXNlciIcZWxOSWxicnNNQU5oNWVMTEF1TTNCWGpiZUpBMwwLEgZCYXR0bGUYgICI-a61gQsM",
+      "idx": 8,
+      "result": "L",
+      "rating": 3000,
+      "note": "",
+      "team": "yveltal:focus_blast,oblivion_wing,sucker_punch/necrozma_dusk_mane:dark_pulse,shadow_claw,sunsteel_strike/mewtwo_mega_x:counter,dynamic_punch_plus,psystrike,thunderbolt",
+      "oppo_team": "zacian_crowned_sword:behemoth_blade,close_combat,metal_claw/yveltal:dark_pulse,oblivion_wing,sucker_punch/gyarados_mega:aqua_tail,crunch,dragon_breath"
+    },
+    {
+      "time": 1795509795.895,
+      "set_key": "agtnb2JhdHRsZWxvZ3I5CxIEVXNlciIcZWxOSWxicnNNQU5oNWVMTEF1TTNCWGpiZUpBMwwLEgZCYXR0bGUYgICI-a61gQsM",
+      "idx": 9,
+      "result": "W",
+      "rating": 3000,
+      "note": "",
+      "team": "yveltal:focus_blast,oblivion_wing,sucker_punch/necrozma_dusk_mane:dark_pulse,shadow_claw,sunsteel_strike/mewtwo_mega_x:counter,dynamic_punch_plus,psystrike,thunderbolt",
+      "oppo_team": "gyarados_mega:aqua_tail,crunch,dragon_breath/metagross_mega:earthquake,meteor_mash,shadow_claw/keldeo_resolute:aqua_jet,low_kick,secret_sword"
+    },
+    {
+      "time": 1795509795.895,
+      "set_key": "agtnb2JhdHRsZWxvZ3I5CxIEVXNlciIcZWxOSWxicnNNQU5oNWVMTEF1TTNCWGpiZUpBMwwLEgZCYXR0bGUYgICI-a61gQsM",
+      "idx": 10,
+      "result": "W",
+      "rating": 3000,
+      "note": "",
+      "team": "yveltal:focus_blast,oblivion_wing,sucker_punch/necrozma_dusk_mane:dark_pulse,shadow_claw,sunsteel_strike/mewtwo_mega_x:counter,dynamic_punch_plus,psystrike,thunderbolt",
+      "oppo_team": "mewtwo_mega_y:future_sight_plus,psycho_cut,psystrike,thunderbolt/palkia_origin:aqua_tail,dragon_breath,spacial_rend/zacian_crowned_sword:behemoth_blade,close_combat,metal_claw"
+    },
+    {
+      "time": 1795509795.895,
+      "set_key": "agtnb2JhdHRsZWxvZ3I5CxIEVXNlciIcZWxOSWxicnNNQU5oNWVMTEF1TTNCWGpiZUpBMwwLEgZCYXR0bGUYgICI-a61gQsM",
+      "idx": 11,
+      "result": "L",
+      "rating": 3000,
+      "note": "",
+      "team": "yveltal:focus_blast,oblivion_wing,sucker_punch/necrozma_dusk_mane:dark_pulse,shadow_claw,sunsteel_strike/mewtwo_mega_x:counter,dynamic_punch_plus,psystrike,thunderbolt",
+      "oppo_team": "zekrom:dragon_breath,fusion_bolt,outrage/kyogre_primal:avalanche,thunder,waterfall/zacian_crowned_sword:behemoth_blade,close_combat,metal_claw"
+    },
+    {
+      "time": 1795501928.938,
+      "set_key": "agtnb2JhdHRsZWxvZ3I5CxIEVXNlciIcTGZWWlJyallqcWY0UjdxNThMWnBDMkNlZ2Z2MQwLEgZCYXR0bGUYgICIuYXKnAoM",
+      "idx": 0,
+      "result": "W",
+      "rating": 2700,
+      "note": "",
+      "team": "zacian_crowned_sword:behemoth_blade,close_combat,metal_claw/mewtwo_mega_y:future_sight_plus,psycho_cut,psystrike,thunderbolt/palkia_origin:aqua_tail,dragon_breath,spacial_rend",
+      "oppo_team": "dialga_origin:dragon_breath,iron_head,roar_of_time/reshiram:draco_meteor,dragon_breath,fusion_flare/groudon_primal:dragon_tail,fire_punch,precipice_blades"
+    },
+    {
+      "time": 1795501693.457,
+      "set_key": "agtnb2JhdHRsZWxvZ3I5CxIEVXNlciIcTGZWWlJyallqcWY0UjdxNThMWnBDMkNlZ2Z2MQwLEgZCYXR0bGUYgICIhaDohAoM",
+      "idx": 0,
+      "result": "L",
+      "rating": 2700,
+      "note": "",
+      "team": "zacian_crowned_sword:behemoth_blade,close_combat,metal_claw/mewtwo_mega_y:future_sight_plus,psycho_cut,psystrike,thunderbolt/palkia_origin:aqua_tail,dragon_breath,spacial_rend",
+      "oppo_team": "mewtwo_mega_x:dynamic_punch_plus,psycho_cut,psystrike,thunderbolt/reshiram:draco_meteor,dragon_breath,fusion_flare/kingambit:iron_head,kowtow_cleave,low_kick"
+    },
+    {
+      "time": 1795501453.477,
+      "set_key": "agtnb2JhdHRsZWxvZ3I5CxIEVXNlciIcTGZWWlJyallqcWY0UjdxNThMWnBDMkNlZ2Z2MQwLEgZCYXR0bGUYgICIuYb2jAoM",
+      "idx": 0,
+      "result": "L",
+      "rating": 2700,
+      "note": "",
+      "team": "zacian_crowned_sword:behemoth_blade,close_combat,metal_claw/mewtwo_mega_y:future_sight_plus,psycho_cut,psystrike,thunderbolt/palkia_origin:aqua_tail,dragon_breath,spacial_rend",
+      "oppo_team": "zacian_crowned_sword:behemoth_blade,close_combat,metal_claw/yveltal:dark_pulse,oblivion_wing,sucker_punch/kyogre_primal:avalanche,thunder,waterfall"
+    },
+    {
+      "time": 1795501262.612,
+      "set_key": "agtnb2JhdHRsZWxvZ3I5CxIEVXNlciIcTGZWWlJyallqcWY0UjdxNThMWnBDMkNlZ2Z2MQwLEgZCYXR0bGUYgICIxdOOjQoM",
+      "idx": 0,
+      "result": "L",
+      "rating": 2700,
+      "note": "",
+      "team": "zacian_crowned_sword:behemoth_blade,close_combat,metal_claw/mewtwo_mega_y:future_sight_plus,psycho_cut,psystrike,thunderbolt/palkia_origin:aqua_tail,dragon_breath,spacial_rend",
+      "oppo_team": "melmetal:double_iron_bash,dynamic_punch,thunder_shock/lugia:aeroblast,dragon_tail,earth_power/kyogre_primal:avalanche,thunder,waterfall"
+    },
+    {
+      "time": 1795501009.07,
+      "set_key": "agtnb2JhdHRsZWxvZ3I5CxIEVXNlciIcTGZWWlJyallqcWY0UjdxNThMWnBDMkNlZ2Z2MQwLEgZCYXR0bGUYgICIhYDxiwkM",
+      "idx": 0,
+      "result": "L",
+      "rating": 2700,
+      "note": "",
+      "team": "zacian_crowned_sword:behemoth_blade,close_combat,metal_claw/mewtwo_mega_y:future_sight_plus,psycho_cut,psystrike,thunderbolt/palkia_origin:aqua_tail,dragon_breath,spacial_rend",
+      "oppo_team": "zacian_crowned_sword:behemoth_blade,close_combat,metal_claw/palkia_origin:aqua_tail,dragon_breath,spacial_rend/kyogre:avalanche,origin_pulse,waterfall"
+    },
+    {
+      "time": 1795500789.262,
+      "set_key": "agtnb2JhdHRsZWxvZ3I5CxIEVXNlciIcTGZWWlJyallqcWY0UjdxNThMWnBDMkNlZ2Z2MQwLEgZCYXR0bGUYgICI-Yj3igoM",
+      "idx": 0,
+      "result": "L",
+      "rating": 2700,
+      "note": "",
+      "team": "zacian_crowned_sword:behemoth_blade,close_combat,metal_claw/mewtwo_mega_y:future_sight_plus,psycho_cut,psystrike,thunderbolt/palkia_origin:aqua_tail,dragon_breath,spacial_rend",
+      "oppo_team": "zacian_crowned_sword:behemoth_blade,close_combat,metal_claw/palkia_origin:aqua_tail,dragon_breath,spacial_rend/gyarados_mega:aqua_tail,crunch,dragon_breath"
+    },
+    {
+      "time": 1795500586.421,
+      "set_key": "agtnb2JhdHRsZWxvZ3I5CxIEVXNlciIcTGZWWlJyallqcWY0UjdxNThMWnBDMkNlZ2Z2MQwLEgZCYXR0bGUYgICIhbaiiwoM",
+      "idx": 0,
+      "result": "W",
+      "rating": 2700,
+      "note": "",
+      "team": "zacian_crowned_sword:behemoth_blade,close_combat,metal_claw/mewtwo_mega_y:future_sight_plus,psycho_cut,psystrike,thunderbolt/palkia_origin:aqua_tail,dragon_breath,spacial_rend",
+      "oppo_team": "garchomp_mega:dragon_tail,earth_power,twister/dialga_origin:dragon_breath,iron_head,roar_of_time/ho_oh:brave_bird,incinerate,sacred_fire"
+    },
+    {
+      "time": 1795500338.404,
+      "set_key": "agtnb2JhdHRsZWxvZ3I5CxIEVXNlciIcTGZWWlJyallqcWY0UjdxNThMWnBDMkNlZ2Z2MQwLEgZCYXR0bGUYgICI-e6ShQoM",
+      "idx": 0,
+      "result": "W",
+      "rating": 2700,
+      "note": "",
+      "team": "zacian_crowned_sword:behemoth_blade,close_combat,metal_claw/mewtwo_mega_y:future_sight_plus,psycho_cut,psystrike,thunderbolt/palkia_origin:aqua_tail,dragon_breath,spacial_rend",
+      "oppo_team": "dialga_origin:dragon_breath,iron_head,roar_of_time/keldeo_resolute:aqua_jet,low_kick,secret_sword/mewtwo_mega_y:future_sight_plus,psycho_cut,psystrike,thunderbolt"
+    },
+    {
+      "time": 1795500159.069,
+      "set_key": "agtnb2JhdHRsZWxvZ3I5CxIEVXNlciIcTGZWWlJyallqcWY0UjdxNThMWnBDMkNlZ2Z2MQwLEgZCYXR0bGUYgICIuZTajgoM",
+      "idx": 0,
+      "result": "W",
+      "rating": 2700,
+      "note": "",
+      "team": "zacian_crowned_sword:behemoth_blade,close_combat,metal_claw/mewtwo_mega_y:future_sight_plus,psycho_cut,psystrike,thunderbolt/palkia_origin:aqua_tail,dragon_breath,spacial_rend",
+      "oppo_team": "xerneas:close_combat,geomancy,moonblast/zacian_crowned_sword:behemoth_blade,close_combat,metal_claw/chandelure_mega:energy_ball,flame_charge,incinerate,ominous_wind_plus"
+    },
+    {
+      "time": 1795499992.72,
+      "set_key": "agtnb2JhdHRsZWxvZ3I5CxIEVXNlciIcTGZWWlJyallqcWY0UjdxNThMWnBDMkNlZ2Z2MQwLEgZCYXR0bGUYgICIhYDYnAkM",
+      "idx": 0,
+      "result": "W",
+      "rating": 2700,
+      "note": "",
+      "team": "zacian_crowned_sword:behemoth_blade,close_combat,metal_claw/mewtwo_mega_y:future_sight_plus,psycho_cut,psystrike,thunderbolt/palkia_origin:aqua_tail,dragon_breath,spacial_rend",
+      "oppo_team": "delphox_mega:blast_burn,mystical_fire_plus,psyshock,scratch/eternatus:dragon_tail,dynamax_cannon,flamethrower/palkia_origin:aqua_tail,dragon_breath,spacial_rend"
+    },
+    {
+      "time": 1795497418.913,
+      "set_key": "agtnb2JhdHRsZWxvZ3I5CxIEVXNlciIcWXgyZmdkVzlSeWdSbzhwMmZDVDFmVnE2TnB2MgwLEgZCYXR0bGUYgICIhcDegAoM",
+      "idx": 0,
+      "result": "L",
+      "rating": 0,
+      "note": "",
+      "team": "yveltal:dark_pulse,oblivion_wing,sucker_punch/solgaleo:fire_spin,iron_head,psychic_fangs/greninja_mega:brutal_swing,hydro_cannon,surf_plus,water_shuriken",
+      "oppo_team": "raikou:aura_sphere,thunder_shock,wild_charge/ho_oh_shadow:brave_bird,incinerate,sacred_fire/rayquaza_mega:breaking_swipe,dragon_ascent,dragon_tail"
+    },
+    {
+      "time": 1795496515.665,
+      "set_key": "agtnb2JhdHRsZWxvZ3I5CxIEVXNlciIcWXgyZmdkVzlSeWdSbzhwMmZDVDFmVnE2TnB2MgwLEgZCYXR0bGUYgICIxfHrhQoM",
+      "idx": 0,
+      "result": "L",
+      "rating": 0,
+      "note": "",
+      "team": "palkia_origin:aqua_tail,dragon_breath,spacial_rend/heatran:fire_spin,magma_storm,stone_edge/greninja_mega:brutal_swing,hydro_cannon,surf_plus,water_shuriken",
+      "oppo_team": "xerneas:close_combat,geomancy,moonblast/gyarados_mega:aqua_tail,crunch,dragon_breath/?:"
+    },
+    {
+      "time": 1795496309.771,
+      "set_key": "agtnb2JhdHRsZWxvZ3I5CxIEVXNlciIcWXgyZmdkVzlSeWdSbzhwMmZDVDFmVnE2TnB2MgwLEgZCYXR0bGUYgICI2b7nzwgM",
+      "idx": 0,
+      "result": "L",
+      "rating": 0,
+      "note": "",
+      "team": "palkia_origin:aqua_tail,dragon_breath,spacial_rend/heatran:fire_spin,magma_storm,stone_edge/greninja_mega:brutal_swing,hydro_cannon,surf_plus,water_shuriken",
+      "oppo_team": "melmetal:double_iron_bash,dynamic_punch,thunder_shock/kyogre_primal:avalanche,thunder,waterfall/garchomp:dragon_tail,earth_power,twister"
+    },
+    {
+      "time": 1795468599.434,
+      "set_key": "agtnb2JhdHRsZWxvZ3I5CxIEVXNlciIcZWxOSWxicnNNQU5oNWVMTEF1TTNCWGpiZUpBMwwLEgZCYXR0bGUYgICIxZi0lwoM",
+      "idx": 0,
+      "result": "W",
+      "rating": 3000,
+      "note": "",
+      "team": "gyarados_mega:aqua_tail,crunch,dragon_breath/lunala:moonblast,shadow_ball,shadow_claw/zacian_crowned_sword:behemoth_blade,close_combat,metal_claw",
+      "oppo_team": "mewtwo_mega_y:future_sight_plus,psycho_cut,psystrike,thunderbolt/zekrom:dragon_breath,fusion_bolt,outrage/kingambit:iron_head,kowtow_cleave,low_kick"
+    },
+    {
+      "time": 1795468599.434,
+      "set_key": "agtnb2JhdHRsZWxvZ3I5CxIEVXNlciIcZWxOSWxicnNNQU5oNWVMTEF1TTNCWGpiZUpBMwwLEgZCYXR0bGUYgICIxZi0lwoM",
+      "idx": 1,
+      "result": "L",
+      "rating": 3000,
+      "note": "",
+      "team": "gyarados_mega:aqua_tail,crunch,dragon_breath/lunala:moonblast,shadow_ball,shadow_claw/zacian_crowned_sword:behemoth_blade,close_combat,metal_claw",
+      "oppo_team": "dialga_origin:dragon_breath,iron_head,roar_of_time/mewtwo_mega_x:counter/lunala:moonblast,shadow_ball,shadow_claw"
+    },
+    {
+      "time": 1795468599.434,
+      "set_key": "agtnb2JhdHRsZWxvZ3I5CxIEVXNlciIcZWxOSWxicnNNQU5oNWVMTEF1TTNCWGpiZUpBMwwLEgZCYXR0bGUYgICIxZi0lwoM",
+      "idx": 2,
+      "result": "L",
+      "rating": 3000,
+      "note": "",
+      "team": "gyarados_mega:aqua_tail,crunch,dragon_breath/lunala:moonblast,shadow_ball,shadow_claw/zacian_crowned_sword:behemoth_blade,close_combat,metal_claw",
+      "oppo_team": "kyogre_primal:avalanche,thunder,waterfall/dialga_origin:dragon_breath,iron_head,roar_of_time/zacian_crowned_sword:behemoth_blade,close_combat,metal_claw"
+    },
+    {
+      "time": 1795468599.434,
+      "set_key": "agtnb2JhdHRsZWxvZ3I5CxIEVXNlciIcZWxOSWxicnNNQU5oNWVMTEF1TTNCWGpiZUpBMwwLEgZCYXR0bGUYgICIxZi0lwoM",
+      "idx": 3,
+      "result": "L",
+      "rating": 3000,
+      "note": "",
+      "team": "gyarados_mega:aqua_tail,crunch,dragon_breath/lunala:moonblast,shadow_ball,shadow_claw/zacian_crowned_sword:behemoth_blade,close_combat,metal_claw",
+      "oppo_team": "mewtwo_mega_y:future_sight_plus,psycho_cut,psystrike,thunderbolt/reshiram:draco_meteor,dragon_breath,fusion_flare/kingambit:iron_head,kowtow_cleave,low_kick"
+    },
+    {
+      "time": 1795468599.434,
+      "set_key": "agtnb2JhdHRsZWxvZ3I5CxIEVXNlciIcZWxOSWxicnNNQU5oNWVMTEF1TTNCWGpiZUpBMwwLEgZCYXR0bGUYgICIxZi0lwoM",
+      "idx": 4,
+      "result": "W",
+      "rating": 3000,
+      "note": "",
+      "team": "gyarados_mega:aqua_tail,crunch,dragon_breath/lunala:moonblast,shadow_ball,shadow_claw/zacian_crowned_sword:behemoth_blade,close_combat,metal_claw",
+      "oppo_team": "necrozma_dusk_mane:dark_pulse,shadow_claw,sunsteel_strike/zekrom:dragon_breath,fusion_bolt,outrage/garchomp_mega:mud_shot"
+    },
+    {
+      "time": 1795468599.434,
+      "set_key": "agtnb2JhdHRsZWxvZ3I5CxIEVXNlciIcZWxOSWxicnNNQU5oNWVMTEF1TTNCWGpiZUpBMwwLEgZCYXR0bGUYgICIxZi0lwoM",
+      "idx": 5,
+      "result": "W",
+      "rating": 3000,
+      "note": "",
+      "team": "gyarados_mega:aqua_tail,crunch,dragon_breath/lunala:moonblast,shadow_ball,shadow_claw/zacian_crowned_sword:behemoth_blade,close_combat,metal_claw",
+      "oppo_team": "rayquaza_mega:breaking_swipe,dragon_ascent,dragon_tail/palkia_origin:aqua_tail,dragon_breath,spacial_rend/kyogre:avalanche,origin_pulse,waterfall"
+    },
+    {
+      "time": 1795468599.434,
+      "set_key": "agtnb2JhdHRsZWxvZ3I5CxIEVXNlciIcZWxOSWxicnNNQU5oNWVMTEF1TTNCWGpiZUpBMwwLEgZCYXR0bGUYgICIxZi0lwoM",
+      "idx": 6,
+      "result": "L",
+      "rating": 3000,
+      "note": "",
+      "team": "gyarados_mega:aqua_tail,crunch,dragon_breath/lunala:moonblast,shadow_ball,shadow_claw/zacian_crowned_sword:behemoth_blade,close_combat,metal_claw",
+      "oppo_team": "gyarados_mega:aqua_tail,crunch,dragon_breath/ho_oh:brave_bird,incinerate,sacred_fire/zacian_crowned_sword:behemoth_blade,close_combat,metal_claw"
+    },
+    {
+      "time": 1795468599.434,
+      "set_key": "agtnb2JhdHRsZWxvZ3I5CxIEVXNlciIcZWxOSWxicnNNQU5oNWVMTEF1TTNCWGpiZUpBMwwLEgZCYXR0bGUYgICIxZi0lwoM",
+      "idx": 7,
+      "result": "L",
+      "rating": 3000,
+      "note": "",
+      "team": "gyarados_mega:aqua_tail,crunch,dragon_breath/lunala:moonblast,shadow_ball,shadow_claw/zacian_crowned_sword:behemoth_blade,close_combat,metal_claw",
+      "oppo_team": "mewtwo_mega_x:counter/yveltal:dark_pulse,oblivion_wing,sucker_punch/?:"
+    },
+    {
+      "time": 1795468599.434,
+      "set_key": "agtnb2JhdHRsZWxvZ3I5CxIEVXNlciIcZWxOSWxicnNNQU5oNWVMTEF1TTNCWGpiZUpBMwwLEgZCYXR0bGUYgICIxZi0lwoM",
+      "idx": 8,
+      "result": "L",
+      "rating": 3000,
+      "note": "",
+      "team": "gyarados_mega:aqua_tail,crunch,dragon_breath/lunala:moonblast,shadow_ball,shadow_claw/zacian_crowned_sword:behemoth_blade,close_combat,metal_claw",
+      "oppo_team": "zacian_crowned_sword:behemoth_blade,close_combat,metal_claw/groudon_primal:dragon_tail,fire_punch,precipice_blades/kyurem_black:dragon_tail"
+    },
+    {
+      "time": 1795468599.255,
+      "set_key": "agtnb2JhdHRsZWxvZ3I5CxIEVXNlciIcZWxOSWxicnNNQU5oNWVMTEF1TTNCWGpiZUpBMwwLEgZCYXR0bGUYgICIufq6ngkM",
+      "idx": 0,
+      "result": "W",
+      "rating": 3000,
+      "note": "",
+      "team": "gyarados_mega:aqua_tail,crunch,dragon_breath/lunala:moonblast,shadow_ball,shadow_claw/zacian_crowned_sword:behemoth_blade,close_combat,metal_claw",
+      "oppo_team": "mewtwo_mega_y:future_sight_plus,psycho_cut,psystrike,thunderbolt/zekrom:dragon_breath,fusion_bolt,outrage/kingambit:iron_head,kowtow_cleave,low_kick"
+    },
+    {
+      "time": 1795468599.255,
+      "set_key": "agtnb2JhdHRsZWxvZ3I5CxIEVXNlciIcZWxOSWxicnNNQU5oNWVMTEF1TTNCWGpiZUpBMwwLEgZCYXR0bGUYgICIufq6ngkM",
+      "idx": 1,
+      "result": "L",
+      "rating": 3000,
+      "note": "",
+      "team": "gyarados_mega:aqua_tail,crunch,dragon_breath/lunala:moonblast,shadow_ball,shadow_claw/zacian_crowned_sword:behemoth_blade,close_combat,metal_claw",
+      "oppo_team": "dialga_origin:dragon_breath,iron_head,roar_of_time/mewtwo_mega_x:counter/lunala:moonblast,shadow_ball,shadow_claw"
+    },
+    {
+      "time": 1795468599.255,
+      "set_key": "agtnb2JhdHRsZWxvZ3I5CxIEVXNlciIcZWxOSWxicnNNQU5oNWVMTEF1TTNCWGpiZUpBMwwLEgZCYXR0bGUYgICIufq6ngkM",
+      "idx": 2,
+      "result": "L",
+      "rating": 3000,
+      "note": "",
+      "team": "gyarados_mega:aqua_tail,crunch,dragon_breath/lunala:moonblast,shadow_ball,shadow_claw/zacian_crowned_sword:behemoth_blade,close_combat,metal_claw",
+      "oppo_team": "kyogre_primal:avalanche,thunder,waterfall/dialga_origin:dragon_breath,iron_head,roar_of_time/zacian_crowned_sword:behemoth_blade,close_combat,metal_claw"
+    },
+    {
+      "time": 1795468599.255,
+      "set_key": "agtnb2JhdHRsZWxvZ3I5CxIEVXNlciIcZWxOSWxicnNNQU5oNWVMTEF1TTNCWGpiZUpBMwwLEgZCYXR0bGUYgICIufq6ngkM",
+      "idx": 3,
+      "result": "L",
+      "rating": 3000,
+      "note": "",
+      "team": "gyarados_mega:aqua_tail,crunch,dragon_breath/lunala:moonblast,shadow_ball,shadow_claw/zacian_crowned_sword:behemoth_blade,close_combat,metal_claw",
+      "oppo_team": "mewtwo_mega_y:future_sight_plus,psycho_cut,psystrike,thunderbolt/reshiram:draco_meteor,dragon_breath,fusion_flare/kingambit:iron_head,kowtow_cleave,low_kick"
+    },
+    {
+      "time": 1795468599.255,
+      "set_key": "agtnb2JhdHRsZWxvZ3I5CxIEVXNlciIcZWxOSWxicnNNQU5oNWVMTEF1TTNCWGpiZUpBMwwLEgZCYXR0bGUYgICIufq6ngkM",
+      "idx": 4,
+      "result": "W",
+      "rating": 3000,
+      "note": "",
+      "team": "gyarados_mega:aqua_tail,crunch,dragon_breath/lunala:moonblast,shadow_ball,shadow_claw/zacian_crowned_sword:behemoth_blade,close_combat,metal_claw",
+      "oppo_team": "necrozma_dusk_mane:dark_pulse,shadow_claw,sunsteel_strike/zekrom:dragon_breath,fusion_bolt,outrage/garchomp_mega:mud_shot"
+    },
+    {
+      "time": 1795468599.255,
+      "set_key": "agtnb2JhdHRsZWxvZ3I5CxIEVXNlciIcZWxOSWxicnNNQU5oNWVMTEF1TTNCWGpiZUpBMwwLEgZCYXR0bGUYgICIufq6ngkM",
+      "idx": 5,
+      "result": "W",
+      "rating": 3000,
+      "note": "",
+      "team": "gyarados_mega:aqua_tail,crunch,dragon_breath/lunala:moonblast,shadow_ball,shadow_claw/zacian_crowned_sword:behemoth_blade,close_combat,metal_claw",
+      "oppo_team": "rayquaza_mega:breaking_swipe,dragon_ascent,dragon_tail/palkia_origin:aqua_tail,dragon_breath,spacial_rend/kyogre:avalanche,origin_pulse,waterfall"
+    },
+    {
+      "time": 1795468599.255,
+      "set_key": "agtnb2JhdHRsZWxvZ3I5CxIEVXNlciIcZWxOSWxicnNNQU5oNWVMTEF1TTNCWGpiZUpBMwwLEgZCYXR0bGUYgICIufq6ngkM",
+      "idx": 6,
+      "result": "L",
+      "rating": 3000,
+      "note": "",
+      "team": "gyarados_mega:aqua_tail,crunch,dragon_breath/lunala:moonblast,shadow_ball,shadow_claw/zacian_crowned_sword:behemoth_blade,close_combat,metal_claw",
+      "oppo_team": "gyarados_mega:aqua_tail,crunch,dragon_breath/ho_oh:brave_bird,incinerate,sacred_fire/zacian_crowned_sword:behemoth_blade,close_combat,metal_claw"
+    },
+    {
+      "time": 1795468599.255,
+      "set_key": "agtnb2JhdHRsZWxvZ3I5CxIEVXNlciIcZWxOSWxicnNNQU5oNWVMTEF1TTNCWGpiZUpBMwwLEgZCYXR0bGUYgICIufq6ngkM",
+      "idx": 7,
+      "result": "L",
+      "rating": 3000,
+      "note": "",
+      "team": "gyarados_mega:aqua_tail,crunch,dragon_breath/lunala:moonblast,shadow_ball,shadow_claw/zacian_crowned_sword:behemoth_blade,close_combat,metal_claw",
+      "oppo_team": "mewtwo_mega_x:counter/yveltal:dark_pulse,oblivion_wing,sucker_punch/?:"
+    },
+    {
+      "time": 1795468599.255,
+      "set_key": "agtnb2JhdHRsZWxvZ3I5CxIEVXNlciIcZWxOSWxicnNNQU5oNWVMTEF1TTNCWGpiZUpBMwwLEgZCYXR0bGUYgICIufq6ngkM",
+      "idx": 8,
+      "result": "L",
+      "rating": 3000,
+      "note": "",
+      "team": "gyarados_mega:aqua_tail,crunch,dragon_breath/lunala:moonblast,shadow_ball,shadow_claw/zacian_crowned_sword:behemoth_blade,close_combat,metal_claw",
+      "oppo_team": "zacian_crowned_sword:behemoth_blade,close_combat,metal_claw/groudon_primal:dragon_tail,fire_punch,precipice_blades/kyurem_black:dragon_tail"
+    },
+    {
+      "time": 1795442353.12,
+      "set_key": "agtnb2JhdHRsZWxvZ3I5CxIEVXNlciIcR3hnSWJabExWclUxemVWSkp2WUJabGNVVjhOMgwLEgZCYXR0bGUYgICIhYCWkgoM",
+      "idx": 0,
+      "result": "L",
+      "rating": 0,
+      "note": "",
+      "team": "dragonite_mega:dragon_breath,outrage_plus,super_power,thunder_punch/necrozma_dusk_mane:dark_pulse,shadow_claw,sunsteel_strike/ho_oh:brave_bird,incinerate,sacred_fire",
+      "oppo_team": "mewtwo_mega_y:future_sight_plus,psycho_cut,psystrike,thunderbolt/zacian_crowned_sword:behemoth_blade,close_combat,metal_claw/palkia_origin:aqua_tail,dragon_breath,spacial_rend"
+    },
+    {
+      "time": 1795442132.443,
+      "set_key": "agtnb2JhdHRsZWxvZ3I5CxIEVXNlciIcR3hnSWJabExWclUxemVWSkp2WUJabGNVVjhOMgwLEgZCYXR0bGUYgICI-a6hnwkM",
+      "idx": 0,
+      "result": "W",
+      "rating": 0,
+      "note": "",
+      "team": "dragonite_mega:dragon_breath,outrage_plus,super_power,thunder_punch/necrozma_dusk_mane:dark_pulse,shadow_claw,sunsteel_strike/ho_oh:brave_bird,incinerate,sacred_fire",
+      "oppo_team": "mewtwo_mega_y:future_sight_plus,psycho_cut,psystrike,thunderbolt/eternatus:dragon_tail,dynamax_cannon,flamethrower/zacian_crowned_sword:behemoth_blade,close_combat,metal_claw"
+    },
+    {
+      "time": 1795438975.871,
+      "set_key": "agtnb2JhdHRsZWxvZ3I5CxIEVXNlciIcdVNDRTZWeHlHUmdGaElhODM1TEFuMkxMNXg0MgwLEgZCYXR0bGUYgICIufq6ngoM",
+      "idx": 0,
+      "result": "L",
+      "rating": 2900,
+      "note": "",
+      "team": "mewtwo_mega_y:future_sight_plus,psycho_cut,psystrike,thunderbolt/dialga:draco_meteor,dragon_breath,iron_head/zacian_crowned_sword:behemoth_blade,close_combat,metal_claw",
+      "oppo_team": "metagross_mega:fury_cutter/zekrom:dragon_breath,fusion_bolt,outrage/keldeo_resolute:aqua_jet,low_kick,secret_sword"
+    },
+    {
+      "time": 1795438669.607,
+      "set_key": "agtnb2JhdHRsZWxvZ3I5CxIEVXNlciIcdVNDRTZWeHlHUmdGaElhODM1TEFuMkxMNXg0MgwLEgZCYXR0bGUYgICI-YighAoM",
+      "idx": 0,
+      "result": "W",
+      "rating": 2900,
+      "note": "",
+      "team": "mewtwo_mega_y:future_sight_plus,psycho_cut,psystrike,thunderbolt/dialga:draco_meteor,dragon_breath,iron_head/zacian_crowned_sword:behemoth_blade,close_combat,metal_claw",
+      "oppo_team": "mewtwo_mega_x:counter/yveltal:dark_pulse,oblivion_wing,sucker_punch/zacian_crowned_sword:behemoth_blade,close_combat,metal_claw"
+    },
+    {
+      "time": 1795438669.607,
+      "set_key": "agtnb2JhdHRsZWxvZ3I5CxIEVXNlciIcdVNDRTZWeHlHUmdGaElhODM1TEFuMkxMNXg0MgwLEgZCYXR0bGUYgICI-YighAoM",
+      "idx": 1,
+      "result": "L",
+      "rating": 2900,
+      "note": "",
+      "team": "mewtwo_mega_y:future_sight_plus,psycho_cut,psystrike,thunderbolt/dialga:draco_meteor,dragon_breath,iron_head/zacian_crowned_sword:behemoth_blade,close_combat,metal_claw",
+      "oppo_team": "gyarados_mega:aqua_tail,crunch,dragon_breath/palkia_origin:aqua_tail,dragon_breath,spacial_rend/lunala:moonblast,shadow_ball,shadow_claw"
+    },
+    {
+      "time": 1795438241.659,
+      "set_key": "agtnb2JhdHRsZWxvZ3I5CxIEVXNlciIcdVNDRTZWeHlHUmdGaElhODM1TEFuMkxMNXg0MgwLEgZCYXR0bGUYgICI-d2UiQsM",
+      "idx": 0,
+      "result": "L",
+      "rating": 2900,
+      "note": "",
+      "team": "mewtwo_mega_y:future_sight_plus,psycho_cut,psystrike,thunderbolt/dialga:draco_meteor,dragon_breath,iron_head/zacian_crowned_sword:behemoth_blade,close_combat,metal_claw",
+      "oppo_team": "xerneas:close_combat,geomancy,moonblast/reshiram:draco_meteor,dragon_breath,fusion_flare/kyogre_primal:avalanche,thunder,waterfall"
+    },
+    {
+      "time": 1795438034.354,
+      "set_key": "agtnb2JhdHRsZWxvZ3I5CxIEVXNlciIcdVNDRTZWeHlHUmdGaElhODM1TEFuMkxMNXg0MgwLEgZCYXR0bGUYgICIhYCCgwoM",
+      "idx": 0,
+      "result": "W",
+      "rating": 2900,
+      "note": "",
+      "team": "mewtwo_mega_y:future_sight_plus,psycho_cut,psystrike,thunderbolt/dialga:draco_meteor,dragon_breath,iron_head/zacian_crowned_sword:behemoth_blade,close_combat,metal_claw",
+      "oppo_team": "garchomp_mega:mud_shot/dialga_origin:dragon_breath,iron_head,roar_of_time/zacian_crowned_sword:behemoth_blade,close_combat,metal_claw"
+    },
+    {
+      "time": 1795437816.098,
+      "set_key": "agtnb2JhdHRsZWxvZ3I5CxIEVXNlciIcdVNDRTZWeHlHUmdGaElhODM1TEFuMkxMNXg0MgwLEgZCYXR0bGUYgICI2ZzWxwsM",
+      "idx": 0,
+      "result": "W",
+      "rating": 2900,
+      "note": "",
+      "team": "mewtwo_mega_y:future_sight_plus,psycho_cut,psystrike,thunderbolt/dialga:draco_meteor,dragon_breath,iron_head/zacian_crowned_sword:behemoth_blade,close_combat,metal_claw",
+      "oppo_team": "mewtwo_mega_y:future_sight_plus,psycho_cut,psystrike,thunderbolt/dialga:draco_meteor,dragon_breath,iron_head/zekrom:dragon_breath,fusion_bolt,outrage"
+    },
+    {
+      "time": 1795437634.482,
+      "set_key": "agtnb2JhdHRsZWxvZ3I5CxIEVXNlciIcdVNDRTZWeHlHUmdGaElhODM1TEFuMkxMNXg0MgwLEgZCYXR0bGUYgICI-fC7mQoM",
+      "idx": 0,
+      "result": "W",
+      "rating": 2900,
+      "note": "",
+      "team": "mewtwo_mega_y:future_sight_plus,psycho_cut,psystrike,thunderbolt/dialga:draco_meteor,dragon_breath,iron_head/zacian_crowned_sword:behemoth_blade,close_combat,metal_claw",
+      "oppo_team": "kyogre_primal:avalanche,thunder,waterfall/lugia:aeroblast,dragon_tail,earth_power/eternatus:dragon_tail,dynamax_cannon,flamethrower"
+    },
+    {
+      "time": 1795437634.482,
+      "set_key": "agtnb2JhdHRsZWxvZ3I5CxIEVXNlciIcdVNDRTZWeHlHUmdGaElhODM1TEFuMkxMNXg0MgwLEgZCYXR0bGUYgICI-fC7mQoM",
+      "idx": 1,
+      "result": "W",
+      "rating": 2900,
+      "note": "",
+      "team": "mewtwo_mega_y:future_sight_plus,psycho_cut,psystrike,thunderbolt/dialga:draco_meteor,dragon_breath,iron_head/zacian_crowned_sword:behemoth_blade,close_combat,metal_claw",
+      "oppo_team": "gyarados_mega:aqua_tail,crunch,dragon_breath/landorus_therian:mud_shot,sandsear_storm,stone_edge/ho_oh:brave_bird,incinerate,sacred_fire"
+    },
+    {
+      "time": 1795437634.482,
+      "set_key": "agtnb2JhdHRsZWxvZ3I5CxIEVXNlciIcdVNDRTZWeHlHUmdGaElhODM1TEFuMkxMNXg0MgwLEgZCYXR0bGUYgICI-fC7mQoM",
+      "idx": 2,
+      "result": "W",
+      "rating": 2900,
+      "note": "",
+      "team": "mewtwo_mega_y:future_sight_plus,psycho_cut,psystrike,thunderbolt/dialga:draco_meteor,dragon_breath,iron_head/zacian_crowned_sword:behemoth_blade,close_combat,metal_claw",
+      "oppo_team": "mewtwo_mega_y:future_sight_plus,psycho_cut,psystrike,thunderbolt/zacian_crowned_sword:behemoth_blade,close_combat,metal_claw/dialga_origin:dragon_breath,iron_head,roar_of_time"
+    },
+    {
+      "time": 1795437023.741,
+      "set_key": "agtnb2JhdHRsZWxvZ3I5CxIEVXNlciIcdVNDRTZWeHlHUmdGaElhODM1TEFuMkxMNXg0MgwLEgZCYXR0bGUYgICIhYDYnAoM",
+      "idx": 0,
+      "result": "L",
+      "rating": 2900,
+      "note": "",
+      "team": "mewtwo_mega_y:future_sight_plus,psycho_cut,psystrike,thunderbolt/dialga:draco_meteor,dragon_breath,iron_head/zacian_crowned_sword:behemoth_blade,close_combat,metal_claw",
+      "oppo_team": "xerneas:close_combat,geomancy,moonblast/garchomp_mega:dragon_tail,earth_power,twister/zekrom:dragon_breath,fusion_bolt,outrage"
+    },
+    {
+      "time": 1795437023.741,
+      "set_key": "agtnb2JhdHRsZWxvZ3I5CxIEVXNlciIcdVNDRTZWeHlHUmdGaElhODM1TEFuMkxMNXg0MgwLEgZCYXR0bGUYgICIhYDYnAoM",
+      "idx": 1,
+      "result": "L",
+      "rating": 2900,
+      "note": "",
+      "team": "mewtwo_mega_y:future_sight_plus,psycho_cut,psystrike,thunderbolt/dialga:draco_meteor,dragon_breath,iron_head/zacian_crowned_sword:behemoth_blade,close_combat,metal_claw",
+      "oppo_team": "mewtwo_mega_x:dynamic_punch_plus,psycho_cut,psystrike,thunderbolt/yveltal:dark_pulse,oblivion_wing,sucker_punch/zacian_crowned_sword:behemoth_blade,close_combat,metal_claw"
+    },
+    {
+      "time": 1795436639.641,
+      "set_key": "agtnb2JhdHRsZWxvZ3I5CxIEVXNlciIcdVNDRTZWeHlHUmdGaElhODM1TEFuMkxMNXg0MgwLEgZCYXR0bGUYgICI-b-H3wkM",
+      "idx": 0,
+      "result": "W",
+      "rating": 2900,
+      "note": "",
+      "team": "mewtwo_mega_y:future_sight_plus,psycho_cut,psystrike,thunderbolt/dialga:draco_meteor,dragon_breath,iron_head/zacian_crowned_sword:behemoth_blade,close_combat,metal_claw",
+      "oppo_team": "mewtwo_mega_x:dynamic_punch_plus,psycho_cut,psystrike,thunderbolt/zacian_crowned_sword:behemoth_blade,close_combat,metal_claw/dialga_origin:dragon_breath,iron_head,roar_of_time"
+    },
+    {
+      "time": 1795436639.641,
+      "set_key": "agtnb2JhdHRsZWxvZ3I5CxIEVXNlciIcdVNDRTZWeHlHUmdGaElhODM1TEFuMkxMNXg0MgwLEgZCYXR0bGUYgICI-b-H3wkM",
+      "idx": 1,
+      "result": "W",
+      "rating": 2900,
+      "note": "",
+      "team": "mewtwo_mega_y:future_sight_plus,psycho_cut,psystrike,thunderbolt/dialga:draco_meteor,dragon_breath,iron_head/zacian_crowned_sword:behemoth_blade,close_combat,metal_claw",
+      "oppo_team": "dialga_origin:dragon_breath,iron_head,roar_of_time/metagross_mega:earthquake,meteor_mash,shadow_claw/?:"
+    },
+    {
+      "time": 1795436639.641,
+      "set_key": "agtnb2JhdHRsZWxvZ3I5CxIEVXNlciIcdVNDRTZWeHlHUmdGaElhODM1TEFuMkxMNXg0MgwLEgZCYXR0bGUYgICI-b-H3wkM",
+      "idx": 2,
+      "result": "L",
+      "rating": 2900,
+      "note": "",
+      "team": "mewtwo_mega_y:future_sight_plus,psycho_cut,psystrike,thunderbolt/dialga:draco_meteor,dragon_breath,iron_head/zacian_crowned_sword:behemoth_blade,close_combat,metal_claw",
+      "oppo_team": "zacian_crowned_sword:behemoth_blade,close_combat,metal_claw/reshiram:draco_meteor,dragon_breath,fusion_flare/kyogre_primal:avalanche,thunder,waterfall"
+    },
+    {
+      "time": 1795436639.641,
+      "set_key": "agtnb2JhdHRsZWxvZ3I5CxIEVXNlciIcdVNDRTZWeHlHUmdGaElhODM1TEFuMkxMNXg0MgwLEgZCYXR0bGUYgICI-b-H3wkM",
+      "idx": 3,
+      "result": "L",
+      "rating": 2900,
+      "note": "",
+      "team": "mewtwo_mega_y:future_sight_plus,psycho_cut,psystrike,thunderbolt/dialga:draco_meteor,dragon_breath,iron_head/zacian_crowned_sword:behemoth_blade,close_combat,metal_claw",
+      "oppo_team": "xerneas:close_combat,geomancy,moonblast/reshiram:draco_meteor,dragon_breath,fusion_flare/kyogre_primal:avalanche,thunder,waterfall"
+    },
+    {
+      "time": 1795435935.858,
+      "set_key": "agtnb2JhdHRsZWxvZ3I5CxIEVXNlciIcdVNDRTZWeHlHUmdGaElhODM1TEFuMkxMNXg0MgwLEgZCYXR0bGUYgICIxcqgigoM",
+      "idx": 0,
+      "result": "W",
+      "rating": 2900,
+      "note": "",
+      "team": "mewtwo_mega_y:future_sight_plus,psycho_cut,psystrike,thunderbolt/dialga:draco_meteor,dragon_breath,iron_head/zacian_crowned_sword:behemoth_blade,close_combat,metal_claw",
+      "oppo_team": "gyarados_mega:aqua_tail,crunch,dragon_breath/ho_oh:brave_bird,incinerate,sacred_fire/lunala:moonblast,shadow_ball,shadow_claw"
+    },
+    {
+      "time": 1795435689.519,
+      "set_key": "agtnb2JhdHRsZWxvZ3I5CxIEVXNlciIcdVNDRTZWeHlHUmdGaElhODM1TEFuMkxMNXg0MgwLEgZCYXR0bGUYgICI2Y2omQoM",
+      "idx": 0,
+      "result": "W",
+      "rating": 2900,
+      "note": "",
+      "team": "mewtwo_mega_y:future_sight_plus,psycho_cut,psystrike,thunderbolt/dialga:draco_meteor,dragon_breath,iron_head/zacian_crowned_sword:behemoth_blade,close_combat,metal_claw",
+      "oppo_team": "metagross_mega:earthquake,meteor_mash,shadow_claw/zekrom:dragon_breath,fusion_bolt,outrage/dialga_origin:dragon_breath,iron_head,roar_of_time"
+    },
+    {
+      "time": 1795435570.954,
+      "set_key": "agtnb2JhdHRsZWxvZ3I5CxIEVXNlciIcdVNDRTZWeHlHUmdGaElhODM1TEFuMkxMNXg0MgwLEgZCYXR0bGUYgICIhZbnkAkM",
+      "idx": 0,
+      "result": "W",
+      "rating": 2900,
+      "note": "",
+      "team": "mewtwo_mega_y:future_sight_plus,psycho_cut,psystrike,thunderbolt/dialga:draco_meteor,dragon_breath,iron_head/zacian_crowned_sword:behemoth_blade,close_combat,metal_claw",
+      "oppo_team": "groudon_primal:dragon_tail,fire_punch,precipice_blades/palkia_origin:aqua_tail,dragon_breath,spacial_rend/?:"
+    },
+    {
+      "time": 1795435570.954,
+      "set_key": "agtnb2JhdHRsZWxvZ3I5CxIEVXNlciIcdVNDRTZWeHlHUmdGaElhODM1TEFuMkxMNXg0MgwLEgZCYXR0bGUYgICIhZbnkAkM",
+      "idx": 1,
+      "result": "L",
+      "rating": 2900,
+      "note": "",
+      "team": "mewtwo_mega_y:future_sight_plus,psycho_cut,psystrike,thunderbolt/dialga:draco_meteor,dragon_breath,iron_head/zacian_crowned_sword:behemoth_blade,close_combat,metal_claw",
+      "oppo_team": "gyarados_mega:aqua_tail,crunch,dragon_breath/necrozma_dusk_mane:dark_pulse,shadow_claw,sunsteel_strike/xerneas:close_combat,geomancy,moonblast"
+    },
+    {
+      "time": 1795435570.954,
+      "set_key": "agtnb2JhdHRsZWxvZ3I5CxIEVXNlciIcdVNDRTZWeHlHUmdGaElhODM1TEFuMkxMNXg0MgwLEgZCYXR0bGUYgICIhZbnkAkM",
+      "idx": 2,
+      "result": "W",
+      "rating": 2900,
+      "note": "",
+      "team": "mewtwo_mega_y:future_sight_plus,psycho_cut,psystrike,thunderbolt/dialga:draco_meteor,dragon_breath,iron_head/zacian_crowned_sword:behemoth_blade,close_combat,metal_claw",
+      "oppo_team": "zacian_crowned_sword:behemoth_blade,close_combat,metal_claw/garchomp_mega:dragon_tail,earth_power,twister/lugia:aeroblast,dragon_tail,earth_power"
+    },
+    {
+      "time": 1795435570.954,
+      "set_key": "agtnb2JhdHRsZWxvZ3I5CxIEVXNlciIcdVNDRTZWeHlHUmdGaElhODM1TEFuMkxMNXg0MgwLEgZCYXR0bGUYgICIhZbnkAkM",
+      "idx": 3,
+      "result": "L",
+      "rating": 2900,
+      "note": "",
+      "team": "mewtwo_mega_y:future_sight_plus,psycho_cut,psystrike,thunderbolt/dialga:draco_meteor,dragon_breath,iron_head/zacian_crowned_sword:behemoth_blade,close_combat,metal_claw",
+      "oppo_team": "garchomp_mega:mud_shot/necrozma_dusk_mane:dark_pulse,shadow_claw,sunsteel_strike/xerneas:close_combat,geomancy,moonblast"
+    },
+    {
+      "time": 1795435570.954,
+      "set_key": "agtnb2JhdHRsZWxvZ3I5CxIEVXNlciIcdVNDRTZWeHlHUmdGaElhODM1TEFuMkxMNXg0MgwLEgZCYXR0bGUYgICIhZbnkAkM",
+      "idx": 4,
+      "result": "L",
+      "rating": 2900,
+      "note": "",
+      "team": "mewtwo_mega_y:future_sight_plus,psycho_cut,psystrike,thunderbolt/dialga:draco_meteor,dragon_breath,iron_head/zacian_crowned_sword:behemoth_blade,close_combat,metal_claw",
+      "oppo_team": "gyarados_mega:aqua_tail,crunch,dragon_breath/landorus_therian:mud_shot,sandsear_storm,stone_edge/ho_oh:brave_bird,incinerate,sacred_fire"
+    },
+    {
+      "time": 1795435570.954,
+      "set_key": "agtnb2JhdHRsZWxvZ3I5CxIEVXNlciIcdVNDRTZWeHlHUmdGaElhODM1TEFuMkxMNXg0MgwLEgZCYXR0bGUYgICIhZbnkAkM",
+      "idx": 5,
+      "result": "L",
+      "rating": 2900,
+      "note": "",
+      "team": "mewtwo_mega_y:future_sight_plus,psycho_cut,psystrike,thunderbolt/dialga:draco_meteor,dragon_breath,iron_head/zacian_crowned_sword:behemoth_blade,close_combat,metal_claw",
+      "oppo_team": "metagross_mega:earthquake,meteor_mash,shadow_claw/zacian_crowned_sword:behemoth_blade,close_combat,metal_claw/palkia_origin:aqua_tail,dragon_breath,spacial_rend"
+    },
+    {
+      "time": 1795435570.954,
+      "set_key": "agtnb2JhdHRsZWxvZ3I5CxIEVXNlciIcdVNDRTZWeHlHUmdGaElhODM1TEFuMkxMNXg0MgwLEgZCYXR0bGUYgICIhZbnkAkM",
+      "idx": 6,
+      "result": "L",
+      "rating": 2900,
+      "note": "",
+      "team": "mewtwo_mega_y:future_sight_plus,psycho_cut,psystrike,thunderbolt/dialga:draco_meteor,dragon_breath,iron_head/zacian_crowned_sword:behemoth_blade,close_combat,metal_claw",
+      "oppo_team": "garchomp_mega:dragon_tail,earth_power,twister/keldeo_resolute:aqua_jet,low_kick,secret_sword/zacian_crowned_sword:behemoth_blade,close_combat,metal_claw"
+    },
+    {
+      "time": 1795435570.954,
+      "set_key": "agtnb2JhdHRsZWxvZ3I5CxIEVXNlciIcdVNDRTZWeHlHUmdGaElhODM1TEFuMkxMNXg0MgwLEgZCYXR0bGUYgICIhZbnkAkM",
+      "idx": 7,
+      "result": "L",
+      "rating": 2900,
+      "note": "",
+      "team": "mewtwo_mega_y:future_sight_plus,psycho_cut,psystrike,thunderbolt/dialga:draco_meteor,dragon_breath,iron_head/zacian_crowned_sword:behemoth_blade,close_combat,metal_claw",
+      "oppo_team": "zacian_crowned_sword:behemoth_blade,close_combat,metal_claw/palkia_origin:aqua_tail,dragon_breath,spacial_rend/groudon_primal:dragon_tail,fire_punch,precipice_blades"
+    },
+    {
+      "time": 1795435570.954,
+      "set_key": "agtnb2JhdHRsZWxvZ3I5CxIEVXNlciIcdVNDRTZWeHlHUmdGaElhODM1TEFuMkxMNXg0MgwLEgZCYXR0bGUYgICIhZbnkAkM",
+      "idx": 8,
+      "result": "",
+      "rating": 2900,
+      "note": "",
+      "team": "mewtwo_mega_y:future_sight_plus,psycho_cut,psystrike,thunderbolt/dialga:draco_meteor,dragon_breath,iron_head/zacian_crowned_sword:behemoth_blade,close_combat,metal_claw",
+      "oppo_team": "zekrom:dragon_breath,fusion_bolt,outrage/mewtwo_mega_x:counter/dialga_origin:dragon_breath,iron_head,roar_of_time"
+    },
+    {
+      "time": 1795435570.954,
+      "set_key": "agtnb2JhdHRsZWxvZ3I5CxIEVXNlciIcdVNDRTZWeHlHUmdGaElhODM1TEFuMkxMNXg0MgwLEgZCYXR0bGUYgICIhZbnkAkM",
+      "idx": 9,
+      "result": "W",
+      "rating": 2900,
+      "note": "",
+      "team": "mewtwo_mega_y:future_sight_plus,psycho_cut,psystrike,thunderbolt/dialga:draco_meteor,dragon_breath,iron_head/zacian_crowned_sword:behemoth_blade,close_combat,metal_claw",
+      "oppo_team": "gyarados_mega:aqua_tail,crunch,dragon_breath/lunala:moonblast,shadow_ball,shadow_claw/ho_oh:brave_bird,incinerate,sacred_fire"
+    },
+    {
+      "time": 1795435570.954,
+      "set_key": "agtnb2JhdHRsZWxvZ3I5CxIEVXNlciIcdVNDRTZWeHlHUmdGaElhODM1TEFuMkxMNXg0MgwLEgZCYXR0bGUYgICIhZbnkAkM",
+      "idx": 10,
+      "result": "W",
+      "rating": 2900,
+      "note": "",
+      "team": "mewtwo_mega_y:future_sight_plus,psycho_cut,psystrike,thunderbolt/dialga:draco_meteor,dragon_breath,iron_head/zacian_crowned_sword:behemoth_blade,close_combat,metal_claw",
+      "oppo_team": "dialga_origin:dragon_breath,iron_head,roar_of_time/zekrom:dragon_breath,fusion_bolt,outrage/?:"
+    },
+    {
+      "time": 1795435570.954,
+      "set_key": "agtnb2JhdHRsZWxvZ3I5CxIEVXNlciIcdVNDRTZWeHlHUmdGaElhODM1TEFuMkxMNXg0MgwLEgZCYXR0bGUYgICIhZbnkAkM",
+      "idx": 11,
+      "result": "L",
+      "rating": 2900,
+      "note": "",
+      "team": "mewtwo_mega_y:future_sight_plus,psycho_cut,psystrike,thunderbolt/dialga:draco_meteor,dragon_breath,iron_head/zacian_crowned_sword:behemoth_blade,close_combat,metal_claw",
+      "oppo_team": "metagross_mega:fury_cutter/zekrom:dragon_breath,fusion_bolt,outrage/keldeo_resolute:aqua_jet,low_kick,secret_sword"
+    },
+    {
+      "time": 1795435570.954,
+      "set_key": "agtnb2JhdHRsZWxvZ3I5CxIEVXNlciIcdVNDRTZWeHlHUmdGaElhODM1TEFuMkxMNXg0MgwLEgZCYXR0bGUYgICIhZbnkAkM",
+      "idx": 12,
+      "result": "L",
+      "rating": 2900,
+      "note": "",
+      "team": "mewtwo_mega_y:future_sight_plus,psycho_cut,psystrike,thunderbolt/dialga:draco_meteor,dragon_breath,iron_head/zacian_crowned_sword:behemoth_blade,close_combat,metal_claw",
+      "oppo_team": "garchomp_mega:mud_shot/necrozma_dusk_mane:dark_pulse,shadow_claw,sunsteel_strike/xerneas:close_combat,geomancy,moonblast"
+    },
+    {
+      "time": 1795417826.492,
+      "set_key": "agtnb2JhdHRsZWxvZ3I5CxIEVXNlciIcR0RRbVJLVnNHc1JDdXNjT2xqejBzSVRHMmIzMgwLEgZCYXR0bGUYgICIhcXHnwkM",
+      "idx": 0,
+      "result": "W",
+      "rating": 2700,
+      "note": "",
+      "team": "eternatus:dragon_tail,dynamax_cannon,flamethrower/lunala:moonblast,shadow_ball,shadow_claw/kyogre_primal:avalanche,thunder,waterfall",
+      "oppo_team": "rayquaza_mega:breaking_swipe,dragon_ascent,dragon_tail/necrozma_dusk_mane:dark_pulse,shadow_claw,sunsteel_strike/ho_oh:brave_bird,incinerate,sacred_fire"
+    },
+    {
+      "time": 1795417826.492,
+      "set_key": "agtnb2JhdHRsZWxvZ3I5CxIEVXNlciIcR0RRbVJLVnNHc1JDdXNjT2xqejBzSVRHMmIzMgwLEgZCYXR0bGUYgICIhcXHnwkM",
+      "idx": 1,
+      "result": "W",
+      "rating": 2700,
+      "note": "",
+      "team": "eternatus:dragon_tail,dynamax_cannon,flamethrower/lunala:moonblast,shadow_ball,shadow_claw/kyogre_primal:avalanche,thunder,waterfall",
+      "oppo_team": "zygarde_complete:bulldoze,crunch,dragon_tail/kyogre_primal:avalanche,thunder,waterfall/?:"
+    },
+    {
+      "time": 1795416772.452,
+      "set_key": "agtnb2JhdHRsZWxvZ3I5CxIEVXNlciIcR0RRbVJLVnNHc1JDdXNjT2xqejBzSVRHMmIzMgwLEgZCYXR0bGUYgICIxej7mwoM",
+      "idx": 0,
+      "result": "",
+      "rating": 2700,
+      "note": "",
+      "team": "eternatus:dragon_tail,dynamax_cannon,flamethrower/lunala:moonblast,shadow_ball,shadow_claw/kyogre_primal:avalanche,thunder,waterfall",
+      "oppo_team": "eternatus:dragon_tail,dynamax_cannon,flamethrower/?:/?:"
+    },
+    {
+      "time": 1795416772.452,
+      "set_key": "agtnb2JhdHRsZWxvZ3I5CxIEVXNlciIcR0RRbVJLVnNHc1JDdXNjT2xqejBzSVRHMmIzMgwLEgZCYXR0bGUYgICIxej7mwoM",
+      "idx": 1,
+      "result": "W",
+      "rating": 2700,
+      "note": "",
+      "team": "eternatus:dragon_tail,dynamax_cannon,flamethrower/lunala:moonblast,shadow_ball,shadow_claw/kyogre_primal:avalanche,thunder,waterfall",
+      "oppo_team": "dialga:draco_meteor,dragon_breath,iron_head/ampharos_mega:dragon_pulse,thunder_punch,volt_switch/rhyperior:drill_run,mud_slap,rock_wrecker"
+    },
+    {
+      "time": 1795416575.937,
+      "set_key": "agtnb2JhdHRsZWxvZ3I5CxIEVXNlciIcR0RRbVJLVnNHc1JDdXNjT2xqejBzSVRHMmIzMgwLEgZCYXR0bGUYgICIhcXHnwoM",
+      "idx": 0,
+      "result": "L",
+      "rating": 2700,
+      "note": "",
+      "team": "lugia:aeroblast,dragon_tail,earth_power/lunala:moonblast,shadow_ball,shadow_claw/kyogre_primal:avalanche,thunder,waterfall",
+      "oppo_team": "mewtwo_mega_x:dynamic_punch_plus,psycho_cut,psystrike,thunderbolt/eternatus:dragon_tail,dynamax_cannon,flamethrower/kyurem_black:dragon_tail,freeze_shock,fusion_bolt"
+    },
+    {
+      "time": 1795411978.099,
+      "set_key": "agtnb2JhdHRsZWxvZ3I5CxIEVXNlciIcWXgyZmdkVzlSeWdSbzhwMmZDVDFmVnE2TnB2MgwLEgZCYXR0bGUYgICIubnTlwoM",
+      "idx": 0,
+      "result": "CL",
+      "rating": 0,
+      "note": "",
+      "team": "palkia_origin:aqua_tail,dragon_breath,spacial_rend/heatran:fire_spin,magma_storm,stone_edge/gyarados_mega:aqua_tail,crunch,dragon_breath",
+      "oppo_team": "kingambit:snarl/mewtwo_mega_y:future_sight_plus,psycho_cut,psystrike,thunderbolt/zacian_crowned_sword:behemoth_blade,close_combat,metal_claw"
+    },
+    {
+      "time": 1795411636.638,
+      "set_key": "agtnb2JhdHRsZWxvZ3I5CxIEVXNlciIcWXgyZmdkVzlSeWdSbzhwMmZDVDFmVnE2TnB2MgwLEgZCYXR0bGUYgICIubrnhwoM",
+      "idx": 0,
+      "result": "L",
+      "rating": 0,
+      "note": "",
+      "team": "palkia_origin:aqua_tail,dragon_breath,spacial_rend/solgaleo:fire_spin,iron_head,psychic_fangs/gyarados_mega:aqua_tail,crunch,dragon_breath",
+      "oppo_team": "garchomp_mega:dragon_tail,earth_power,twister/necrozma_dusk_mane:dark_pulse,shadow_claw,sunsteel_strike/ho_oh:brave_bird,incinerate,sacred_fire"
+    },
+    {
+      "time": 1795411026.495,
+      "set_key": "agtnb2JhdHRsZWxvZ3I5CxIEVXNlciIcWXgyZmdkVzlSeWdSbzhwMmZDVDFmVnE2TnB2MgwLEgZCYXR0bGUYgICIucuMiwoM",
+      "idx": 0,
+      "result": "W",
+      "rating": 0,
+      "note": "",
+      "team": "palkia_origin:aqua_tail,dragon_breath,spacial_rend/solgaleo:fire_spin,iron_head,psychic_fangs/gyarados_mega:aqua_tail,crunch,dragon_breath",
+      "oppo_team": "yveltal:dark_pulse,oblivion_wing,sucker_punch/mewtwo_mega_x:dynamic_punch_plus,psycho_cut,psystrike,thunderbolt/kyurem_white:dragon_breath,fusion_flare,ice_burn"
+    },
+    {
+      "time": 1795410298.15,
+      "set_key": "agtnb2JhdHRsZWxvZ3I5CxIEVXNlciIcWXgyZmdkVzlSeWdSbzhwMmZDVDFmVnE2TnB2MgwLEgZCYXR0bGUYgICIhYfYlAoM",
+      "idx": 0,
+      "result": "L",
+      "rating": 0,
+      "note": "",
+      "team": "palkia_origin:aqua_tail,dragon_breath,spacial_rend/solgaleo:fire_spin,iron_head,psychic_fangs/gyarados_mega:aqua_tail,crunch,dragon_breath",
+      "oppo_team": "palkia_origin:aqua_tail,dragon_breath,spacial_rend/gyarados:aqua_tail,crunch,dragon_breath/yveltal:dark_pulse,oblivion_wing,sucker_punch"
+    },
+    {
+      "time": 1795410046.894,
+      "set_key": "agtnb2JhdHRsZWxvZ3I5CxIEVXNlciIcWXgyZmdkVzlSeWdSbzhwMmZDVDFmVnE2TnB2MgwLEgZCYXR0bGUYgICI2b7njwoM",
+      "idx": 0,
+      "result": "L",
+      "rating": 0,
+      "note": "",
+      "team": "palkia_origin:aqua_tail,dragon_breath,spacial_rend/solgaleo:fire_spin,iron_head,psychic_fangs/gyarados_mega:aqua_tail,crunch,dragon_breath",
+      "oppo_team": "garchomp:dragon_tail,earth_power,twister/kyurem_white:dragon_breath,fusion_flare,ice_burn/mewtwo_mega_y:future_sight_plus,psycho_cut,psystrike,thunderbolt"
+    },
+    {
+      "time": 1795409855.059,
+      "set_key": "agtnb2JhdHRsZWxvZ3I5CxIEVXNlciIcWXgyZmdkVzlSeWdSbzhwMmZDVDFmVnE2TnB2MgwLEgZCYXR0bGUYgICIudrrtAgM",
+      "idx": 0,
+      "result": "CL",
+      "rating": 0,
+      "note": "",
+      "team": "palkia_origin:aqua_tail,dragon_breath,spacial_rend/solgaleo:fire_spin,iron_head,psychic_fangs/gyarados_mega:aqua_tail,crunch,dragon_breath",
+      "oppo_team": "gyarados_mega:aqua_tail,crunch,dragon_breath/zacian_crowned_sword:behemoth_blade,close_combat,metal_claw/garchomp:dragon_tail,earth_power,twister"
+    },
+    {
+      "time": 1795409609.112,
+      "set_key": "agtnb2JhdHRsZWxvZ3I5CxIEVXNlciIcWXgyZmdkVzlSeWdSbzhwMmZDVDFmVnE2TnB2MgwLEgZCYXR0bGUYgICIudrr1AsM",
+      "idx": 0,
+      "result": "W",
+      "rating": 0,
+      "note": "",
+      "team": "palkia_origin:aqua_tail,dragon_breath,spacial_rend/solgaleo:fire_spin,iron_head,psychic_fangs/gyarados_mega:aqua_tail,crunch,dragon_breath",
+      "oppo_team": "garchomp_mega:dragon_tail,earth_power,twister/kyurem_black:dragon_tail,freeze_shock,fusion_bolt/palkia_origin:aqua_tail,dragon_breath,spacial_rend"
+    },
+    {
+      "time": 1795375192.699,
+      "set_key": "agtnb2JhdHRsZWxvZ3I5CxIEVXNlciIcbFZ0TUhSVnhNamZ0VjVseUx3U1Y0QkhIRkpkMgwLEgZCYXR0bGUYgICIubm-mwoM",
+      "idx": 0,
+      "result": "W",
+      "rating": 2000,
+      "note": "",
+      "team": "metagross_mega:earthquake,meteor_mash,shadow_claw/yveltal:dark_pulse,oblivion_wing,sucker_punch/eternatus:dragon_tail,dynamax_cannon,flamethrower",
+      "oppo_team": "dialga:draco_meteor,dragon_breath,iron_head/kingambit:iron_head,kowtow_cleave,low_kick/mewtwo_mega_y:future_sight_plus,psycho_cut,psystrike,thunderbolt"
+    },
+    {
+      "time": 1795374908.043,
+      "set_key": "agtnb2JhdHRsZWxvZ3I5CxIEVXNlciIcbFZ0TUhSVnhNamZ0VjVseUx3U1Y0QkhIRkpkMgwLEgZCYXR0bGUYgICIhZaOjgoM",
+      "idx": 0,
+      "result": "W",
+      "rating": 2000,
+      "note": "",
+      "team": "metagross_mega:earthquake,meteor_mash,shadow_claw/yveltal:dark_pulse,oblivion_wing,sucker_punch/eternatus:dragon_tail,dynamax_cannon,flamethrower",
+      "oppo_team": "dragonite_mega:dragon_breath,outrage_plus,super_power,thunder_punch/necrozma_dawn_wings:dark_pulse,moongeist_beam,shadow_claw/kyurem_white:dragon_breath,fusion_flare,ice_burn"
+    },
+    {
+      "time": 1795370141.189,
+      "set_key": "agtnb2JhdHRsZWxvZ3I5CxIEVXNlciIcbFZ0TUhSVnhNamZ0VjVseUx3U1Y0QkhIRkpkMgwLEgZCYXR0bGUYgICIhcWplwoM",
+      "idx": 0,
+      "result": "L",
+      "rating": 2000,
+      "note": "",
+      "team": "metagross_mega:earthquake,meteor_mash,shadow_claw/yveltal:dark_pulse,oblivion_wing,sucker_punch/eternatus:dragon_tail,dynamax_cannon,flamethrower",
+      "oppo_team": "kyurem_black:dragon_tail,freeze_shock,fusion_bolt/groudon_primal:dragon_tail,fire_punch,precipice_blades/zacian_crowned_sword:behemoth_blade,close_combat,metal_claw"
+    },
+    {
+      "time": 1795322628.955,
+      "set_key": "agtnb2JhdHRsZWxvZ3I5CxIEVXNlciIcdVNDRTZWeHlHUmdGaElhODM1TEFuMkxMNXg0MgwLEgZCYXR0bGUYgICIxajzhAoM",
+      "idx": 0,
+      "result": "W",
+      "rating": 2800,
+      "note": "",
+      "team": "mewtwo_mega_y:future_sight_plus,psycho_cut,psystrike,thunderbolt/dialga:draco_meteor,dragon_breath,iron_head/zacian_crowned_sword:behemoth_blade,close_combat,metal_claw",
+      "oppo_team": "metagross_mega:earthquake,meteor_mash,shadow_claw/reshiram:draco_meteor,dragon_breath,fusion_flare/xerneas:close_combat,geomancy,moonblast"
+    },
+    {
+      "time": 1795322628.955,
+      "set_key": "agtnb2JhdHRsZWxvZ3I5CxIEVXNlciIcdVNDRTZWeHlHUmdGaElhODM1TEFuMkxMNXg0MgwLEgZCYXR0bGUYgICIxajzhAoM",
+      "idx": 1,
+      "result": "W",
+      "rating": 2800,
+      "note": "",
+      "team": "mewtwo_mega_y:future_sight_plus,psycho_cut,psystrike,thunderbolt/dialga:draco_meteor,dragon_breath,iron_head/zacian_crowned_sword:behemoth_blade,close_combat,metal_claw",
+      "oppo_team": "zekrom:dragon_breath,fusion_bolt,outrage/xerneas:close_combat,geomancy,moonblast/kyogre_primal:avalanche,thunder,waterfall"
+    },
+    {
+      "time": 1795322628.955,
+      "set_key": "agtnb2JhdHRsZWxvZ3I5CxIEVXNlciIcdVNDRTZWeHlHUmdGaElhODM1TEFuMkxMNXg0MgwLEgZCYXR0bGUYgICIxajzhAoM",
+      "idx": 2,
+      "result": "W",
+      "rating": 2800,
+      "note": "",
+      "team": "mewtwo_mega_y:future_sight_plus,psycho_cut,psystrike,thunderbolt/dialga:draco_meteor,dragon_breath,iron_head/zacian_crowned_sword:behemoth_blade,close_combat,metal_claw",
+      "oppo_team": "ursaluna:high_horsepower,ice_punch,scratch/lunala:moonblast,shadow_ball,shadow_claw/kyogre_primal:avalanche,thunder,waterfall"
+    },
+    {
+      "time": 1795322628.955,
+      "set_key": "agtnb2JhdHRsZWxvZ3I5CxIEVXNlciIcdVNDRTZWeHlHUmdGaElhODM1TEFuMkxMNXg0MgwLEgZCYXR0bGUYgICIxajzhAoM",
+      "idx": 3,
+      "result": "L",
+      "rating": 2800,
+      "note": "",
+      "team": "mewtwo_mega_y:future_sight_plus,psycho_cut,psystrike,thunderbolt/dialga:draco_meteor,dragon_breath,iron_head/zacian_crowned_sword:behemoth_blade,close_combat,metal_claw",
+      "oppo_team": "mewtwo_mega_y:future_sight_plus,psycho_cut,psystrike,thunderbolt/keldeo_resolute:aqua_jet,low_kick,secret_sword/kingambit:iron_head,kowtow_cleave,low_kick"
+    },
+    {
+      "time": 1795322628.955,
+      "set_key": "agtnb2JhdHRsZWxvZ3I5CxIEVXNlciIcdVNDRTZWeHlHUmdGaElhODM1TEFuMkxMNXg0MgwLEgZCYXR0bGUYgICIxajzhAoM",
+      "idx": 4,
+      "result": "W",
+      "rating": 2800,
+      "note": "",
+      "team": "mewtwo_mega_y:future_sight_plus,psycho_cut,psystrike,thunderbolt/dialga:draco_meteor,dragon_breath,iron_head/zacian_crowned_sword:behemoth_blade,close_combat,metal_claw",
+      "oppo_team": "mewtwo_mega_y:future_sight_plus,psycho_cut,psystrike,thunderbolt/zacian_crowned_sword:behemoth_blade,close_combat,metal_claw/zekrom:dragon_breath,fusion_bolt,outrage"
+    },
+    {
+      "time": 1795322628.955,
+      "set_key": "agtnb2JhdHRsZWxvZ3I5CxIEVXNlciIcdVNDRTZWeHlHUmdGaElhODM1TEFuMkxMNXg0MgwLEgZCYXR0bGUYgICIxajzhAoM",
+      "idx": 5,
+      "result": "W",
+      "rating": 2800,
+      "note": "",
+      "team": "mewtwo_mega_y:future_sight_plus,psycho_cut,psystrike,thunderbolt/dialga:draco_meteor,dragon_breath,iron_head/zacian_crowned_sword:behemoth_blade,close_combat,metal_claw",
+      "oppo_team": "xerneas:close_combat,geomancy,moonblast/keldeo_resolute:aqua_jet,low_kick,secret_sword/garchomp_mega:dragon_tail,earth_power,twister"
+    },
+    {
+      "time": 1795322628.955,
+      "set_key": "agtnb2JhdHRsZWxvZ3I5CxIEVXNlciIcdVNDRTZWeHlHUmdGaElhODM1TEFuMkxMNXg0MgwLEgZCYXR0bGUYgICIxajzhAoM",
+      "idx": 6,
+      "result": "W",
+      "rating": 2800,
+      "note": "",
+      "team": "mewtwo_mega_y:future_sight_plus,psycho_cut,psystrike,thunderbolt/dialga:draco_meteor,dragon_breath,iron_head/zacian_crowned_sword:behemoth_blade,close_combat,metal_claw",
+      "oppo_team": "metagross_mega:fury_cutter/keldeo_resolute:aqua_jet,low_kick,secret_sword/zekrom:dragon_breath,fusion_bolt,outrage"
+    },
+    {
+      "time": 1795322628.955,
+      "set_key": "agtnb2JhdHRsZWxvZ3I5CxIEVXNlciIcdVNDRTZWeHlHUmdGaElhODM1TEFuMkxMNXg0MgwLEgZCYXR0bGUYgICIxajzhAoM",
+      "idx": 7,
+      "result": "W",
+      "rating": 2800,
+      "note": "",
+      "team": "mewtwo_mega_y:future_sight_plus,psycho_cut,psystrike,thunderbolt/dialga:draco_meteor,dragon_breath,iron_head/zacian_crowned_sword:behemoth_blade,close_combat,metal_claw",
+      "oppo_team": "dialga_origin:dragon_breath,iron_head,roar_of_time/kyogre_primal:avalanche,thunder,waterfall/zekrom:dragon_breath,fusion_bolt,outrage"
+    },
+    {
+      "time": 1795321817.572,
+      "set_key": "agtnb2JhdHRsZWxvZ3I5CxIEVXNlciIcWXgyZmdkVzlSeWdSbzhwMmZDVDFmVnE2TnB2MgwLEgZCYXR0bGUYgICIhfuQjgoM",
+      "idx": 0,
+      "result": "W",
+      "rating": 0,
+      "note": "",
+      "team": "palkia_origin:aqua_tail,dragon_breath,spacial_rend/solgaleo:fire_spin,iron_head,psychic_fangs/greninja_mega:brutal_swing,hydro_cannon,surf_plus,water_shuriken",
+      "oppo_team": "zacian_crowned_sword:behemoth_blade,close_combat,metal_claw/kyogre_primal:avalanche,thunder,waterfall/lugia:aeroblast,dragon_tail,earth_power"
+    },
+    {
+      "time": 1795320765.913,
+      "set_key": "agtnb2JhdHRsZWxvZ3I5CxIEVXNlciIcdVNDRTZWeHlHUmdGaElhODM1TEFuMkxMNXg0MgwLEgZCYXR0bGUYgICI2ezvkgoM",
+      "idx": 0,
+      "result": "W",
+      "rating": 2800,
+      "note": "",
+      "team": "mewtwo_mega_y:future_sight_plus,psycho_cut,psystrike,thunderbolt/dialga:draco_meteor,dragon_breath,iron_head/zacian_crowned_sword:behemoth_blade,close_combat,metal_claw",
+      "oppo_team": "xerneas:close_combat,geomancy,moonblast/garchomp_mega:dragon_tail,earth_power,twister/kyogre_primal:avalanche,thunder,waterfall"
+    },
+    {
+      "time": 1795320537.182,
+      "set_key": "agtnb2JhdHRsZWxvZ3I5CxIEVXNlciIcdVNDRTZWeHlHUmdGaElhODM1TEFuMkxMNXg0MgwLEgZCYXR0bGUYgICI-a6IhgoM",
+      "idx": 0,
+      "result": "L",
+      "rating": 2800,
+      "note": "",
+      "team": "mewtwo_mega_y:future_sight_plus,psycho_cut,psystrike,thunderbolt/dialga:draco_meteor,dragon_breath,iron_head/zacian_crowned_sword:behemoth_blade,close_combat,metal_claw",
+      "oppo_team": "garchomp_mega:mud_shot/xerneas:close_combat,geomancy,moonblast/necrozma_dusk_mane:dark_pulse,shadow_claw,sunsteel_strike"
+    },
+    {
+      "time": 1795320380.995,
+      "set_key": "agtnb2JhdHRsZWxvZ3I5CxIEVXNlciIcdVNDRTZWeHlHUmdGaElhODM1TEFuMkxMNXg0MgwLEgZCYXR0bGUYgICIhYWfkwoM",
+      "idx": 0,
+      "result": "",
+      "rating": 2800,
+      "note": "",
+      "team": "mewtwo_mega_y:future_sight_plus,psycho_cut,psystrike,thunderbolt/dialga:draco_meteor,dragon_breath,iron_head/zacian_crowned_sword:behemoth_blade,close_combat,metal_claw",
+      "oppo_team": "dialga_origin:dragon_breath,iron_head,roar_of_time/kyogre_primal:avalanche,thunder,waterfall/?:"
+    },
+    {
+      "time": 1795320380.995,
+      "set_key": "agtnb2JhdHRsZWxvZ3I5CxIEVXNlciIcdVNDRTZWeHlHUmdGaElhODM1TEFuMkxMNXg0MgwLEgZCYXR0bGUYgICIhYWfkwoM",
+      "idx": 1,
+      "result": "L",
+      "rating": 2800,
+      "note": "",
+      "team": "mewtwo_mega_y:future_sight_plus,psycho_cut,psystrike,thunderbolt/dialga:draco_meteor,dragon_breath,iron_head/zacian_crowned_sword:behemoth_blade,close_combat,metal_claw",
+      "oppo_team": "xerneas:close_combat,geomancy,moonblast/zekrom:dragon_breath,fusion_bolt,outrage/?:"
+    },
+    {
+      "time": 1795320380.995,
+      "set_key": "agtnb2JhdHRsZWxvZ3I5CxIEVXNlciIcdVNDRTZWeHlHUmdGaElhODM1TEFuMkxMNXg0MgwLEgZCYXR0bGUYgICIhYWfkwoM",
+      "idx": 2,
+      "result": "L",
+      "rating": 2800,
+      "note": "",
+      "team": "mewtwo_mega_y:future_sight_plus,psycho_cut,psystrike,thunderbolt/dialga:draco_meteor,dragon_breath,iron_head/zacian_crowned_sword:behemoth_blade,close_combat,metal_claw",
+      "oppo_team": "zacian_crowned_sword:behemoth_blade,close_combat,metal_claw/mewtwo_mega_x:dynamic_punch_plus,psycho_cut,psystrike,thunderbolt/dialga_origin:dragon_breath,iron_head,roar_of_time"
+    },
+    {
+      "time": 1795320380.995,
+      "set_key": "agtnb2JhdHRsZWxvZ3I5CxIEVXNlciIcdVNDRTZWeHlHUmdGaElhODM1TEFuMkxMNXg0MgwLEgZCYXR0bGUYgICIhYWfkwoM",
+      "idx": 3,
+      "result": "W",
+      "rating": 2800,
+      "note": "",
+      "team": "mewtwo_mega_y:future_sight_plus,psycho_cut,psystrike,thunderbolt/dialga:draco_meteor,dragon_breath,iron_head/zacian_crowned_sword:behemoth_blade,close_combat,metal_claw",
+      "oppo_team": "xerneas:close_combat,geomancy,moonblast/mewtwo_mega_x:counter/dialga:draco_meteor,dragon_breath,iron_head"
+    },
+    {
+      "time": 1795320380.995,
+      "set_key": "agtnb2JhdHRsZWxvZ3I5CxIEVXNlciIcdVNDRTZWeHlHUmdGaElhODM1TEFuMkxMNXg0MgwLEgZCYXR0bGUYgICIhYWfkwoM",
+      "idx": 4,
+      "result": "L",
+      "rating": 2800,
+      "note": "",
+      "team": "mewtwo_mega_y:future_sight_plus,psycho_cut,psystrike,thunderbolt/dialga:draco_meteor,dragon_breath,iron_head/zacian_crowned_sword:behemoth_blade,close_combat,metal_claw",
+      "oppo_team": "xerneas:close_combat,geomancy,moonblast/keldeo_resolute:aqua_jet,low_kick,secret_sword/garchomp_mega:dragon_tail,earth_power,twister"
+    },
+    {
+      "time": 1795320380.995,
+      "set_key": "agtnb2JhdHRsZWxvZ3I5CxIEVXNlciIcdVNDRTZWeHlHUmdGaElhODM1TEFuMkxMNXg0MgwLEgZCYXR0bGUYgICIhYWfkwoM",
+      "idx": 5,
+      "result": "W",
+      "rating": 2800,
+      "note": "",
+      "team": "mewtwo_mega_y:future_sight_plus,psycho_cut,psystrike,thunderbolt/dialga:draco_meteor,dragon_breath,iron_head/zacian_crowned_sword:behemoth_blade,close_combat,metal_claw",
+      "oppo_team": "mewtwo_mega_x:counter/yveltal:dark_pulse,oblivion_wing,sucker_punch/dialga_origin:dragon_breath,iron_head,roar_of_time"
+    },
+    {
+      "time": 1795320380.995,
+      "set_key": "agtnb2JhdHRsZWxvZ3I5CxIEVXNlciIcdVNDRTZWeHlHUmdGaElhODM1TEFuMkxMNXg0MgwLEgZCYXR0bGUYgICIhYWfkwoM",
+      "idx": 6,
+      "result": "L",
+      "rating": 2800,
+      "note": "",
+      "team": "mewtwo_mega_y:future_sight_plus,psycho_cut,psystrike,thunderbolt/dialga:draco_meteor,dragon_breath,iron_head/zacian_crowned_sword:behemoth_blade,close_combat,metal_claw",
+      "oppo_team": "lunala:moonblast,shadow_ball,shadow_claw/kingambit:iron_head,kowtow_cleave,low_kick/kyogre_primal:avalanche,thunder,waterfall"
+    },
+    {
+      "time": 1795320380.995,
+      "set_key": "agtnb2JhdHRsZWxvZ3I5CxIEVXNlciIcdVNDRTZWeHlHUmdGaElhODM1TEFuMkxMNXg0MgwLEgZCYXR0bGUYgICIhYWfkwoM",
+      "idx": 7,
+      "result": "L",
+      "rating": 2800,
+      "note": "",
+      "team": "mewtwo_mega_y:future_sight_plus,psycho_cut,psystrike,thunderbolt/dialga:draco_meteor,dragon_breath,iron_head/zacian_crowned_sword:behemoth_blade,close_combat,metal_claw",
+      "oppo_team": "zekrom:dragon_breath,fusion_bolt,outrage/xerneas:close_combat,geomancy,moonblast/kyogre_primal:avalanche,thunder,waterfall"
+    },
+    {
+      "time": 1795320380.995,
+      "set_key": "agtnb2JhdHRsZWxvZ3I5CxIEVXNlciIcdVNDRTZWeHlHUmdGaElhODM1TEFuMkxMNXg0MgwLEgZCYXR0bGUYgICIhYWfkwoM",
+      "idx": 8,
+      "result": "L",
+      "rating": 2800,
+      "note": "",
+      "team": "mewtwo_mega_y:future_sight_plus,psycho_cut,psystrike,thunderbolt/dialga:draco_meteor,dragon_breath,iron_head/zacian_crowned_sword:behemoth_blade,close_combat,metal_claw",
+      "oppo_team": "dialga_origin:dragon_breath,iron_head,roar_of_time/zekrom:dragon_breath,fusion_bolt,outrage/mewtwo_mega_x:dynamic_punch_plus,psycho_cut,psystrike,thunderbolt"
+    },
+    {
+      "time": 1795320380.995,
+      "set_key": "agtnb2JhdHRsZWxvZ3I5CxIEVXNlciIcdVNDRTZWeHlHUmdGaElhODM1TEFuMkxMNXg0MgwLEgZCYXR0bGUYgICIhYWfkwoM",
+      "idx": 9,
+      "result": "",
+      "rating": 2800,
+      "note": "",
+      "team": "mewtwo_mega_y:future_sight_plus,psycho_cut,psystrike,thunderbolt/dialga:draco_meteor,dragon_breath,iron_head/zacian_crowned_sword:behemoth_blade,close_combat,metal_claw",
+      "oppo_team": "dialga_origin:dragon_breath,iron_head,roar_of_time/kyogre_primal:avalanche,thunder,waterfall/zekrom:dragon_breath,fusion_bolt,outrage"
+    },
+    {
+      "time": 1795316749.868,
+      "set_key": "agtnb2JhdHRsZWxvZ3I5CxIEVXNlciIcWXgyZmdkVzlSeWdSbzhwMmZDVDFmVnE2TnB2MgwLEgZCYXR0bGUYgICI2bXmgwoM",
+      "idx": 0,
+      "result": "W",
+      "rating": 0,
+      "note": "",
+      "team": "palkia_origin:aqua_tail,dragon_breath,spacial_rend/solgaleo:fire_spin,iron_head,psychic_fangs/gyarados_mega:aqua_tail,crunch,dragon_breath",
+      "oppo_team": "kingambit:iron_head,kowtow_cleave,low_kick/dialga_origin:dragon_breath,iron_head,roar_of_time/mewtwo_mega_y:future_sight_plus,psycho_cut,psystrike,thunderbolt"
+    },
+    {
+      "time": 1795316339.034,
+      "set_key": "agtnb2JhdHRsZWxvZ3I5CxIEVXNlciIcWXgyZmdkVzlSeWdSbzhwMmZDVDFmVnE2TnB2MgwLEgZCYXR0bGUYgICIxajl2QoM",
+      "idx": 0,
+      "result": "W",
+      "rating": 0,
+      "note": "",
+      "team": "palkia_origin:aqua_tail,dragon_breath,spacial_rend/solgaleo:fire_spin,iron_head,psychic_fangs/gyarados_mega:aqua_tail,crunch,dragon_breath",
+      "oppo_team": "kyogre_primal:avalanche,thunder,waterfall/kingambit:iron_head,kowtow_cleave,low_kick/kyurem_black:dragon_tail,freeze_shock,fusion_bolt"
+    },
+    {
+      "time": 1795316063.279,
+      "set_key": "agtnb2JhdHRsZWxvZ3I5CxIEVXNlciIcWXgyZmdkVzlSeWdSbzhwMmZDVDFmVnE2TnB2MgwLEgZCYXR0bGUYgICI2ezzgwoM",
+      "idx": 0,
+      "result": "L",
+      "rating": 0,
+      "note": "",
+      "team": "zamazenta_crowned_shield:behemoth_bash,close_combat,ice_fang/mewtwo:psycho_cut,psystrike,shadow_ball/gyarados_mega:aqua_tail,crunch,dragon_breath",
+      "oppo_team": "reshiram:draco_meteor,dragon_breath,fusion_flare/zamazenta_crowned_shield:behemoth_bash,close_combat,ice_fang/mewtwo_mega_y:future_sight_plus,psycho_cut,psystrike,thunderbolt"
+    },
+    {
+      "time": 1795299816.534,
+      "set_key": "agtnb2JhdHRsZWxvZ3I5CxIEVXNlciIcbFZ0TUhSVnhNamZ0VjVseUx3U1Y0QkhIRkpkMgwLEgZCYXR0bGUYgICImfCllwoM",
+      "idx": 0,
+      "result": "W",
+      "rating": 2000,
+      "note": "",
+      "team": "metagross_mega:earthquake,meteor_mash,shadow_claw/yveltal:dark_pulse,oblivion_wing,sucker_punch/eternatus:dragon_tail,dynamax_cannon,flamethrower",
+      "oppo_team": "mewtwo:psycho_cut,psystrike,shadow_ball/kyogre:avalanche,origin_pulse,waterfall/garchomp:dragon_tail,earth_power,twister"
+    },
+    {
+      "time": 1795236313.784,
+      "set_key": "agtnb2JhdHRsZWxvZ3I5CxIEVXNlciIcTUZhMXVDN2VSY1VjcGpTdmhzS1RkbHhFOFpGMgwLEgZCYXR0bGUYgICIhYWhjAoM",
+      "idx": 0,
+      "result": "L",
+      "rating": 0,
+      "note": "",
+      "team": "xerneas:close_combat,geomancy,moonblast/mewtwo_mega_y:future_sight_plus,psycho_cut,psystrike,thunderbolt/necrozma_dawn_wings:dark_pulse,moongeist_beam,shadow_claw",
+      "oppo_team": "necrozma_dawn_wings:dark_pulse,moongeist_beam,shadow_claw/zacian_crowned_sword:behemoth_blade,close_combat,metal_claw/garchomp_mega:dragon_tail,earth_power,twister"
+    },
+    {
+      "time": 1795236313.784,
+      "set_key": "agtnb2JhdHRsZWxvZ3I5CxIEVXNlciIcTUZhMXVDN2VSY1VjcGpTdmhzS1RkbHhFOFpGMgwLEgZCYXR0bGUYgICIhYWhjAoM",
+      "idx": 1,
+      "result": "W",
+      "rating": 0,
+      "note": "",
+      "team": "xerneas:close_combat,geomancy,moonblast/mewtwo_mega_y:future_sight_plus,psycho_cut,psystrike,thunderbolt/necrozma_dawn_wings:dark_pulse,moongeist_beam,shadow_claw",
+      "oppo_team": "gyarados_mega:aqua_tail,crunch,dragon_breath/kyurem_black:dragon_tail,freeze_shock,fusion_bolt/ho_oh_shadow:brave_bird,incinerate,sacred_fire"
+    },
+    {
+      "time": 1795236313.784,
+      "set_key": "agtnb2JhdHRsZWxvZ3I5CxIEVXNlciIcTUZhMXVDN2VSY1VjcGpTdmhzS1RkbHhFOFpGMgwLEgZCYXR0bGUYgICIhYWhjAoM",
+      "idx": 2,
+      "result": "L",
+      "rating": 0,
+      "note": "",
+      "team": "xerneas:close_combat,geomancy,moonblast/mewtwo_mega_y:future_sight_plus,psycho_cut,psystrike,thunderbolt/necrozma_dawn_wings:dark_pulse,moongeist_beam,shadow_claw",
+      "oppo_team": "gyarados_mega:aqua_tail,crunch,dragon_breath/lunala:moonblast,shadow_ball,shadow_claw/kyogre_primal:avalanche,thunder,waterfall"
+    },
+    {
+      "time": 1795236313.784,
+      "set_key": "agtnb2JhdHRsZWxvZ3I5CxIEVXNlciIcTUZhMXVDN2VSY1VjcGpTdmhzS1RkbHhFOFpGMgwLEgZCYXR0bGUYgICIhYWhjAoM",
+      "idx": 3,
+      "result": "L",
+      "rating": 0,
+      "note": "",
+      "team": "xerneas:close_combat,geomancy,moonblast/mewtwo_mega_y:future_sight_plus,psycho_cut,psystrike,thunderbolt/necrozma_dawn_wings:dark_pulse,moongeist_beam,shadow_claw",
+      "oppo_team": "groudon_primal:dragon_tail,fire_punch,precipice_blades/zacian_crowned_sword:behemoth_blade,close_combat,metal_claw/kyurem_white:dragon_breath,fusion_flare,ice_burn"
+    },
+    {
+      "time": 1795236313.784,
+      "set_key": "agtnb2JhdHRsZWxvZ3I5CxIEVXNlciIcTUZhMXVDN2VSY1VjcGpTdmhzS1RkbHhFOFpGMgwLEgZCYXR0bGUYgICIhYWhjAoM",
+      "idx": 4,
+      "result": "W",
+      "rating": 0,
+      "note": "",
+      "team": "xerneas:close_combat,geomancy,moonblast/mewtwo_mega_y:future_sight_plus,psycho_cut,psystrike,thunderbolt/necrozma_dawn_wings:dark_pulse,moongeist_beam,shadow_claw",
+      "oppo_team": "kyurem_white:dragon_breath,fusion_flare,ice_burn/zacian_crowned_sword:behemoth_blade,close_combat,metal_claw/mewtwo_mega_y:future_sight_plus,psycho_cut,psystrike,thunderbolt"
+    },
+    {
+      "time": 1795209292.575,
+      "set_key": "agtnb2JhdHRsZWxvZ3I5CxIEVXNlciIcdVNDRTZWeHlHUmdGaElhODM1TEFuMkxMNXg0MgwLEgZCYXR0bGUYgICIuen9kgoM",
+      "idx": 0,
+      "result": "W",
+      "rating": 2600,
+      "note": "",
+      "team": "mewtwo_mega_y:future_sight_plus,psycho_cut,psystrike,thunderbolt/dialga:draco_meteor,dragon_breath,iron_head/zacian_crowned_sword:behemoth_blade,close_combat,metal_claw",
+      "oppo_team": "mewtwo_mega_x:dynamic_punch_plus,psycho_cut,psystrike,thunderbolt/dialga_origin:dragon_breath,iron_head,roar_of_time/palkia_origin:aqua_tail,dragon_breath,spacial_rend"
+    },
+    {
+      "time": 1795209292.575,
+      "set_key": "agtnb2JhdHRsZWxvZ3I5CxIEVXNlciIcdVNDRTZWeHlHUmdGaElhODM1TEFuMkxMNXg0MgwLEgZCYXR0bGUYgICIuen9kgoM",
+      "idx": 1,
+      "result": "",
+      "rating": 2600,
+      "note": "",
+      "team": "mewtwo_mega_y:future_sight_plus,psycho_cut,psystrike,thunderbolt/dialga:draco_meteor,dragon_breath,iron_head/zacian_crowned_sword:behemoth_blade,close_combat,metal_claw",
+      "oppo_team": "mewtwo_mega_y:future_sight_plus,psycho_cut,psystrike,thunderbolt/dialga:draco_meteor,dragon_breath,iron_head/zekrom:dragon_breath,fusion_bolt,outrage"
+    },
+    {
+      "time": 1795209292.575,
+      "set_key": "agtnb2JhdHRsZWxvZ3I5CxIEVXNlciIcdVNDRTZWeHlHUmdGaElhODM1TEFuMkxMNXg0MgwLEgZCYXR0bGUYgICIuen9kgoM",
+      "idx": 2,
+      "result": "L",
+      "rating": 2600,
+      "note": "",
+      "team": "mewtwo_mega_y:future_sight_plus,psycho_cut,psystrike,thunderbolt/dialga:draco_meteor,dragon_breath,iron_head/zacian_crowned_sword:behemoth_blade,close_combat,metal_claw",
+      "oppo_team": "mewtwo_mega_y:future_sight_plus,psycho_cut,psystrike,thunderbolt/zacian_crowned_sword:behemoth_blade,close_combat,metal_claw/kyurem_white:dragon_breath,fusion_flare,ice_burn"
+    },
+    {
+      "time": 1795209292.575,
+      "set_key": "agtnb2JhdHRsZWxvZ3I5CxIEVXNlciIcdVNDRTZWeHlHUmdGaElhODM1TEFuMkxMNXg0MgwLEgZCYXR0bGUYgICIuen9kgoM",
+      "idx": 3,
+      "result": "W",
+      "rating": 2600,
+      "note": "",
+      "team": "mewtwo_mega_y:future_sight_plus,psycho_cut,psystrike,thunderbolt/dialga:draco_meteor,dragon_breath,iron_head/zacian_crowned_sword:behemoth_blade,close_combat,metal_claw",
+      "oppo_team": "dialga_origin:dragon_breath,iron_head,roar_of_time/zekrom:dragon_breath,fusion_bolt,outrage/kyogre_primal:avalanche,thunder,waterfall"
+    },
+    {
+      "time": 1795209292.575,
+      "set_key": "agtnb2JhdHRsZWxvZ3I5CxIEVXNlciIcdVNDRTZWeHlHUmdGaElhODM1TEFuMkxMNXg0MgwLEgZCYXR0bGUYgICIuen9kgoM",
+      "idx": 4,
+      "result": "W",
+      "rating": 2600,
+      "note": "",
+      "team": "mewtwo_mega_y:future_sight_plus,psycho_cut,psystrike,thunderbolt/dialga:draco_meteor,dragon_breath,iron_head/zacian_crowned_sword:behemoth_blade,close_combat,metal_claw",
+      "oppo_team": "mewtwo_mega_y:future_sight_plus,psycho_cut,psystrike,thunderbolt/zacian_crowned_sword:behemoth_blade,close_combat,metal_claw/zekrom:dragon_breath,fusion_bolt,outrage"
+    },
+    {
+      "time": 1795209292.575,
+      "set_key": "agtnb2JhdHRsZWxvZ3I5CxIEVXNlciIcdVNDRTZWeHlHUmdGaElhODM1TEFuMkxMNXg0MgwLEgZCYXR0bGUYgICIuen9kgoM",
+      "idx": 5,
+      "result": "L",
+      "rating": 2600,
+      "note": "",
+      "team": "mewtwo_mega_y:future_sight_plus,psycho_cut,psystrike,thunderbolt/dialga:draco_meteor,dragon_breath,iron_head/zacian_crowned_sword:behemoth_blade,close_combat,metal_claw",
+      "oppo_team": "zacian_crowned_sword:behemoth_blade,close_combat,metal_claw/kyogre_primal:avalanche,thunder,waterfall/palkia_origin:aqua_tail,dragon_breath,spacial_rend"
+    },
+    {
+      "time": 1795209292.575,
+      "set_key": "agtnb2JhdHRsZWxvZ3I5CxIEVXNlciIcdVNDRTZWeHlHUmdGaElhODM1TEFuMkxMNXg0MgwLEgZCYXR0bGUYgICIuen9kgoM",
+      "idx": 6,
+      "result": "W",
+      "rating": 2600,
+      "note": "",
+      "team": "mewtwo_mega_y:future_sight_plus,psycho_cut,psystrike,thunderbolt/dialga:draco_meteor,dragon_breath,iron_head/zacian_crowned_sword:behemoth_blade,close_combat,metal_claw",
+      "oppo_team": "gyarados_mega:aqua_tail,crunch,dragon_breath/necrozma_dusk_mane:dark_pulse,shadow_claw,sunsteel_strike/gholdengo:astonish"
+    },
+    {
+      "time": 1795209292.575,
+      "set_key": "agtnb2JhdHRsZWxvZ3I5CxIEVXNlciIcdVNDRTZWeHlHUmdGaElhODM1TEFuMkxMNXg0MgwLEgZCYXR0bGUYgICIuen9kgoM",
+      "idx": 7,
+      "result": "W",
+      "rating": 2600,
+      "note": "",
+      "team": "mewtwo_mega_y:future_sight_plus,psycho_cut,psystrike,thunderbolt/dialga:draco_meteor,dragon_breath,iron_head/zacian_crowned_sword:behemoth_blade,close_combat,metal_claw",
+      "oppo_team": "palkia_origin:aqua_tail,dragon_breath,spacial_rend/dialga_origin:dragon_breath,iron_head,roar_of_time/kyogre_primal:avalanche,thunder,waterfall"
+    },
+    {
+      "time": 1795209292.575,
+      "set_key": "agtnb2JhdHRsZWxvZ3I5CxIEVXNlciIcdVNDRTZWeHlHUmdGaElhODM1TEFuMkxMNXg0MgwLEgZCYXR0bGUYgICIuen9kgoM",
+      "idx": 8,
+      "result": "W",
+      "rating": 2600,
+      "note": "",
+      "team": "mewtwo_mega_y:future_sight_plus,psycho_cut,psystrike,thunderbolt/dialga:draco_meteor,dragon_breath,iron_head/zacian_crowned_sword:behemoth_blade,close_combat,metal_claw",
+      "oppo_team": "lugia:aeroblast,dragon_tail,earth_power/zekrom:dragon_breath,fusion_bolt,outrage/rayquaza_mega:breaking_swipe,dragon_ascent,dragon_tail"
+    },
+    {
+      "time": 1795209292.575,
+      "set_key": "agtnb2JhdHRsZWxvZ3I5CxIEVXNlciIcdVNDRTZWeHlHUmdGaElhODM1TEFuMkxMNXg0MgwLEgZCYXR0bGUYgICIuen9kgoM",
+      "idx": 9,
+      "result": "W",
+      "rating": 2600,
+      "note": "",
+      "team": "mewtwo_mega_y:future_sight_plus,psycho_cut,psystrike,thunderbolt/dialga:draco_meteor,dragon_breath,iron_head/zacian_crowned_sword:behemoth_blade,close_combat,metal_claw",
+      "oppo_team": "xerneas:close_combat,geomancy,moonblast/garchomp_mega:dragon_tail,earth_power,twister/zekrom:dragon_breath,fusion_bolt,outrage"
+    },
+    {
+      "time": 1795209292.575,
+      "set_key": "agtnb2JhdHRsZWxvZ3I5CxIEVXNlciIcdVNDRTZWeHlHUmdGaElhODM1TEFuMkxMNXg0MgwLEgZCYXR0bGUYgICIuen9kgoM",
+      "idx": 10,
+      "result": "L",
+      "rating": 2600,
+      "note": "",
+      "team": "mewtwo_mega_y:future_sight_plus,psycho_cut,psystrike,thunderbolt/dialga:draco_meteor,dragon_breath,iron_head/zacian_crowned_sword:behemoth_blade,close_combat,metal_claw",
+      "oppo_team": "necrozma_dusk_mane:dark_pulse,shadow_claw,sunsteel_strike/dragonite_mega:dragon_breath,outrage_plus,super_power,thunder_punch/keldeo_resolute:aqua_jet,low_kick,secret_sword"
+    },
+    {
+      "time": 1795209292.575,
+      "set_key": "agtnb2JhdHRsZWxvZ3I5CxIEVXNlciIcdVNDRTZWeHlHUmdGaElhODM1TEFuMkxMNXg0MgwLEgZCYXR0bGUYgICIuen9kgoM",
+      "idx": 11,
+      "result": "L",
+      "rating": 2600,
+      "note": "",
+      "team": "mewtwo_mega_y:future_sight_plus,psycho_cut,psystrike,thunderbolt/dialga:draco_meteor,dragon_breath,iron_head/zacian_crowned_sword:behemoth_blade,close_combat,metal_claw",
+      "oppo_team": "garchomp_mega:mud_shot/xerneas:close_combat,geomancy,moonblast/zekrom:dragon_breath,fusion_bolt,outrage"
+    },
+    {
+      "time": 1795209292.575,
+      "set_key": "agtnb2JhdHRsZWxvZ3I5CxIEVXNlciIcdVNDRTZWeHlHUmdGaElhODM1TEFuMkxMNXg0MgwLEgZCYXR0bGUYgICIuen9kgoM",
+      "idx": 12,
+      "result": "W",
+      "rating": 2600,
+      "note": "",
+      "team": "mewtwo_mega_y:future_sight_plus,psycho_cut,psystrike,thunderbolt/dialga:draco_meteor,dragon_breath,iron_head/zacian_crowned_sword:behemoth_blade,close_combat,metal_claw",
+      "oppo_team": "mewtwo_mega_y:future_sight_plus,psycho_cut,psystrike,thunderbolt/reshiram:draco_meteor,dragon_breath,fusion_flare/dialga_origin:dragon_breath,iron_head,roar_of_time"
+    },
+    {
+      "time": 1795209292.575,
+      "set_key": "agtnb2JhdHRsZWxvZ3I5CxIEVXNlciIcdVNDRTZWeHlHUmdGaElhODM1TEFuMkxMNXg0MgwLEgZCYXR0bGUYgICIuen9kgoM",
+      "idx": 13,
+      "result": "W",
+      "rating": 2600,
+      "note": "",
+      "team": "mewtwo_mega_y:future_sight_plus,psycho_cut,psystrike,thunderbolt/dialga:draco_meteor,dragon_breath,iron_head/zacian_crowned_sword:behemoth_blade,close_combat,metal_claw",
+      "oppo_team": "yveltal:dark_pulse,oblivion_wing,sucker_punch/kyogre_primal:avalanche,thunder,waterfall/zekrom:dragon_breath,fusion_bolt,outrage"
+    },
+    {
+      "time": 1795209292.575,
+      "set_key": "agtnb2JhdHRsZWxvZ3I5CxIEVXNlciIcdVNDRTZWeHlHUmdGaElhODM1TEFuMkxMNXg0MgwLEgZCYXR0bGUYgICIuen9kgoM",
+      "idx": 14,
+      "result": "L",
+      "rating": 2600,
+      "note": "",
+      "team": "mewtwo_mega_y:future_sight_plus,psycho_cut,psystrike,thunderbolt/dialga:draco_meteor,dragon_breath,iron_head/zacian_crowned_sword:behemoth_blade,close_combat,metal_claw",
+      "oppo_team": "reshiram:draco_meteor,dragon_breath,fusion_flare/mewtwo_mega_y:future_sight_plus,psycho_cut,psystrike,thunderbolt/keldeo_resolute:aqua_jet,low_kick,secret_sword"
+    },
+    {
+      "time": 1795209292.575,
+      "set_key": "agtnb2JhdHRsZWxvZ3I5CxIEVXNlciIcdVNDRTZWeHlHUmdGaElhODM1TEFuMkxMNXg0MgwLEgZCYXR0bGUYgICIuen9kgoM",
+      "idx": 15,
+      "result": "W",
+      "rating": 2600,
+      "note": "",
+      "team": "mewtwo_mega_y:future_sight_plus,psycho_cut,psystrike,thunderbolt/dialga:draco_meteor,dragon_breath,iron_head/zacian_crowned_sword:behemoth_blade,close_combat,metal_claw",
+      "oppo_team": "dialga_origin:dragon_breath,iron_head,roar_of_time/necrozma_dusk_mane:dark_pulse,shadow_claw,sunsteel_strike/?:"
+    },
+    {
+      "time": 1795209292.575,
+      "set_key": "agtnb2JhdHRsZWxvZ3I5CxIEVXNlciIcdVNDRTZWeHlHUmdGaElhODM1TEFuMkxMNXg0MgwLEgZCYXR0bGUYgICIuen9kgoM",
+      "idx": 16,
+      "result": "W",
+      "rating": 2600,
+      "note": "",
+      "team": "mewtwo_mega_y:future_sight_plus,psycho_cut,psystrike,thunderbolt/dialga:draco_meteor,dragon_breath,iron_head/zacian_crowned_sword:behemoth_blade,close_combat,metal_claw",
+      "oppo_team": "metagross_mega:fury_cutter/palkia_origin:aqua_tail,dragon_breath,spacial_rend/dialga_origin:dragon_breath,iron_head,roar_of_time"
+    },
+    {
+      "time": 1795209292.575,
+      "set_key": "agtnb2JhdHRsZWxvZ3I5CxIEVXNlciIcdVNDRTZWeHlHUmdGaElhODM1TEFuMkxMNXg0MgwLEgZCYXR0bGUYgICIuen9kgoM",
+      "idx": 17,
+      "result": "W",
+      "rating": 2600,
+      "note": "",
+      "team": "mewtwo_mega_y:future_sight_plus,psycho_cut,psystrike,thunderbolt/dialga:draco_meteor,dragon_breath,iron_head/zacian_crowned_sword:behemoth_blade,close_combat,metal_claw",
+      "oppo_team": "gyarados_mega:aqua_tail,crunch,dragon_breath/palkia_origin:aqua_tail,dragon_breath,spacial_rend/lunala:moonblast,shadow_ball,shadow_claw"
+    },
+    {
+      "time": 1795209292.575,
+      "set_key": "agtnb2JhdHRsZWxvZ3I5CxIEVXNlciIcdVNDRTZWeHlHUmdGaElhODM1TEFuMkxMNXg0MgwLEgZCYXR0bGUYgICIuen9kgoM",
+      "idx": 18,
+      "result": "W",
+      "rating": 2600,
+      "note": "",
+      "team": "mewtwo_mega_y:future_sight_plus,psycho_cut,psystrike,thunderbolt/dialga:draco_meteor,dragon_breath,iron_head/zacian_crowned_sword:behemoth_blade,close_combat,metal_claw",
+      "oppo_team": "necrozma_dusk_mane:dark_pulse,shadow_claw,sunsteel_strike/xerneas:close_combat,geomancy,moonblast/?:"
+    },
+    {
+      "time": 1795209292.575,
+      "set_key": "agtnb2JhdHRsZWxvZ3I5CxIEVXNlciIcdVNDRTZWeHlHUmdGaElhODM1TEFuMkxMNXg0MgwLEgZCYXR0bGUYgICIuen9kgoM",
+      "idx": 19,
+      "result": "W",
+      "rating": 2600,
+      "note": "",
+      "team": "mewtwo_mega_y:future_sight_plus,psycho_cut,psystrike,thunderbolt/dialga:draco_meteor,dragon_breath,iron_head/zacian_crowned_sword:behemoth_blade,close_combat,metal_claw",
+      "oppo_team": "metagross_mega:fury_cutter/zekrom:dragon_breath,fusion_bolt,outrage/dialga_origin:dragon_breath,iron_head,roar_of_time"
+    },
+    {
+      "time": 1795209292.575,
+      "set_key": "agtnb2JhdHRsZWxvZ3I5CxIEVXNlciIcdVNDRTZWeHlHUmdGaElhODM1TEFuMkxMNXg0MgwLEgZCYXR0bGUYgICIuen9kgoM",
+      "idx": 20,
+      "result": "W",
+      "rating": 2600,
+      "note": "",
+      "team": "mewtwo_mega_y:future_sight_plus,psycho_cut,psystrike,thunderbolt/dialga:draco_meteor,dragon_breath,iron_head/zacian_crowned_sword:behemoth_blade,close_combat,metal_claw",
+      "oppo_team": "gyarados_mega:aqua_tail,crunch,dragon_breath/palkia_origin:aqua_tail,dragon_breath,spacial_rend/xerneas:close_combat,geomancy,moonblast"
+    },
+    {
+      "time": 1795209292.575,
+      "set_key": "agtnb2JhdHRsZWxvZ3I5CxIEVXNlciIcdVNDRTZWeHlHUmdGaElhODM1TEFuMkxMNXg0MgwLEgZCYXR0bGUYgICIuen9kgoM",
+      "idx": 21,
+      "result": "L",
+      "rating": 2600,
+      "note": "",
+      "team": "mewtwo_mega_y:future_sight_plus,psycho_cut,psystrike,thunderbolt/dialga:draco_meteor,dragon_breath,iron_head/zacian_crowned_sword:behemoth_blade,close_combat,metal_claw",
+      "oppo_team": "mewtwo_mega_x:counter/lunala:moonblast,shadow_ball,shadow_claw/dialga_origin:dragon_breath,iron_head,roar_of_time"
+    },
+    {
+      "time": 1795209292.575,
+      "set_key": "agtnb2JhdHRsZWxvZ3I5CxIEVXNlciIcdVNDRTZWeHlHUmdGaElhODM1TEFuMkxMNXg0MgwLEgZCYXR0bGUYgICIuen9kgoM",
+      "idx": 22,
+      "result": "L",
+      "rating": 2600,
+      "note": "",
+      "team": "mewtwo_mega_y:future_sight_plus,psycho_cut,psystrike,thunderbolt/dialga:draco_meteor,dragon_breath,iron_head/zacian_crowned_sword:behemoth_blade,close_combat,metal_claw",
+      "oppo_team": "xerneas:close_combat,geomancy,moonblast/zekrom:dragon_breath,fusion_bolt,outrage/garchomp_mega:dragon_tail,earth_power,twister"
+    },
+    {
+      "time": 1795209292.575,
+      "set_key": "agtnb2JhdHRsZWxvZ3I5CxIEVXNlciIcdVNDRTZWeHlHUmdGaElhODM1TEFuMkxMNXg0MgwLEgZCYXR0bGUYgICIuen9kgoM",
+      "idx": 23,
+      "result": "W",
+      "rating": 2600,
+      "note": "",
+      "team": "mewtwo_mega_y:future_sight_plus,psycho_cut,psystrike,thunderbolt/dialga:draco_meteor,dragon_breath,iron_head/zacian_crowned_sword:behemoth_blade,close_combat,metal_claw",
+      "oppo_team": "garchomp_mega:dragon_tail,earth_power,twister/tyranitar_mega:brutal_swing,dragon_breath,stone_edge/metagross_mega:earthquake,meteor_mash,shadow_claw"
+    },
+    {
+      "time": 1795209292.575,
+      "set_key": "agtnb2JhdHRsZWxvZ3I5CxIEVXNlciIcdVNDRTZWeHlHUmdGaElhODM1TEFuMkxMNXg0MgwLEgZCYXR0bGUYgICIuen9kgoM",
+      "idx": 24,
+      "result": "W",
+      "rating": 2600,
+      "note": "",
+      "team": "mewtwo_mega_y:future_sight_plus,psycho_cut,psystrike,thunderbolt/dialga:draco_meteor,dragon_breath,iron_head/zacian_crowned_sword:behemoth_blade,close_combat,metal_claw",
+      "oppo_team": "kyogre_primal:avalanche,thunder,waterfall/necrozma_dusk_mane:dark_pulse,shadow_claw,sunsteel_strike/xerneas:close_combat,geomancy,moonblast"
+    },
+    {
+      "time": 1795209292.575,
+      "set_key": "agtnb2JhdHRsZWxvZ3I5CxIEVXNlciIcdVNDRTZWeHlHUmdGaElhODM1TEFuMkxMNXg0MgwLEgZCYXR0bGUYgICIuen9kgoM",
+      "idx": 25,
+      "result": "W",
+      "rating": 2600,
+      "note": "",
+      "team": "mewtwo_mega_y:future_sight_plus,psycho_cut,psystrike,thunderbolt/dialga:draco_meteor,dragon_breath,iron_head/zacian_crowned_sword:behemoth_blade,close_combat,metal_claw",
+      "oppo_team": "xerneas:close_combat,geomancy,moonblast/zekrom:dragon_breath,fusion_bolt,outrage/garchomp_mega:dragon_tail,earth_power,twister"
+    },
+    {
+      "time": 1795209292.575,
+      "set_key": "agtnb2JhdHRsZWxvZ3I5CxIEVXNlciIcdVNDRTZWeHlHUmdGaElhODM1TEFuMkxMNXg0MgwLEgZCYXR0bGUYgICIuen9kgoM",
+      "idx": 26,
+      "result": "L",
+      "rating": 2600,
+      "note": "",
+      "team": "mewtwo_mega_y:future_sight_plus,psycho_cut,psystrike,thunderbolt/dialga:draco_meteor,dragon_breath,iron_head/zacian_crowned_sword:behemoth_blade,close_combat,metal_claw",
+      "oppo_team": "xerneas:close_combat,geomancy,moonblast/keldeo_resolute:aqua_jet,low_kick,secret_sword/garchomp_mega:dragon_tail,earth_power,twister"
+    },
+    {
+      "time": 1795209292.575,
+      "set_key": "agtnb2JhdHRsZWxvZ3I5CxIEVXNlciIcdVNDRTZWeHlHUmdGaElhODM1TEFuMkxMNXg0MgwLEgZCYXR0bGUYgICIuen9kgoM",
+      "idx": 27,
+      "result": "L",
+      "rating": 2600,
+      "note": "",
+      "team": "mewtwo_mega_y:future_sight_plus,psycho_cut,psystrike,thunderbolt/dialga:draco_meteor,dragon_breath,iron_head/zacian_crowned_sword:behemoth_blade,close_combat,metal_claw",
+      "oppo_team": "dialga_origin:dragon_breath,iron_head,roar_of_time/zekrom:dragon_breath,fusion_bolt,outrage/groudon_primal:dragon_tail,fire_punch,precipice_blades"
+    },
+    {
+      "time": 1795209292.575,
+      "set_key": "agtnb2JhdHRsZWxvZ3I5CxIEVXNlciIcdVNDRTZWeHlHUmdGaElhODM1TEFuMkxMNXg0MgwLEgZCYXR0bGUYgICIuen9kgoM",
+      "idx": 28,
+      "result": "W",
+      "rating": 2600,
+      "note": "",
+      "team": "mewtwo_mega_y:future_sight_plus,psycho_cut,psystrike,thunderbolt/dialga:draco_meteor,dragon_breath,iron_head/zacian_crowned_sword:behemoth_blade,close_combat,metal_claw",
+      "oppo_team": "dialga_origin:dragon_breath,iron_head,roar_of_time/lugia:aeroblast,dragon_tail,earth_power/kyogre_primal:avalanche,thunder,waterfall"
+    },
+    {
+      "time": 1795209292.575,
+      "set_key": "agtnb2JhdHRsZWxvZ3I5CxIEVXNlciIcdVNDRTZWeHlHUmdGaElhODM1TEFuMkxMNXg0MgwLEgZCYXR0bGUYgICIuen9kgoM",
+      "idx": 29,
+      "result": "L",
+      "rating": 2600,
+      "note": "",
+      "team": "mewtwo_mega_y:future_sight_plus,psycho_cut,psystrike,thunderbolt/dialga:draco_meteor,dragon_breath,iron_head/zacian_crowned_sword:behemoth_blade,close_combat,metal_claw",
+      "oppo_team": "metagross_mega:fury_cutter/palkia_origin:aqua_tail,dragon_breath,spacial_rend/zacian_crowned_sword:behemoth_blade,close_combat,metal_claw"
+    },
+    {
+      "time": 1795170878.905,
+      "set_key": "agtnb2JhdHRsZWxvZ3I5CxIEVXNlciIcZWxOSWxicnNNQU5oNWVMTEF1TTNCWGpiZUpBMwwLEgZCYXR0bGUYgICIuenElAoM",
+      "idx": 0,
+      "result": "W",
+      "rating": 2100,
+      "note": "",
+      "team": "kyogre_primal:avalanche,thunder,waterfall/zacian_crowned_sword:behemoth_blade,close_combat,metal_claw/lugia:aeroblast,dragon_tail,earth_power",
+      "oppo_team": "keldeo_resolute:aqua_jet,low_kick,secret_sword/mewtwo_mega_y:future_sight_plus,psycho_cut,psystrike,thunderbolt/xerneas:close_combat,geomancy,moonblast"
+    },
+    {
+      "time": 1795170878.905,
+      "set_key": "agtnb2JhdHRsZWxvZ3I5CxIEVXNlciIcZWxOSWxicnNNQU5oNWVMTEF1TTNCWGpiZUpBMwwLEgZCYXR0bGUYgICIuenElAoM",
+      "idx": 1,
+      "result": "L",
+      "rating": 2100,
+      "note": "",
+      "team": "kyogre_primal:avalanche,thunder,waterfall/zacian_crowned_sword:behemoth_blade,close_combat,metal_claw/lugia:aeroblast,dragon_tail,earth_power",
+      "oppo_team": "gyarados_mega:aqua_tail,crunch,dragon_breath/necrozma_dawn_wings:dark_pulse,moongeist_beam,shadow_claw/metagross_mega:earthquake,meteor_mash,shadow_claw"
+    },
+    {
+      "time": 1795170878.905,
+      "set_key": "agtnb2JhdHRsZWxvZ3I5CxIEVXNlciIcZWxOSWxicnNNQU5oNWVMTEF1TTNCWGpiZUpBMwwLEgZCYXR0bGUYgICIuenElAoM",
+      "idx": 2,
+      "result": "L",
+      "rating": 2100,
+      "note": "",
+      "team": "kyogre_primal:avalanche,thunder,waterfall/zacian_crowned_sword:behemoth_blade,close_combat,metal_claw/lugia:aeroblast,dragon_tail,earth_power",
+      "oppo_team": "mewtwo_mega_y:future_sight_plus,psycho_cut,psystrike,thunderbolt/melmetal:double_iron_bash,dynamic_punch,thunder_shock/kyurem_white:dragon_breath,fusion_flare,ice_burn"
+    },
+    {
+      "time": 1795170878.905,
+      "set_key": "agtnb2JhdHRsZWxvZ3I5CxIEVXNlciIcZWxOSWxicnNNQU5oNWVMTEF1TTNCWGpiZUpBMwwLEgZCYXR0bGUYgICIuenElAoM",
+      "idx": 3,
+      "result": "W",
+      "rating": 2100,
+      "note": "",
+      "team": "kyogre_primal:avalanche,thunder,waterfall/zacian_crowned_sword:behemoth_blade,close_combat,metal_claw/lugia:aeroblast,dragon_tail,earth_power",
+      "oppo_team": "kingambit:foul_play,iron_head,low_kick/primarina:charm/kyogre_primal:avalanche,thunder,waterfall"
+    },
+    {
+      "time": 1795170878.905,
+      "set_key": "agtnb2JhdHRsZWxvZ3I5CxIEVXNlciIcZWxOSWxicnNNQU5oNWVMTEF1TTNCWGpiZUpBMwwLEgZCYXR0bGUYgICIuenElAoM",
+      "idx": 4,
+      "result": "W",
+      "rating": 2100,
+      "note": "",
+      "team": "kyogre_primal:avalanche,thunder,waterfall/zacian_crowned_sword:behemoth_blade,close_combat,metal_claw/lugia:aeroblast,dragon_tail,earth_power",
+      "oppo_team": "kyogre_primal:avalanche,thunder,waterfall/dialga_origin:dragon_breath,iron_head,roar_of_time/zacian_crowned_sword:behemoth_blade,close_combat,metal_claw"
+    },
+    {
+      "time": 1795170878.905,
+      "set_key": "agtnb2JhdHRsZWxvZ3I5CxIEVXNlciIcZWxOSWxicnNNQU5oNWVMTEF1TTNCWGpiZUpBMwwLEgZCYXR0bGUYgICIuenElAoM",
+      "idx": 5,
+      "result": "L",
+      "rating": 2100,
+      "note": "",
+      "team": "kyogre_primal:avalanche,thunder,waterfall/zacian_crowned_sword:behemoth_blade,close_combat,metal_claw/lugia:aeroblast,dragon_tail,earth_power",
+      "oppo_team": "gyarados_mega:aqua_tail,crunch,dragon_breath/raikou:volt_switch/ho_oh:brave_bird,incinerate,sacred_fire"
+    },
+    {
+      "time": 1795170878.905,
+      "set_key": "agtnb2JhdHRsZWxvZ3I5CxIEVXNlciIcZWxOSWxicnNNQU5oNWVMTEF1TTNCWGpiZUpBMwwLEgZCYXR0bGUYgICIuenElAoM",
+      "idx": 6,
+      "result": "W",
+      "rating": 2100,
+      "note": "",
+      "team": "kyogre_primal:avalanche,thunder,waterfall/zacian_crowned_sword:behemoth_blade,close_combat,metal_claw/lugia:aeroblast,dragon_tail,earth_power",
+      "oppo_team": "gyarados_mega:aqua_tail,crunch,dragon_breath/ho_oh:brave_bird,incinerate,sacred_fire/zacian_crowned_sword:behemoth_blade,close_combat,metal_claw"
+    },
+    {
+      "time": 1795170878.905,
+      "set_key": "agtnb2JhdHRsZWxvZ3I5CxIEVXNlciIcZWxOSWxicnNNQU5oNWVMTEF1TTNCWGpiZUpBMwwLEgZCYXR0bGUYgICIuenElAoM",
+      "idx": 7,
+      "result": "W",
+      "rating": 2100,
+      "note": "",
+      "team": "kyogre_primal:avalanche,thunder,waterfall/zacian_crowned_sword:behemoth_blade,close_combat,metal_claw/lugia:aeroblast,dragon_tail,earth_power",
+      "oppo_team": "kyogre_primal:avalanche,thunder,waterfall/dialga_origin:dragon_breath,iron_head,roar_of_time/zacian_crowned_sword:behemoth_blade,close_combat,metal_claw"
+    },
+    {
+      "time": 1795170878.905,
+      "set_key": "agtnb2JhdHRsZWxvZ3I5CxIEVXNlciIcZWxOSWxicnNNQU5oNWVMTEF1TTNCWGpiZUpBMwwLEgZCYXR0bGUYgICIuenElAoM",
+      "idx": 8,
+      "result": "L",
+      "rating": 2100,
+      "note": "",
+      "team": "kyogre_primal:avalanche,thunder,waterfall/zacian_crowned_sword:behemoth_blade,close_combat,metal_claw/lugia:aeroblast,dragon_tail,earth_power",
+      "oppo_team": "gyarados_mega:aqua_tail,crunch,dragon_breath/yveltal:dark_pulse,oblivion_wing,sucker_punch/mewtwo:psycho_cut,psystrike,shadow_ball"
+    },
+    {
+      "time": 1795170878.905,
+      "set_key": "agtnb2JhdHRsZWxvZ3I5CxIEVXNlciIcZWxOSWxicnNNQU5oNWVMTEF1TTNCWGpiZUpBMwwLEgZCYXR0bGUYgICIuenElAoM",
+      "idx": 9,
+      "result": "W",
+      "rating": 2100,
+      "note": "",
+      "team": "kyogre_primal:avalanche,thunder,waterfall/zacian_crowned_sword:behemoth_blade,close_combat,metal_claw/lugia:aeroblast,dragon_tail,earth_power",
+      "oppo_team": "zacian_crowned_sword:behemoth_blade,close_combat,metal_claw/lugia:aeroblast,dragon_tail,earth_power/mewtwo_mega_y:future_sight_plus,psycho_cut,psystrike,thunderbolt"
+    }
+  ]
+}

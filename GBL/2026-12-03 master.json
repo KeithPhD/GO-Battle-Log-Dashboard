@@ -1,0 +1,1385 @@
+{
+  "league": "master",
+  "records": [
+    {
+      "time": 1796155030.955,
+      "set_key": "agtnb2JhdHRsZWxvZ3I5CxIEVXNlciIcMnoyYjAzVFVUUlpkUmN0UzRVUlBtM052cFRGMgwLEgZCYXR0bGUYgICI-YSCiwoM",
+      "idx": 0,
+      "result": "W",
+      "rating": 0,
+      "note": "",
+      "team": "zacian_crowned_sword:behemoth_blade,close_combat,metal_claw/kyogre:avalanche,origin_pulse,waterfall/groudon:dragon_tail,fire_punch,precipice_blades",
+      "oppo_team": "garchomp:dragon_tail,earth_power,twister/melmetal:double_iron_bash,dynamic_punch,thunder_shock/metagross:earthquake,meteor_mash,shadow_claw"
+    },
+    {
+      "time": 1796154773.717,
+      "set_key": "agtnb2JhdHRsZWxvZ3I5CxIEVXNlciIcMnoyYjAzVFVUUlpkUmN0UzRVUlBtM052cFRGMgwLEgZCYXR0bGUYgICI-dOYjAoM",
+      "idx": 0,
+      "result": "W",
+      "rating": 0,
+      "note": "",
+      "team": "zacian_crowned_sword:behemoth_blade,close_combat,metal_claw/kyogre:avalanche,origin_pulse,waterfall/groudon:dragon_tail,fire_punch,precipice_blades",
+      "oppo_team": "kyurem_black:dragon_tail,freeze_shock,fusion_bolt/zacian_crowned_sword:behemoth_blade,close_combat,metal_claw/garchomp:dragon_tail,earth_power,twister"
+    },
+    {
+      "time": 1796154598.988,
+      "set_key": "agtnb2JhdHRsZWxvZ3I5CxIEVXNlciIcMnoyYjAzVFVUUlpkUmN0UzRVUlBtM052cFRGMgwLEgZCYXR0bGUYgICIpb3niQoM",
+      "idx": 0,
+      "result": "L",
+      "rating": 0,
+      "note": "",
+      "team": "zacian_crowned_sword:behemoth_blade,close_combat,metal_claw/kyogre:avalanche,origin_pulse,waterfall/groudon:dragon_tail,fire_punch,precipice_blades",
+      "oppo_team": "metagross:earthquake,meteor_mash,shadow_claw/kyogre:avalanche,origin_pulse,waterfall/?:"
+    },
+    {
+      "time": 1796154431.582,
+      "set_key": "agtnb2JhdHRsZWxvZ3I5CxIEVXNlciIcMnoyYjAzVFVUUlpkUmN0UzRVUlBtM052cFRGMgwLEgZCYXR0bGUYgICIuY7wgwoM",
+      "idx": 0,
+      "result": "W",
+      "rating": 0,
+      "note": "",
+      "team": "zacian_crowned_sword:behemoth_blade,close_combat,metal_claw/kyogre:avalanche,origin_pulse,waterfall/groudon:dragon_tail,fire_punch,precipice_blades",
+      "oppo_team": "gyarados:aqua_tail,crunch,dragon_breath/heracross:fury_cutter,rock_tomb,upper_hand/rhyperior:drill_run,mud_slap,rock_wrecker"
+    },
+    {
+      "time": 1796154274.952,
+      "set_key": "agtnb2JhdHRsZWxvZ3I5CxIEVXNlciIcMnoyYjAzVFVUUlpkUmN0UzRVUlBtM052cFRGMgwLEgZCYXR0bGUYgICIpb2DkAoM",
+      "idx": 0,
+      "result": "W",
+      "rating": 0,
+      "note": "",
+      "team": "zacian_crowned_sword:behemoth_blade,close_combat,metal_claw/kyogre:avalanche,origin_pulse,waterfall/groudon:dragon_tail,fire_punch,precipice_blades",
+      "oppo_team": "palkia_origin:aqua_tail,dragon_breath,spacial_rend/zacian_crowned_sword:behemoth_blade,close_combat,metal_claw/mewtwo:psycho_cut,psystrike,shadow_ball"
+    },
+    {
+      "time": 1796154035.931,
+      "set_key": "agtnb2JhdHRsZWxvZ3I5CxIEVXNlciIcMnoyYjAzVFVUUlpkUmN0UzRVUlBtM052cFRGMgwLEgZCYXR0bGUYgICIhd7SggoM",
+      "idx": 0,
+      "result": "W",
+      "rating": 0,
+      "note": "",
+      "team": "zacian_crowned_sword:behemoth_blade,close_combat,metal_claw/kyogre:avalanche,origin_pulse,waterfall/groudon:dragon_tail,fire_punch,precipice_blades",
+      "oppo_team": "arcanine:bite,crunch,wild_charge/dragonite:dragon_breath,super_power,thunder_punch/espeon:confusion,psychic_fangs,shadow_ball"
+    },
+    {
+      "time": 1796153661.759,
+      "set_key": "agtnb2JhdHRsZWxvZ3I5CxIEVXNlciIcMnoyYjAzVFVUUlpkUmN0UzRVUlBtM052cFRGMgwLEgZCYXR0bGUYgICI-ZOPlQoM",
+      "idx": 0,
+      "result": "W",
+      "rating": 0,
+      "note": "",
+      "team": "zacian_crowned_sword:behemoth_blade,close_combat,metal_claw/kyogre:avalanche,origin_pulse,waterfall/groudon:dragon_tail,fire_punch,precipice_blades",
+      "oppo_team": "melmetal:double_iron_bash,dynamic_punch,thunder_shock/groudon:dragon_tail,fire_punch,precipice_blades/mewtwo:psycho_cut,psystrike,shadow_ball"
+    },
+    {
+      "time": 1796153508.115,
+      "set_key": "agtnb2JhdHRsZWxvZ3I5CxIEVXNlciIcMnoyYjAzVFVUUlpkUmN0UzRVUlBtM052cFRGMgwLEgZCYXR0bGUYgICIufaXnAoM",
+      "idx": 0,
+      "result": "L",
+      "rating": 0,
+      "note": "",
+      "team": "zacian_crowned_sword:behemoth_blade,close_combat,metal_claw/kyogre:avalanche,origin_pulse,waterfall/groudon:dragon_tail,fire_punch,precipice_blades",
+      "oppo_team": "palkia_origin:aqua_tail,dragon_breath,spacial_rend/zacian_crowned_sword:behemoth_blade,close_combat,metal_claw/mewtwo:psycho_cut,psystrike,shadow_ball"
+    },
+    {
+      "time": 1796144706.969,
+      "set_key": "agtnb2JhdHRsZWxvZ3I5CxIEVXNlciIcTGZWWlJyallqcWY0UjdxNThMWnBDMkNlZ2Z2MQwLEgZCYXR0bGUYgICIhfWNlAkM",
+      "idx": 0,
+      "result": "W",
+      "rating": 2700,
+      "note": "",
+      "team": "xerneas:close_combat,geomancy,moonblast/reshiram:draco_meteor,dragon_breath,fusion_flare/kyogre:avalanche,origin_pulse,waterfall",
+      "oppo_team": "xerneas:close_combat,geomancy,moonblast/kyogre:avalanche,origin_pulse,waterfall/reshiram:draco_meteor,dragon_breath,fusion_flare"
+    },
+    {
+      "time": 1796144427.472,
+      "set_key": "agtnb2JhdHRsZWxvZ3I5CxIEVXNlciIcTGZWWlJyallqcWY0UjdxNThMWnBDMkNlZ2Z2MQwLEgZCYXR0bGUYgICIpb2ZgQoM",
+      "idx": 0,
+      "result": "W",
+      "rating": 2700,
+      "note": "",
+      "team": "xerneas:close_combat,geomancy,moonblast/reshiram:draco_meteor,dragon_breath,fusion_flare/kyogre:avalanche,origin_pulse,waterfall",
+      "oppo_team": "kyurem_white:dragon_breath,fusion_flare,ice_burn/zacian_crowned_sword:behemoth_blade,close_combat,metal_claw/metagross:earthquake,meteor_mash,shadow_claw"
+    },
+    {
+      "time": 1796144217.43,
+      "set_key": "agtnb2JhdHRsZWxvZ3I5CxIEVXNlciIcTGZWWlJyallqcWY0UjdxNThMWnBDMkNlZ2Z2MQwLEgZCYXR0bGUYgICIpfDUmAoM",
+      "idx": 0,
+      "result": "L",
+      "rating": 2700,
+      "note": "",
+      "team": "xerneas:close_combat,geomancy,moonblast/reshiram:draco_meteor,dragon_breath,fusion_flare/kyogre:avalanche,origin_pulse,waterfall",
+      "oppo_team": "xerneas:close_combat,geomancy,moonblast/lunala:moonblast,shadow_ball,shadow_claw/kyogre:avalanche,origin_pulse,waterfall"
+    },
+    {
+      "time": 1796143974.527,
+      "set_key": "agtnb2JhdHRsZWxvZ3I5CxIEVXNlciIcTGZWWlJyallqcWY0UjdxNThMWnBDMkNlZ2Z2MQwLEgZCYXR0bGUYgICIhY-llwoM",
+      "idx": 0,
+      "result": "W",
+      "rating": 2700,
+      "note": "",
+      "team": "xerneas:close_combat,geomancy,moonblast/reshiram:draco_meteor,dragon_breath,fusion_flare/kyogre:avalanche,origin_pulse,waterfall",
+      "oppo_team": "palkia_origin:aqua_tail,dragon_breath,spacial_rend/dialga_origin:dragon_breath,iron_head,roar_of_time/zacian_crowned_sword:behemoth_blade,close_combat,metal_claw"
+    },
+    {
+      "time": 1796143726.155,
+      "set_key": "agtnb2JhdHRsZWxvZ3I5CxIEVXNlciIcTGZWWlJyallqcWY0UjdxNThMWnBDMkNlZ2Z2MQwLEgZCYXR0bGUYgICIhYLOmwoM",
+      "idx": 0,
+      "result": "W",
+      "rating": 2700,
+      "note": "",
+      "team": "xerneas:close_combat,geomancy,moonblast/reshiram:draco_meteor,dragon_breath,fusion_flare/kyogre:avalanche,origin_pulse,waterfall",
+      "oppo_team": "keldeo_ordinary:aqua_jet,low_kick,sacred_sword/xerneas:close_combat,geomancy,moonblast/reshiram:draco_meteor,dragon_breath,fusion_flare"
+    },
+    {
+      "time": 1796143500.029,
+      "set_key": "agtnb2JhdHRsZWxvZ3I5CxIEVXNlciIcTGZWWlJyallqcWY0UjdxNThMWnBDMkNlZ2Z2MQwLEgZCYXR0bGUYgICIhYKyigoM",
+      "idx": 0,
+      "result": "L",
+      "rating": 2700,
+      "note": "",
+      "team": "rhyperior_shadow:drill_run,mud_slap,rock_wrecker/lunala:moonblast,shadow_ball,shadow_claw/reshiram:draco_meteor,dragon_breath,fusion_flare",
+      "oppo_team": "keldeo_resolute:aqua_jet,low_kick,secret_sword/necrozma_dusk_mane:dark_pulse,shadow_claw,sunsteel_strike/lunala:moonblast,shadow_ball,shadow_claw"
+    },
+    {
+      "time": 1796143304.954,
+      "set_key": "agtnb2JhdHRsZWxvZ3I5CxIEVXNlciIcTGZWWlJyallqcWY0UjdxNThMWnBDMkNlZ2Z2MQwLEgZCYXR0bGUYgICIpYGNhgoM",
+      "idx": 0,
+      "result": "L",
+      "rating": 2700,
+      "note": "",
+      "team": "rhyperior_shadow:drill_run,mud_slap,rock_wrecker/lunala:moonblast,shadow_ball,shadow_claw/reshiram:draco_meteor,dragon_breath,fusion_flare",
+      "oppo_team": "metagross:earthquake,meteor_mash,shadow_claw/gyarados:aqua_tail,crunch,dragon_breath/ursaluna:high_horsepower,ice_punch,scratch"
+    },
+    {
+      "time": 1796139433.444,
+      "set_key": "agtnb2JhdHRsZWxvZ3I5CxIEVXNlciIcMnoyYjAzVFVUUlpkUmN0UzRVUlBtM052cFRGMgwLEgZCYXR0bGUYgICIhZ6GiAkM",
+      "idx": 0,
+      "result": "W",
+      "rating": 0,
+      "note": "",
+      "team": "zacian_crowned_sword:behemoth_blade,close_combat,metal_claw/kyogre:avalanche,origin_pulse,waterfall/groudon:dragon_tail,fire_punch,precipice_blades",
+      "oppo_team": "zacian_crowned_sword:behemoth_blade,close_combat,metal_claw/dialga_origin:dragon_breath,iron_head,roar_of_time/groudon:dragon_tail,fire_punch,precipice_blades"
+    },
+    {
+      "time": 1796139254.468,
+      "set_key": "agtnb2JhdHRsZWxvZ3I5CxIEVXNlciIcMnoyYjAzVFVUUlpkUmN0UzRVUlBtM052cFRGMgwLEgZCYXR0bGUYgICIhZ6_jAoM",
+      "idx": 0,
+      "result": "W",
+      "rating": 0,
+      "note": "",
+      "team": "zacian_crowned_sword:behemoth_blade,close_combat,metal_claw/kyogre:avalanche,origin_pulse,waterfall/groudon:dragon_tail,fire_punch,precipice_blades",
+      "oppo_team": "arcanine:bite,crunch,wild_charge/haxorus:dragon_claw,dragon_tail,night_slash/darmanitan_standard:incinerate,overheat,rock_slide"
+    },
+    {
+      "time": 1796139055.653,
+      "set_key": "agtnb2JhdHRsZWxvZ3I5CxIEVXNlciIcMnoyYjAzVFVUUlpkUmN0UzRVUlBtM052cFRGMgwLEgZCYXR0bGUYgICIpZKUkAoM",
+      "idx": 0,
+      "result": "W",
+      "rating": 0,
+      "note": "",
+      "team": "zacian_crowned_sword:behemoth_blade,close_combat,metal_claw/kyogre:avalanche,origin_pulse,waterfall/groudon:dragon_tail,fire_punch,precipice_blades",
+      "oppo_team": "melmetal:double_iron_bash,dynamic_punch,thunder_shock/annihilape:counter,ice_punch,rage_fist/togekiss:aura_sphere,dazzling_gleam,peck"
+    },
+    {
+      "time": 1796138857.812,
+      "set_key": "agtnb2JhdHRsZWxvZ3I5CxIEVXNlciIcMnoyYjAzVFVUUlpkUmN0UzRVUlBtM052cFRGMgwLEgZCYXR0bGUYgICIpZKAgQoM",
+      "idx": 0,
+      "result": "D",
+      "rating": 0,
+      "note": "",
+      "team": "zacian_crowned_sword:behemoth_blade,close_combat,metal_claw/kyogre:avalanche,origin_pulse,waterfall/groudon:dragon_tail,fire_punch,precipice_blades",
+      "oppo_team": "kyurem_white:dragon_breath,fusion_flare,ice_burn/reshiram:draco_meteor,dragon_breath,fusion_flare/kyogre:avalanche,origin_pulse,waterfall"
+    },
+    {
+      "time": 1796138639.444,
+      "set_key": "agtnb2JhdHRsZWxvZ3I5CxIEVXNlciIcMnoyYjAzVFVUUlpkUmN0UzRVUlBtM052cFRGMgwLEgZCYXR0bGUYgICIpbC7kAoM",
+      "idx": 0,
+      "result": "L",
+      "rating": 0,
+      "note": "",
+      "team": "zacian_crowned_sword:behemoth_blade,close_combat,metal_claw/kyogre:avalanche,origin_pulse,waterfall/groudon:dragon_tail,fire_punch,precipice_blades",
+      "oppo_team": "dialga_origin:dragon_breath,iron_head,roar_of_time/kyurem_white:dragon_breath,fusion_flare,ice_burn/groudon:dragon_tail,fire_punch,precipice_blades"
+    },
+    {
+      "time": 1796117911.433,
+      "set_key": "agtnb2JhdHRsZWxvZ3I5CxIEVXNlciIcQlRleUI3RmtaR2FMa3BxMHNjM2RCVlhqZktlMgwLEgZCYXR0bGUYgICI2eemjQoM",
+      "idx": 0,
+      "result": "W",
+      "rating": 2400,
+      "note": "",
+      "team": "palkia_origin:aqua_tail,dragon_breath,spacial_rend/ho_oh:brave_bird,incinerate,sacred_fire/primarina:charm,hydro_cannon,moonblast",
+      "oppo_team": "ho_oh:brave_bird,incinerate,sacred_fire/dialga_origin:dragon_breath,iron_head,roar_of_time/kyurem_white:dragon_breath,fusion_flare,ice_burn"
+    },
+    {
+      "time": 1796117578.314,
+      "set_key": "agtnb2JhdHRsZWxvZ3I5CxIEVXNlciIcQlRleUI3RmtaR2FMa3BxMHNjM2RCVlhqZktlMgwLEgZCYXR0bGUYgICIhY_qmwoM",
+      "idx": 0,
+      "result": "W",
+      "rating": 2400,
+      "note": "",
+      "team": "palkia_origin:aqua_tail,dragon_breath,spacial_rend/ho_oh:brave_bird,incinerate,sacred_fire/primarina:charm,hydro_cannon,moonblast",
+      "oppo_team": "necrozma_dusk_mane:dark_pulse,shadow_claw,sunsteel_strike/eternatus:dragon_tail,dynamax_cannon,flamethrower/xerneas:close_combat,geomancy,moonblast"
+    },
+    {
+      "time": 1796113587.591,
+      "set_key": "agtnb2JhdHRsZWxvZ3I5CxIEVXNlciIceDFIVFpYSmlVTVpFQ01FZ0ZDeDBJVGNsQVBOMgwLEgZCYXR0bGUYgICIpbCtgQoM",
+      "idx": 0,
+      "result": "W",
+      "rating": 2500,
+      "note": "",
+      "team": "palkia_origin:aqua_tail,dragon_breath,spacial_rend/lunala:moonblast,shadow_ball,shadow_claw/reshiram:draco_meteor,dragon_breath,fusion_flare",
+      "oppo_team": "zacian_crowned_sword:behemoth_blade,close_combat,metal_claw/kyurem_black:dragon_tail,freeze_shock,fusion_bolt/ho_oh:brave_bird,incinerate,sacred_fire"
+    },
+    {
+      "time": 1796113397.913,
+      "set_key": "agtnb2JhdHRsZWxvZ3I5CxIEVXNlciIceDFIVFpYSmlVTVpFQ01FZ0ZDeDBJVGNsQVBOMgwLEgZCYXR0bGUYgICIhY-MigoM",
+      "idx": 0,
+      "result": "L",
+      "rating": 2500,
+      "note": "",
+      "team": "palkia_origin:aqua_tail,dragon_breath,spacial_rend/lunala:moonblast,shadow_ball,shadow_claw/reshiram:draco_meteor,dragon_breath,fusion_flare",
+      "oppo_team": "palkia_origin:aqua_tail,dragon_breath,spacial_rend/zacian_crowned_sword:behemoth_blade,close_combat,metal_claw/?:"
+    },
+    {
+      "time": 1796111788.168,
+      "set_key": "agtnb2JhdHRsZWxvZ3I5CxIEVXNlciIcZWxOSWxicnNNQU5oNWVMTEF1TTNCWGpiZUpBMwwLEgZCYXR0bGUYgICIxbvEnwoM",
+      "idx": 0,
+      "result": "L",
+      "rating": 3000,
+      "note": "",
+      "team": "zacian_crowned_sword:behemoth_blade,close_combat,metal_claw/palkia_origin:aqua_tail,dragon_breath,spacial_rend/reshiram:draco_meteor,dragon_breath,fusion_flare",
+      "oppo_team": "zacian_crowned_sword:behemoth_blade,close_combat,metal_claw/dialga:draco_meteor,dragon_breath,iron_head/yveltal:dark_pulse,oblivion_wing,sucker_punch"
+    },
+    {
+      "time": 1796111788.168,
+      "set_key": "agtnb2JhdHRsZWxvZ3I5CxIEVXNlciIcZWxOSWxicnNNQU5oNWVMTEF1TTNCWGpiZUpBMwwLEgZCYXR0bGUYgICIxbvEnwoM",
+      "idx": 1,
+      "result": "W",
+      "rating": 3000,
+      "note": "",
+      "team": "zacian_crowned_sword:behemoth_blade,close_combat,metal_claw/palkia_origin:aqua_tail,dragon_breath,spacial_rend/reshiram:draco_meteor,dragon_breath,fusion_flare",
+      "oppo_team": "dragonite:dragon_breath,super_power,thunder_punch/zamazenta_crowned_shield:behemoth_bash,close_combat,ice_fang/zacian_crowned_sword:behemoth_blade,close_combat,metal_claw"
+    },
+    {
+      "time": 1796110408.088,
+      "set_key": "agtnb2JhdHRsZWxvZ3I5CxIEVXNlciIceDFIVFpYSmlVTVpFQ01FZ0ZDeDBJVGNsQVBOMgwLEgZCYXR0bGUYgICIufXqlQoM",
+      "idx": 0,
+      "result": "W",
+      "rating": 2500,
+      "note": "",
+      "team": "palkia_origin:aqua_tail,dragon_breath,spacial_rend/lunala:moonblast,shadow_ball,shadow_claw/reshiram:draco_meteor,dragon_breath,fusion_flare",
+      "oppo_team": "ho_oh:brave_bird,incinerate,sacred_fire/garchomp:dragon_tail,earth_power,twister/zamazenta_crowned_shield:behemoth_bash,close_combat,ice_fang"
+    },
+    {
+      "time": 1796110224.567,
+      "set_key": "agtnb2JhdHRsZWxvZ3I5CxIEVXNlciIceDFIVFpYSmlVTVpFQ01FZ0ZDeDBJVGNsQVBOMgwLEgZCYXR0bGUYgICIufbZlAoM",
+      "idx": 0,
+      "result": "W",
+      "rating": 2500,
+      "note": "",
+      "team": "palkia_origin:aqua_tail,dragon_breath,spacial_rend/lunala:moonblast,shadow_ball,shadow_claw/reshiram:draco_meteor,dragon_breath,fusion_flare",
+      "oppo_team": "kyurem_white:dragon_breath,fusion_flare,ice_burn/reshiram:draco_meteor,dragon_breath,fusion_flare/kyogre:avalanche,origin_pulse,waterfall"
+    },
+    {
+      "time": 1796110007.689,
+      "set_key": "agtnb2JhdHRsZWxvZ3I5CxIEVXNlciIceDFIVFpYSmlVTVpFQ01FZ0ZDeDBJVGNsQVBOMgwLEgZCYXR0bGUYgICIhfyRlQkM",
+      "idx": 0,
+      "result": "W",
+      "rating": 2500,
+      "note": "",
+      "team": "palkia_origin:aqua_tail,dragon_breath,spacial_rend/lunala:moonblast,shadow_ball,shadow_claw/reshiram:draco_meteor,dragon_breath,fusion_flare",
+      "oppo_team": "garchomp:dragon_tail,earth_power,twister/ursaluna:high_horsepower,ice_punch,scratch/xerneas:close_combat,geomancy,moonblast"
+    },
+    {
+      "time": 1796109741.207,
+      "set_key": "agtnb2JhdHRsZWxvZ3I5CxIEVXNlciIceDFIVFpYSmlVTVpFQ01FZ0ZDeDBJVGNsQVBOMgwLEgZCYXR0bGUYgICIpeLNjgoM",
+      "idx": 0,
+      "result": "L",
+      "rating": 2500,
+      "note": "",
+      "team": "palkia_origin:aqua_tail,dragon_breath,spacial_rend/lunala:moonblast,shadow_ball,shadow_claw/reshiram:draco_meteor,dragon_breath,fusion_flare",
+      "oppo_team": "kyurem_white:dragon_breath,fusion_flare,ice_burn/zacian_crowned_sword:behemoth_blade,close_combat,metal_claw/metagross:earthquake,meteor_mash,shadow_claw"
+    },
+    {
+      "time": 1796109626.559,
+      "set_key": "agtnb2JhdHRsZWxvZ3I5CxIEVXNlciIceDFIVFpYSmlVTVpFQ01FZ0ZDeDBJVGNsQVBOMgwLEgZCYXR0bGUYgICIpbCxnwoM",
+      "idx": 0,
+      "result": "L",
+      "rating": 2500,
+      "note": "",
+      "team": "palkia_origin:aqua_tail,dragon_breath,spacial_rend/lunala:moonblast,shadow_ball,shadow_claw/reshiram:draco_meteor,dragon_breath,fusion_flare",
+      "oppo_team": "xerneas:close_combat,geomancy,moonblast/zacian_crowned_sword:behemoth_blade,close_combat,metal_claw/?:"
+    },
+    {
+      "time": 1796109626.559,
+      "set_key": "agtnb2JhdHRsZWxvZ3I5CxIEVXNlciIceDFIVFpYSmlVTVpFQ01FZ0ZDeDBJVGNsQVBOMgwLEgZCYXR0bGUYgICIpbCxnwoM",
+      "idx": 1,
+      "result": "L",
+      "rating": 2500,
+      "note": "",
+      "team": "palkia_origin:aqua_tail,dragon_breath,spacial_rend/lunala:moonblast,shadow_ball,shadow_claw/reshiram:draco_meteor,dragon_breath,fusion_flare",
+      "oppo_team": "metagross:earthquake,meteor_mash,shadow_claw/dialga_origin:dragon_breath,iron_head,roar_of_time/palkia_origin:aqua_tail,dragon_breath,spacial_rend"
+    },
+    {
+      "time": 1796109117.737,
+      "set_key": "agtnb2JhdHRsZWxvZ3I5CxIEVXNlciIceDFIVFpYSmlVTVpFQ01FZ0ZDeDBJVGNsQVBOMgwLEgZCYXR0bGUYgICIhY-QkwoM",
+      "idx": 0,
+      "result": "",
+      "rating": 2500,
+      "note": "",
+      "team": "palkia_origin:aqua_tail,dragon_breath,spacial_rend/necrozma_dawn_wings:dark_pulse,moongeist_beam,shadow_claw/metagross_shadow:earthquake,meteor_mash,shadow_claw",
+      "oppo_team": "xerneas:close_combat,geomancy,moonblast/palkia_origin:aqua_tail,dragon_breath,spacial_rend/reshiram:draco_meteor,dragon_breath,fusion_flare"
+    },
+    {
+      "time": 1796107542.735,
+      "set_key": "agtnb2JhdHRsZWxvZ3I5CxIEVXNlciIcTGZWWlJyallqcWY0UjdxNThMWnBDMkNlZ2Z2MQwLEgZCYXR0bGUYgICIuaeBnAoM",
+      "idx": 0,
+      "result": "L",
+      "rating": 2700,
+      "note": "",
+      "team": "rhyperior_shadow:drill_run,mud_slap,rock_wrecker/lunala:moonblast,shadow_ball,shadow_claw/reshiram:draco_meteor,dragon_breath,fusion_flare",
+      "oppo_team": "palkia_origin:aqua_tail,dragon_breath,spacial_rend/zacian_crowned_sword:behemoth_blade,close_combat,metal_claw/kyogre:avalanche,origin_pulse,waterfall"
+    },
+    {
+      "time": 1796107274.568,
+      "set_key": "agtnb2JhdHRsZWxvZ3I5CxIEVXNlciIcTGZWWlJyallqcWY0UjdxNThMWnBDMkNlZ2Z2MQwLEgZCYXR0bGUYgICIpeLRlwoM",
+      "idx": 0,
+      "result": "W",
+      "rating": 2700,
+      "note": "",
+      "team": "rhyperior_shadow:drill_run,mud_slap,rock_wrecker/lunala:moonblast,shadow_ball,shadow_claw/reshiram:draco_meteor,dragon_breath,fusion_flare",
+      "oppo_team": "xerneas:close_combat,geomancy,moonblast/reshiram:draco_meteor,dragon_breath,fusion_flare/?:"
+    },
+    {
+      "time": 1796107111.716,
+      "set_key": "agtnb2JhdHRsZWxvZ3I5CxIEVXNlciIcTGZWWlJyallqcWY0UjdxNThMWnBDMkNlZ2Z2MQwLEgZCYXR0bGUYgICIxaSnkgoM",
+      "idx": 0,
+      "result": "W",
+      "rating": 2700,
+      "note": "",
+      "team": "rhyperior_shadow:drill_run,mud_slap,rock_wrecker/lunala:moonblast,shadow_ball,shadow_claw/reshiram:draco_meteor,dragon_breath,fusion_flare",
+      "oppo_team": "ursaluna:high_horsepower,ice_punch,scratch/dialga_origin:dragon_breath,iron_head,roar_of_time/necrozma_dawn_wings:dark_pulse,moongeist_beam,shadow_claw"
+    },
+    {
+      "time": 1796106879.283,
+      "set_key": "agtnb2JhdHRsZWxvZ3I5CxIEVXNlciIcTGZWWlJyallqcWY0UjdxNThMWnBDMkNlZ2Z2MQwLEgZCYXR0bGUYgICIxaT2jQkM",
+      "idx": 0,
+      "result": "L",
+      "rating": 2700,
+      "note": "",
+      "team": "rhyperior_shadow:drill_run,mud_slap,rock_wrecker/lunala:moonblast,shadow_ball,shadow_claw/reshiram:draco_meteor,dragon_breath,fusion_flare",
+      "oppo_team": "kyurem_black:freeze_shock,fusion_bolt,shadow_claw/dialga:draco_meteor,dragon_breath,iron_head/eternatus:dragon_tail,dynamax_cannon,flamethrower"
+    },
+    {
+      "time": 1796106682.61,
+      "set_key": "agtnb2JhdHRsZWxvZ3I5CxIEVXNlciIcTGZWWlJyallqcWY0UjdxNThMWnBDMkNlZ2Z2MQwLEgZCYXR0bGUYgICIhYKkkwoM",
+      "idx": 0,
+      "result": "W",
+      "rating": 2700,
+      "note": "",
+      "team": "rhyperior_shadow:drill_run,mud_slap,rock_wrecker/lunala:moonblast,shadow_ball,shadow_claw/reshiram:draco_meteor,dragon_breath,fusion_flare",
+      "oppo_team": "zacian_crowned_sword:behemoth_blade,close_combat,metal_claw/palkia_origin:aqua_tail,dragon_breath,spacial_rend/eternatus:dragon_tail,dynamax_cannon,flamethrower"
+    },
+    {
+      "time": 1796106429.834,
+      "set_key": "agtnb2JhdHRsZWxvZ3I5CxIEVXNlciIcTGZWWlJyallqcWY0UjdxNThMWnBDMkNlZ2Z2MQwLEgZCYXR0bGUYgICI2ef8lAoM",
+      "idx": 0,
+      "result": "W",
+      "rating": 2700,
+      "note": "",
+      "team": "rhyperior_shadow:drill_run,mud_slap,rock_wrecker/lunala:moonblast,shadow_ball,shadow_claw/reshiram:draco_meteor,dragon_breath,fusion_flare",
+      "oppo_team": "xerneas:close_combat,geomancy,moonblast/lunala:moonblast,shadow_ball,shadow_claw/keldeo_resolute:aqua_jet,low_kick,secret_sword"
+    },
+    {
+      "time": 1796106356.577,
+      "set_key": "agtnb2JhdHRsZWxvZ3I5CxIEVXNlciIcR0RRbVJLVnNHc1JDdXNjT2xqejBzSVRHMmIzMgwLEgZCYXR0bGUYgICI-YTYkgoM",
+      "idx": 0,
+      "result": "W",
+      "rating": 2700,
+      "note": "",
+      "team": "palkia_origin:aqua_tail,dragon_breath,spacial_rend/reshiram:crunch,dragon_breath,fusion_flare/lunala:moonblast,shadow_ball,shadow_claw",
+      "oppo_team": "garchomp_shadow:mud_shot/ursaluna_shadow:high_horsepower,ice_punch,scratch/ho_oh_shadow:brave_bird,incinerate,sacred_fire"
+    },
+    {
+      "time": 1796106248.541,
+      "set_key": "agtnb2JhdHRsZWxvZ3I5CxIEVXNlciIcTGZWWlJyallqcWY0UjdxNThMWnBDMkNlZ2Z2MQwLEgZCYXR0bGUYgICI-fjPgwoM",
+      "idx": 0,
+      "result": "W",
+      "rating": 2700,
+      "note": "",
+      "team": "rhyperior_shadow:drill_run,mud_slap,rock_wrecker/lunala:moonblast,shadow_ball,shadow_claw/kyurem_white:dragon_breath,fusion_flare,ice_burn",
+      "oppo_team": "dialga_origin:dragon_breath,iron_head,roar_of_time/lunala:moonblast,shadow_ball,shadow_claw/xerneas:close_combat,geomancy,moonblast"
+    },
+    {
+      "time": 1796105979.153,
+      "set_key": "agtnb2JhdHRsZWxvZ3I5CxIEVXNlciIcR0RRbVJLVnNHc1JDdXNjT2xqejBzSVRHMmIzMgwLEgZCYXR0bGUYgICIpbDmjgoM",
+      "idx": 0,
+      "result": "W",
+      "rating": 2700,
+      "note": "",
+      "team": "palkia_origin:aqua_tail,dragon_breath,spacial_rend/reshiram:crunch,dragon_breath,fusion_flare/lunala:moonblast,shadow_ball,shadow_claw",
+      "oppo_team": "dialga_origin:dragon_breath,iron_head,roar_of_time/ho_oh:brave_bird,incinerate,sacred_fire/kyurem_white:dragon_breath,fusion_flare,ice_burn"
+    },
+    {
+      "time": 1796105707.431,
+      "set_key": "agtnb2JhdHRsZWxvZ3I5CxIEVXNlciIcTGZWWlJyallqcWY0UjdxNThMWnBDMkNlZ2Z2MQwLEgZCYXR0bGUYgICIhcjYiQoM",
+      "idx": 0,
+      "result": "L",
+      "rating": 2700,
+      "note": "",
+      "team": "lunala:moonblast,shadow_ball,shadow_claw/reshiram:draco_meteor,dragon_breath,fusion_flare/marshadow:close_combat,ice_punch,shadow_claw",
+      "oppo_team": "dialga_origin:dragon_breath,iron_head,roar_of_time/kyurem_white:dragon_breath,fusion_flare,ice_burn/ho_oh:brave_bird,incinerate,sacred_fire"
+    },
+    {
+      "time": 1796105688.019,
+      "set_key": "agtnb2JhdHRsZWxvZ3I5CxIEVXNlciIcR0RRbVJLVnNHc1JDdXNjT2xqejBzSVRHMmIzMgwLEgZCYXR0bGUYgICI-ZPFmQoM",
+      "idx": 0,
+      "result": "W",
+      "rating": 2700,
+      "note": "",
+      "team": "palkia_origin:aqua_tail,dragon_breath,spacial_rend/reshiram:crunch,dragon_breath,fusion_flare/lunala:moonblast,shadow_ball,shadow_claw",
+      "oppo_team": "ursaluna:high_horsepower,ice_punch,scratch/lugia:aeroblast,dragon_tail,earth_power/lunala:moonblast,shadow_ball,shadow_claw"
+    },
+    {
+      "time": 1796105688.019,
+      "set_key": "agtnb2JhdHRsZWxvZ3I5CxIEVXNlciIcR0RRbVJLVnNHc1JDdXNjT2xqejBzSVRHMmIzMgwLEgZCYXR0bGUYgICI-ZPFmQoM",
+      "idx": 1,
+      "result": "W",
+      "rating": 2700,
+      "note": "",
+      "team": "palkia_origin:aqua_tail,dragon_breath,spacial_rend/reshiram:crunch,dragon_breath,fusion_flare/lunala:moonblast,shadow_ball,shadow_claw",
+      "oppo_team": "lunala:moonblast,shadow_ball,shadow_claw/ho_oh:brave_bird,incinerate,sacred_fire/dialga_origin:dragon_breath,iron_head,roar_of_time"
+    },
+    {
+      "time": 1796105468.067,
+      "set_key": "agtnb2JhdHRsZWxvZ3I5CxIEVXNlciIcTGZWWlJyallqcWY0UjdxNThMWnBDMkNlZ2Z2MQwLEgZCYXR0bGUYgICIhffHggoM",
+      "idx": 0,
+      "result": "L",
+      "rating": 2700,
+      "note": "",
+      "team": "xerneas:close_combat,geomancy,moonblast/reshiram:draco_meteor,dragon_breath,fusion_flare/marshadow:close_combat,ice_punch,shadow_claw",
+      "oppo_team": "zacian_crowned_sword:behemoth_blade,close_combat,metal_claw/palkia_origin:aqua_tail,dragon_breath,spacial_rend/?:"
+    },
+    {
+      "time": 1796105251.94,
+      "set_key": "agtnb2JhdHRsZWxvZ3I5CxIEVXNlciIcTGZWWlJyallqcWY0UjdxNThMWnBDMkNlZ2Z2MQwLEgZCYXR0bGUYgICIpbD8lwoM",
+      "idx": 0,
+      "result": "L",
+      "rating": 2700,
+      "note": "",
+      "team": "xerneas:close_combat,geomancy,moonblast/reshiram:draco_meteor,dragon_breath,fusion_flare/marshadow:close_combat,ice_punch,shadow_claw",
+      "oppo_team": "zacian_crowned_sword:behemoth_blade,close_combat,metal_claw/zekrom:dragon_breath,fusion_bolt,outrage/lunala:moonblast,shadow_ball,shadow_claw"
+    },
+    {
+      "time": 1796105113.769,
+      "set_key": "agtnb2JhdHRsZWxvZ3I5CxIEVXNlciIcR0RRbVJLVnNHc1JDdXNjT2xqejBzSVRHMmIzMgwLEgZCYXR0bGUYgICIhfz_ggoM",
+      "idx": 0,
+      "result": "L",
+      "rating": 2700,
+      "note": "",
+      "team": "palkia_origin:aqua_tail,dragon_breath,spacial_rend/reshiram:crunch,dragon_breath,fusion_flare/lunala:moonblast,shadow_ball,shadow_claw",
+      "oppo_team": "zacian_crowned_sword:behemoth_blade,close_combat,metal_claw/gyarados_shadow:aqua_tail,dragon_breath,twister/palkia:aqua_tail,dragon_breath,fire_blast"
+    },
+    {
+      "time": 1796104731.698,
+      "set_key": "agtnb2JhdHRsZWxvZ3I5CxIEVXNlciIcR0RRbVJLVnNHc1JDdXNjT2xqejBzSVRHMmIzMgwLEgZCYXR0bGUYgICIpbCYhgoM",
+      "idx": 0,
+      "result": "L",
+      "rating": 2700,
+      "note": "",
+      "team": "palkia_origin:aqua_tail,dragon_breath,spacial_rend/reshiram:crunch,dragon_breath,fusion_flare/lunala:moonblast,shadow_ball,shadow_claw",
+      "oppo_team": "zamazenta_crowned_shield:ice_fang/kyurem_black:shadow_claw/necrozma_dusk_mane:dark_pulse,shadow_claw,sunsteel_strike"
+    },
+    {
+      "time": 1796104427.816,
+      "set_key": "agtnb2JhdHRsZWxvZ3I5CxIEVXNlciIcR0RRbVJLVnNHc1JDdXNjT2xqejBzSVRHMmIzMgwLEgZCYXR0bGUYgICIufbOhQoM",
+      "idx": 0,
+      "result": "W",
+      "rating": 2700,
+      "note": "",
+      "team": "palkia_origin:aqua_tail,dragon_breath,spacial_rend/reshiram:crunch,dragon_breath,fusion_flare/lunala:moonblast,shadow_ball,shadow_claw",
+      "oppo_team": "zacian_crowned_sword:behemoth_blade,close_combat,metal_claw/palkia_origin:aqua_tail,dragon_breath,spacial_rend/lunala:moonblast,shadow_ball,shadow_claw"
+    },
+    {
+      "time": 1796104103.616,
+      "set_key": "agtnb2JhdHRsZWxvZ3I5CxIEVXNlciIcR0RRbVJLVnNHc1JDdXNjT2xqejBzSVRHMmIzMgwLEgZCYXR0bGUYgICIxdnFiwoM",
+      "idx": 0,
+      "result": "W",
+      "rating": 2700,
+      "note": "",
+      "team": "palkia_origin:aqua_tail,dragon_breath,spacial_rend/reshiram:crunch,dragon_breath,fusion_flare/lunala:moonblast,shadow_ball,shadow_claw",
+      "oppo_team": "reshiram:draco_meteor,dragon_breath,fusion_flare/xerneas:close_combat,geomancy,moonblast/keldeo_resolute:aqua_jet,low_kick,secret_sword"
+    },
+    {
+      "time": 1796103833.178,
+      "set_key": "agtnb2JhdHRsZWxvZ3I5CxIEVXNlciIcR0RRbVJLVnNHc1JDdXNjT2xqejBzSVRHMmIzMgwLEgZCYXR0bGUYgICI2efohQoM",
+      "idx": 0,
+      "result": "L",
+      "rating": 2700,
+      "note": "",
+      "team": "palkia_origin:aqua_tail,dragon_breath,spacial_rend/reshiram:crunch,dragon_breath,fusion_flare/lunala:moonblast,shadow_ball,shadow_claw",
+      "oppo_team": "lugia:aeroblast,dragon_tail,earth_power/gholdengo:focus_blast,hex,shadow_ball/zekrom:dragon_breath,fusion_bolt,outrage"
+    },
+    {
+      "time": 1796103480.451,
+      "set_key": "agtnb2JhdHRsZWxvZ3I5CxIEVXNlciIcR0RRbVJLVnNHc1JDdXNjT2xqejBzSVRHMmIzMgwLEgZCYXR0bGUYgICI-fiznAoM",
+      "idx": 0,
+      "result": "W",
+      "rating": 2700,
+      "note": "",
+      "team": "palkia_origin:aqua_tail,dragon_breath,spacial_rend/reshiram:crunch,dragon_breath,fusion_flare/lunala:moonblast,shadow_ball,shadow_claw",
+      "oppo_team": "zacian_crowned_sword:behemoth_blade,close_combat,metal_claw/reshiram:draco_meteor,dragon_breath,fusion_flare/palkia_origin:aqua_tail,dragon_breath,spacial_rend"
+    },
+    {
+      "time": 1796103081.467,
+      "set_key": "agtnb2JhdHRsZWxvZ3I5CxIEVXNlciIcR0RRbVJLVnNHc1JDdXNjT2xqejBzSVRHMmIzMgwLEgZCYXR0bGUYgICIxaS9gwoM",
+      "idx": 0,
+      "result": "W",
+      "rating": 2700,
+      "note": "",
+      "team": "palkia_origin:aqua_tail,dragon_breath,spacial_rend/reshiram:crunch,dragon_breath,fusion_flare/lunala:moonblast,shadow_ball,shadow_claw",
+      "oppo_team": "reshiram:draco_meteor,dragon_breath,fusion_flare/xerneas:close_combat,geomancy,moonblast/necrozma_dawn_wings:dark_pulse,moongeist_beam,shadow_claw"
+    },
+    {
+      "time": 1796102906.157,
+      "set_key": "agtnb2JhdHRsZWxvZ3I5CxIEVXNlciIcR0RRbVJLVnNHc1JDdXNjT2xqejBzSVRHMmIzMgwLEgZCYXR0bGUYgICIhZ71hAoM",
+      "idx": 0,
+      "result": "W",
+      "rating": 2700,
+      "note": "",
+      "team": "palkia_origin:aqua_tail,dragon_breath,spacial_rend/reshiram:crunch,dragon_breath,fusion_flare/lunala:moonblast,shadow_ball,shadow_claw",
+      "oppo_team": "metagross:earthquake,meteor_mash,shadow_claw/ho_oh:brave_bird,incinerate,sacred_fire/dialga_origin:dragon_breath,iron_head,roar_of_time"
+    },
+    {
+      "time": 1796102634.81,
+      "set_key": "agtnb2JhdHRsZWxvZ3I5CxIEVXNlciIcR0RRbVJLVnNHc1JDdXNjT2xqejBzSVRHMmIzMgwLEgZCYXR0bGUYgICIpdCPmwoM",
+      "idx": 0,
+      "result": "W",
+      "rating": 2700,
+      "note": "",
+      "team": "palkia_origin:aqua_tail,dragon_breath,spacial_rend/reshiram:crunch,dragon_breath,fusion_flare/lunala:moonblast,shadow_ball,shadow_claw",
+      "oppo_team": "lunala:moonblast,shadow_ball,shadow_claw/xerneas:close_combat,geomancy,moonblast/zacian_crowned_sword:behemoth_blade,close_combat,metal_claw"
+    },
+    {
+      "time": 1796102388.532,
+      "set_key": "agtnb2JhdHRsZWxvZ3I5CxIEVXNlciIcR0RRbVJLVnNHc1JDdXNjT2xqejBzSVRHMmIzMgwLEgZCYXR0bGUYgICIhYilnwoM",
+      "idx": 0,
+      "result": "W",
+      "rating": 2700,
+      "note": "",
+      "team": "palkia_origin:aqua_tail,dragon_breath,spacial_rend/reshiram:crunch,dragon_breath,fusion_flare/lunala:moonblast,shadow_ball,shadow_claw",
+      "oppo_team": "kyurem_white:dragon_breath,fusion_flare,ice_burn/xerneas:close_combat,geomancy,moonblast/ho_oh:brave_bird,incinerate,sacred_fire"
+    },
+    {
+      "time": 1796102157.208,
+      "set_key": "agtnb2JhdHRsZWxvZ3I5CxIEVXNlciIcR0RRbVJLVnNHc1JDdXNjT2xqejBzSVRHMmIzMgwLEgZCYXR0bGUYgICIxdmqgwoM",
+      "idx": 0,
+      "result": "W",
+      "rating": 2700,
+      "note": "",
+      "team": "palkia_origin:aqua_tail,dragon_breath,spacial_rend/reshiram:crunch,dragon_breath,fusion_flare/lunala:moonblast,shadow_ball,shadow_claw",
+      "oppo_team": "zacian_crowned_sword:behemoth_blade,close_combat,metal_claw/kyurem_white:dragon_breath,fusion_flare,ice_burn/primarina:hydro_cannon,moonblast,waterfall"
+    },
+    {
+      "time": 1796101825.505,
+      "set_key": "agtnb2JhdHRsZWxvZ3I5CxIEVXNlciIcR0RRbVJLVnNHc1JDdXNjT2xqejBzSVRHMmIzMgwLEgZCYXR0bGUYgICIuaeajQoM",
+      "idx": 0,
+      "result": "W",
+      "rating": 2700,
+      "note": "",
+      "team": "palkia_origin:aqua_tail,dragon_breath,spacial_rend/reshiram:crunch,dragon_breath,fusion_flare/lunala:moonblast,shadow_ball,shadow_claw",
+      "oppo_team": "lunala:moonblast,shadow_ball,shadow_claw/reshiram:draco_meteor,dragon_breath,fusion_flare/zygarde_complete:bulldoze,crunch,dragon_tail"
+    },
+    {
+      "time": 1796101825.505,
+      "set_key": "agtnb2JhdHRsZWxvZ3I5CxIEVXNlciIcR0RRbVJLVnNHc1JDdXNjT2xqejBzSVRHMmIzMgwLEgZCYXR0bGUYgICIuaeajQoM",
+      "idx": 1,
+      "result": "W",
+      "rating": 2700,
+      "note": "",
+      "team": "palkia_origin:aqua_tail,dragon_breath,spacial_rend/reshiram:crunch,dragon_breath,fusion_flare/lunala:moonblast,shadow_ball,shadow_claw",
+      "oppo_team": "keldeo_resolute:aqua_jet,low_kick,secret_sword/lunala:moonblast,shadow_ball,shadow_claw/dialga_origin:dragon_breath,iron_head,roar_of_time"
+    },
+    {
+      "time": 1796101305.811,
+      "set_key": "agtnb2JhdHRsZWxvZ3I5CxIEVXNlciIcR0RRbVJLVnNHc1JDdXNjT2xqejBzSVRHMmIzMgwLEgZCYXR0bGUYgICIxdurlwoM",
+      "idx": 0,
+      "result": "W",
+      "rating": 2700,
+      "note": "",
+      "team": "palkia_origin:aqua_tail,dragon_breath,spacial_rend/reshiram:crunch,dragon_breath,fusion_flare/lunala:moonblast,shadow_ball,shadow_claw",
+      "oppo_team": "kyogre:avalanche,origin_pulse,waterfall/xerneas:close_combat,geomancy,moonblast/keldeo_resolute:aqua_jet,low_kick,secret_sword"
+    },
+    {
+      "time": 1796101059.849,
+      "set_key": "agtnb2JhdHRsZWxvZ3I5CxIEVXNlciIcR0RRbVJLVnNHc1JDdXNjT2xqejBzSVRHMmIzMgwLEgZCYXR0bGUYgICIxdv1hgoM",
+      "idx": 0,
+      "result": "W",
+      "rating": 2700,
+      "note": "",
+      "team": "palkia_origin:aqua_tail,dragon_breath,spacial_rend/reshiram:crunch,dragon_breath,fusion_flare/lunala:moonblast,shadow_ball,shadow_claw",
+      "oppo_team": "zacian_crowned_sword:behemoth_blade,close_combat,metal_claw/reshiram:draco_meteor,dragon_breath,fusion_flare/palkia_origin:aqua_tail,dragon_breath,spacial_rend"
+    },
+    {
+      "time": 1796100629.507,
+      "set_key": "agtnb2JhdHRsZWxvZ3I5CxIEVXNlciIcWXgyZmdkVzlSeWdSbzhwMmZDVDFmVnE2TnB2MgwLEgZCYXR0bGUYgICIpYGRmwoM",
+      "idx": 0,
+      "result": "W",
+      "rating": 2300,
+      "note": "",
+      "team": "dialga_origin:dragon_breath,iron_head,roar_of_time/palkia_origin:aqua_tail,dragon_breath,spacial_rend/zekrom:dragon_breath,fusion_bolt,outrage",
+      "oppo_team": "zacian_crowned_sword:behemoth_blade,close_combat,metal_claw/?:/?:"
+    },
+    {
+      "time": 1796100600.875,
+      "set_key": "agtnb2JhdHRsZWxvZ3I5CxIEVXNlciIcR0RRbVJLVnNHc1JDdXNjT2xqejBzSVRHMmIzMgwLEgZCYXR0bGUYgICIhYj-jgoM",
+      "idx": 0,
+      "result": "W",
+      "rating": 2700,
+      "note": "",
+      "team": "palkia_origin:aqua_tail,dragon_breath,spacial_rend/reshiram:crunch,dragon_breath,fusion_flare/lunala:moonblast,shadow_ball,shadow_claw",
+      "oppo_team": "zacian_crowned_sword:behemoth_blade,close_combat,metal_claw/lunala:moonblast,shadow_ball,shadow_claw/garchomp:dragon_tail,earth_power,twister"
+    },
+    {
+      "time": 1796100568.936,
+      "set_key": "agtnb2JhdHRsZWxvZ3I5CxIEVXNlciIcWXgyZmdkVzlSeWdSbzhwMmZDVDFmVnE2TnB2MgwLEgZCYXR0bGUYgICIxdn0nAoM",
+      "idx": 0,
+      "result": "CW",
+      "rating": 2300,
+      "note": "",
+      "team": "dialga_origin:dragon_breath,iron_head,roar_of_time/palkia_origin:aqua_tail,dragon_breath,spacial_rend/zekrom:dragon_breath,fusion_bolt,outrage",
+      "oppo_team": "kyurem_white:dragon_breath,fusion_flare,ice_burn/gyarados:aqua_tail,crunch,dragon_breath/zacian_crowned_sword:behemoth_blade,close_combat,metal_claw"
+    },
+    {
+      "time": 1796100394.291,
+      "set_key": "agtnb2JhdHRsZWxvZ3I5CxIEVXNlciIcR0RRbVJLVnNHc1JDdXNjT2xqejBzSVRHMmIzMgwLEgZCYXR0bGUYgICI-eOd1ggM",
+      "idx": 0,
+      "result": "W",
+      "rating": 2700,
+      "note": "",
+      "team": "palkia_origin:aqua_tail,dragon_breath,spacial_rend/reshiram:crunch,dragon_breath,fusion_flare/lunala:moonblast,shadow_ball,shadow_claw",
+      "oppo_team": "mewtwo:psycho_cut,psystrike,shadow_ball/kyogre:avalanche,origin_pulse,waterfall/zacian_crowned_sword:behemoth_blade,close_combat,metal_claw"
+    },
+    {
+      "time": 1796100315.85,
+      "set_key": "agtnb2JhdHRsZWxvZ3I5CxIEVXNlciIcWXgyZmdkVzlSeWdSbzhwMmZDVDFmVnE2TnB2MgwLEgZCYXR0bGUYgICIpYHGigkM",
+      "idx": 0,
+      "result": "W",
+      "rating": 2300,
+      "note": "",
+      "team": "dialga_origin:dragon_breath,iron_head,roar_of_time/palkia_origin:aqua_tail,dragon_breath,spacial_rend/zekrom:dragon_breath,fusion_bolt,outrage",
+      "oppo_team": "palkia_origin:aqua_tail,dragon_breath,spacial_rend/primarina:hydro_cannon,moonblast,waterfall/kyogre:avalanche,origin_pulse,waterfall"
+    },
+    {
+      "time": 1796100193.896,
+      "set_key": "agtnb2JhdHRsZWxvZ3I5CxIEVXNlciIcR0RRbVJLVnNHc1JDdXNjT2xqejBzSVRHMmIzMgwLEgZCYXR0bGUYgICIhfe2lQoM",
+      "idx": 0,
+      "result": "W",
+      "rating": 2700,
+      "note": "",
+      "team": "palkia_origin:aqua_tail,dragon_breath,spacial_rend/reshiram:crunch,dragon_breath,fusion_flare/lunala:moonblast,shadow_ball,shadow_claw",
+      "oppo_team": "xerneas:close_combat,geomancy,moonblast/reshiram:draco_meteor,dragon_breath,fusion_flare/lunala:moonblast,shadow_ball,shadow_claw"
+    },
+    {
+      "time": 1796100174.471,
+      "set_key": "agtnb2JhdHRsZWxvZ3I5CxIEVXNlciIcR0RRbVJLVnNHc1JDdXNjT2xqejBzSVRHMmIzMgwLEgZCYXR0bGUYgICIuafMlAoM",
+      "idx": 0,
+      "result": "W",
+      "rating": 2700,
+      "note": "",
+      "team": "palkia_origin:aqua_tail,dragon_breath,spacial_rend/reshiram:crunch,dragon_breath,fusion_flare/lunala:moonblast,shadow_ball,shadow_claw",
+      "oppo_team": "eternatus:dragon_tail,dynamax_cannon,flamethrower/zacian_crowned_sword:behemoth_blade,close_combat,metal_claw/palkia_origin:aqua_tail,dragon_breath,spacial_rend"
+    },
+    {
+      "time": 1796100113.073,
+      "set_key": "agtnb2JhdHRsZWxvZ3I5CxIEVXNlciIcWXgyZmdkVzlSeWdSbzhwMmZDVDFmVnE2TnB2MgwLEgZCYXR0bGUYgICIhfyNjAoM",
+      "idx": 0,
+      "result": "W",
+      "rating": 2300,
+      "note": "",
+      "team": "dialga_origin:dragon_breath,iron_head,roar_of_time/palkia_origin:aqua_tail,dragon_breath,spacial_rend/zekrom:dragon_breath,fusion_bolt,outrage",
+      "oppo_team": "necrozma_dawn_wings:dark_pulse,moongeist_beam,shadow_claw/eternatus:dragon_tail,dynamax_cannon,flamethrower/kyurem_white:dragon_breath,fusion_flare,ice_burn"
+    },
+    {
+      "time": 1796099946.665,
+      "set_key": "agtnb2JhdHRsZWxvZ3I5CxIEVXNlciIcR0RRbVJLVnNHc1JDdXNjT2xqejBzSVRHMmIzMgwLEgZCYXR0bGUYgICIuafQhQoM",
+      "idx": 0,
+      "result": "W",
+      "rating": 2700,
+      "note": "",
+      "team": "palkia:aqua_tail,dragon_breath,fire_blast/reshiram:draco_meteor,dragon_breath,fusion_flare/lunala:moonblast,shadow_ball,shadow_claw",
+      "oppo_team": "xerneas:close_combat,geomancy,moonblast/reshiram:draco_meteor,dragon_breath,fusion_flare/ursaluna:high_horsepower,ice_punch,scratch"
+    },
+    {
+      "time": 1796099707.149,
+      "set_key": "agtnb2JhdHRsZWxvZ3I5CxIEVXNlciIcWXgyZmdkVzlSeWdSbzhwMmZDVDFmVnE2TnB2MgwLEgZCYXR0bGUYgICIubb13wgM",
+      "idx": 0,
+      "result": "W",
+      "rating": 2300,
+      "note": "",
+      "team": "dialga_origin:dragon_breath,iron_head,roar_of_time/palkia_origin:aqua_tail,dragon_breath,spacial_rend/zekrom:dragon_breath,fusion_bolt,outrage",
+      "oppo_team": "kyogre:avalanche,origin_pulse,waterfall/lugia:aeroblast,dragon_tail,earth_power/palkia_origin:aqua_tail,dragon_breath,spacial_rend"
+    },
+    {
+      "time": 1796099536.472,
+      "set_key": "agtnb2JhdHRsZWxvZ3I5CxIEVXNlciIcR0RRbVJLVnNHc1JDdXNjT2xqejBzSVRHMmIzMgwLEgZCYXR0bGUYgICIhfWNlAoM",
+      "idx": 0,
+      "result": "L",
+      "rating": 2700,
+      "note": "",
+      "team": "keldeo_resolute:aqua_jet,low_kick,secret_sword/reshiram:draco_meteor,dragon_breath,fusion_flare/zacian_crowned_sword:behemoth_blade,close_combat,metal_claw",
+      "oppo_team": "xerneas:close_combat,geomancy,moonblast/zygarde_complete:bulldoze,crunch,dragon_tail/ho_oh:brave_bird,incinerate,sacred_fire"
+    },
+    {
+      "time": 1796099392.443,
+      "set_key": "agtnb2JhdHRsZWxvZ3I5CxIEVXNlciIcR0RRbVJLVnNHc1JDdXNjT2xqejBzSVRHMmIzMgwLEgZCYXR0bGUYgICIpYHGigoM",
+      "idx": 0,
+      "result": "L",
+      "rating": 2700,
+      "note": "",
+      "team": "keldeo_resolute:aqua_jet,low_kick,secret_sword/reshiram:draco_meteor,dragon_breath,fusion_flare/zacian_crowned_sword:behemoth_blade,close_combat,metal_claw",
+      "oppo_team": "xerneas:close_combat,geomancy,moonblast/reshiram:draco_meteor,dragon_breath,fusion_flare/lunala:moonblast,shadow_ball,shadow_claw"
+    },
+    {
+      "time": 1796099392.443,
+      "set_key": "agtnb2JhdHRsZWxvZ3I5CxIEVXNlciIcR0RRbVJLVnNHc1JDdXNjT2xqejBzSVRHMmIzMgwLEgZCYXR0bGUYgICIpYHGigoM",
+      "idx": 1,
+      "result": "W",
+      "rating": 2700,
+      "note": "",
+      "team": "keldeo_resolute:aqua_jet,low_kick,secret_sword/reshiram:draco_meteor,dragon_breath,fusion_flare/zacian_crowned_sword:behemoth_blade,close_combat,metal_claw",
+      "oppo_team": "zekrom:dragon_breath,fusion_bolt,outrage/?:/?:"
+    },
+    {
+      "time": 1796099203.863,
+      "set_key": "agtnb2JhdHRsZWxvZ3I5CxIEVXNlciIcWXgyZmdkVzlSeWdSbzhwMmZDVDFmVnE2TnB2MgwLEgZCYXR0bGUYgICIhffihAoM",
+      "idx": 0,
+      "result": "W",
+      "rating": 2300,
+      "note": "",
+      "team": "dialga_origin:dragon_breath,iron_head,roar_of_time/palkia_origin:aqua_tail,dragon_breath,spacial_rend/zekrom:dragon_breath,fusion_bolt,outrage",
+      "oppo_team": "dialga_origin:dragon_breath,iron_head,roar_of_time/kyurem_black:dragon_tail,freeze_shock,fusion_bolt/ho_oh:brave_bird,incinerate,sacred_fire"
+    },
+    {
+      "time": 1796099203.863,
+      "set_key": "agtnb2JhdHRsZWxvZ3I5CxIEVXNlciIcWXgyZmdkVzlSeWdSbzhwMmZDVDFmVnE2TnB2MgwLEgZCYXR0bGUYgICIhYjqlwoM",
+      "idx": 0,
+      "result": "W",
+      "rating": 2300,
+      "note": "",
+      "team": "dialga_origin:dragon_breath,iron_head,roar_of_time/palkia_origin:aqua_tail,dragon_breath,spacial_rend/zekrom:dragon_breath,fusion_bolt,outrage",
+      "oppo_team": "zarude:bite,dark_pulse,energy_ball/ho_oh:brave_bird,incinerate,sacred_fire/kyurem_white:dragon_breath,fusion_flare,ice_burn"
+    },
+    {
+      "time": 1796098670.013,
+      "set_key": "agtnb2JhdHRsZWxvZ3I5CxIEVXNlciIcWXgyZmdkVzlSeWdSbzhwMmZDVDFmVnE2TnB2MgwLEgZCYXR0bGUYgICIxaSSlAkM",
+      "idx": 0,
+      "result": "W",
+      "rating": 2300,
+      "note": "",
+      "team": "dialga_origin:dragon_breath,iron_head,roar_of_time/palkia_origin:aqua_tail,dragon_breath,spacial_rend/zekrom:dragon_breath,fusion_bolt,outrage",
+      "oppo_team": "mewtwo:psycho_cut,psystrike,shadow_ball/zacian_crowned_sword:behemoth_blade,close_combat,metal_claw/dialga:draco_meteor,dragon_breath,iron_head"
+    },
+    {
+      "time": 1796093583.575,
+      "set_key": "agtnb2JhdHRsZWxvZ3I5CxIEVXNlciIceDFIVFpYSmlVTVpFQ01FZ0ZDeDBJVGNsQVBOMgwLEgZCYXR0bGUYgICIufaymAoM",
+      "idx": 0,
+      "result": "W",
+      "rating": 2500,
+      "note": "",
+      "team": "palkia_origin:aqua_tail,dragon_breath,spacial_rend/necrozma_dawn_wings:dark_pulse,moongeist_beam,shadow_claw/metagross_shadow:earthquake,meteor_mash,shadow_claw",
+      "oppo_team": "kyurem_white:dragon_breath,fusion_flare,ice_burn/landorus_therian:mud_shot,sandsear_storm,stone_edge/necrozma_dusk_mane:dark_pulse,shadow_claw,sunsteel_strike"
+    },
+    {
+      "time": 1796093344.374,
+      "set_key": "agtnb2JhdHRsZWxvZ3I5CxIEVXNlciIceDFIVFpYSmlVTVpFQ01FZ0ZDeDBJVGNsQVBOMgwLEgZCYXR0bGUYgICIpdDTigoM",
+      "idx": 0,
+      "result": "L",
+      "rating": 2500,
+      "note": "",
+      "team": "palkia_origin:aqua_tail,dragon_breath,spacial_rend/necrozma_dawn_wings:dark_pulse,moongeist_beam,shadow_claw/metagross_shadow:earthquake,meteor_mash,shadow_claw",
+      "oppo_team": "keldeo_resolute:aqua_jet,low_kick,secret_sword/reshiram:draco_meteor,dragon_breath,fusion_flare/kyogre:avalanche,origin_pulse,waterfall"
+    },
+    {
+      "time": 1796093167.942,
+      "set_key": "agtnb2JhdHRsZWxvZ3I5CxIEVXNlciIceDFIVFpYSmlVTVpFQ01FZ0ZDeDBJVGNsQVBOMgwLEgZCYXR0bGUYgICI-cqElgoM",
+      "idx": 0,
+      "result": "W",
+      "rating": 2500,
+      "note": "",
+      "team": "palkia_origin:aqua_tail,dragon_breath,spacial_rend/necrozma_dawn_wings:dark_pulse,moongeist_beam,shadow_claw/metagross_shadow:earthquake,meteor_mash,shadow_claw",
+      "oppo_team": "zacian_crowned_sword:behemoth_blade,close_combat,metal_claw/zekrom:dragon_breath,fusion_bolt,outrage/xerneas:close_combat,geomancy,moonblast"
+    },
+    {
+      "time": 1796093167.942,
+      "set_key": "agtnb2JhdHRsZWxvZ3I5CxIEVXNlciIceDFIVFpYSmlVTVpFQ01FZ0ZDeDBJVGNsQVBOMgwLEgZCYXR0bGUYgICI-cqElgoM",
+      "idx": 1,
+      "result": "L",
+      "rating": 2500,
+      "note": "",
+      "team": "palkia_origin:aqua_tail,dragon_breath,spacial_rend/necrozma_dawn_wings:dark_pulse,moongeist_beam,shadow_claw/metagross_shadow:earthquake,meteor_mash,shadow_claw",
+      "oppo_team": "zygarde_complete:bulldoze,crunch,dragon_tail/zacian_crowned_sword:behemoth_blade,close_combat,metal_claw/lunala:moonblast,shadow_ball,shadow_claw"
+    },
+    {
+      "time": 1796092773.71,
+      "set_key": "agtnb2JhdHRsZWxvZ3I5CxIEVXNlciIceDFIVFpYSmlVTVpFQ01FZ0ZDeDBJVGNsQVBOMgwLEgZCYXR0bGUYgICIxaSEhQsM",
+      "idx": 0,
+      "result": "L",
+      "rating": 2500,
+      "note": "",
+      "team": "palkia_origin:aqua_tail,dragon_breath,spacial_rend/necrozma_dawn_wings:dark_pulse,moongeist_beam,shadow_claw/metagross_shadow:earthquake,meteor_mash,shadow_claw",
+      "oppo_team": "zacian_crowned_sword:behemoth_blade,close_combat,metal_claw/palkia_origin:aqua_tail,dragon_breath,spacial_rend/kyurem_white:dragon_breath,fusion_flare,ice_burn"
+    },
+    {
+      "time": 1796092589.902,
+      "set_key": "agtnb2JhdHRsZWxvZ3I5CxIEVXNlciIceDFIVFpYSmlVTVpFQ01FZ0ZDeDBJVGNsQVBOMgwLEgZCYXR0bGUYgICIhfyRlQoM",
+      "idx": 0,
+      "result": "W",
+      "rating": 2500,
+      "note": "",
+      "team": "palkia_origin:aqua_tail,dragon_breath,spacial_rend/necrozma_dawn_wings:dark_pulse,moongeist_beam,shadow_claw/metagross_shadow:earthquake,meteor_mash,shadow_claw",
+      "oppo_team": "reshiram:draco_meteor,dragon_breath,fusion_flare/xerneas:close_combat,geomancy,moonblast/zygarde_complete:bulldoze,crunch,dragon_tail"
+    },
+    {
+      "time": 1796092393.534,
+      "set_key": "agtnb2JhdHRsZWxvZ3I5CxIEVXNlciIceDFIVFpYSmlVTVpFQ01FZ0ZDeDBJVGNsQVBOMgwLEgZCYXR0bGUYgICIxYbqiwoM",
+      "idx": 0,
+      "result": "L",
+      "rating": 2500,
+      "note": "",
+      "team": "palkia_origin:aqua_tail,dragon_breath,spacial_rend/necrozma_dawn_wings:dark_pulse,moongeist_beam,shadow_claw/metagross_shadow:earthquake,meteor_mash,shadow_claw",
+      "oppo_team": "xerneas:close_combat,geomancy,moonblast/kyurem_white:dragon_breath,fusion_flare,ice_burn/metagross:earthquake,meteor_mash,shadow_claw"
+    },
+    {
+      "time": 1796092221.303,
+      "set_key": "agtnb2JhdHRsZWxvZ3I5CxIEVXNlciIceDFIVFpYSmlVTVpFQ01FZ0ZDeDBJVGNsQVBOMgwLEgZCYXR0bGUYgICI-filjQoM",
+      "idx": 0,
+      "result": "L",
+      "rating": 2500,
+      "note": "",
+      "team": "palkia_origin:aqua_tail,dragon_breath,spacial_rend/necrozma_dawn_wings:dark_pulse,moongeist_beam,shadow_claw/metagross_shadow:earthquake,meteor_mash,shadow_claw",
+      "oppo_team": "reshiram:draco_meteor,dragon_breath,fusion_flare/palkia_origin:aqua_tail,dragon_breath,spacial_rend/xerneas:close_combat,geomancy,moonblast"
+    },
+    {
+      "time": 1796092027.39,
+      "set_key": "agtnb2JhdHRsZWxvZ3I5CxIEVXNlciIceDFIVFpYSmlVTVpFQ01FZ0ZDeDBJVGNsQVBOMgwLEgZCYXR0bGUYgICI-fj-lAoM",
+      "idx": 0,
+      "result": "L",
+      "rating": 2500,
+      "note": "",
+      "team": "palkia_origin:aqua_tail,dragon_breath,spacial_rend/necrozma_dawn_wings:dark_pulse,moongeist_beam,shadow_claw/metagross_shadow:earthquake,meteor_mash,shadow_claw",
+      "oppo_team": "lunala:moonblast,shadow_ball,shadow_claw/ho_oh:brave_bird,incinerate,sacred_fire/keldeo_resolute:aqua_jet,low_kick,secret_sword"
+    },
+    {
+      "time": 1796091870.542,
+      "set_key": "agtnb2JhdHRsZWxvZ3I5CxIEVXNlciIceDFIVFpYSmlVTVpFQ01FZ0ZDeDBJVGNsQVBOMgwLEgZCYXR0bGUYgICIufWQmQoM",
+      "idx": 0,
+      "result": "L",
+      "rating": 2500,
+      "note": "",
+      "team": "palkia_origin:aqua_tail,dragon_breath,spacial_rend/necrozma_dawn_wings:dark_pulse,moongeist_beam,shadow_claw/metagross_shadow:earthquake,meteor_mash,shadow_claw",
+      "oppo_team": "zekrom:dragon_breath,fusion_bolt,outrage/ho_oh:brave_bird,incinerate,sacred_fire/lugia:aeroblast,dragon_tail,earth_power"
+    },
+    {
+      "time": 1796087671.678,
+      "set_key": "agtnb2JhdHRsZWxvZ3I5CxIEVXNlciIceDFIVFpYSmlVTVpFQ01FZ0ZDeDBJVGNsQVBOMgwLEgZCYXR0bGUYgICIpYHckwoM",
+      "idx": 0,
+      "result": "W",
+      "rating": 2500,
+      "note": "",
+      "team": "palkia_origin:aqua_tail,dragon_breath,spacial_rend/necrozma_dawn_wings:dark_pulse,moongeist_beam,shadow_claw/metagross_shadow:earthquake,meteor_mash,shadow_claw",
+      "oppo_team": "zacian_crowned_sword:behemoth_blade,close_combat,metal_claw/?:/?:"
+    },
+    {
+      "time": 1796086929.462,
+      "set_key": "agtnb2JhdHRsZWxvZ3I5CxIEVXNlciIceDFIVFpYSmlVTVpFQ01FZ0ZDeDBJVGNsQVBOMgwLEgZCYXR0bGUYgICIxYaMkgoM",
+      "idx": 0,
+      "result": "L",
+      "rating": 2500,
+      "note": "",
+      "team": "palkia_origin:aqua_tail,dragon_breath,spacial_rend/necrozma_dawn_wings:dark_pulse,moongeist_beam,shadow_claw/metagross_shadow:earthquake,meteor_mash,shadow_claw",
+      "oppo_team": "metagross:earthquake,meteor_mash,shadow_claw/kyogre:avalanche,origin_pulse,waterfall/kyurem_white:dragon_breath,fusion_flare,ice_burn"
+    },
+    {
+      "time": 1796086740.522,
+      "set_key": "agtnb2JhdHRsZWxvZ3I5CxIEVXNlciIceDFIVFpYSmlVTVpFQ01FZ0ZDeDBJVGNsQVBOMgwLEgZCYXR0bGUYgICI-f67iQoM",
+      "idx": 0,
+      "result": "L",
+      "rating": 2500,
+      "note": "",
+      "team": "palkia_origin:aqua_tail,dragon_breath,spacial_rend/necrozma_dawn_wings:dark_pulse,moongeist_beam,shadow_claw/metagross_shadow:earthquake,meteor_mash,shadow_claw",
+      "oppo_team": "zekrom:dragon_breath,fusion_bolt,outrage/ho_oh:brave_bird,incinerate,sacred_fire/zygarde_complete:bulldoze,crunch,dragon_tail"
+    },
+    {
+      "time": 1796055222.02,
+      "set_key": "agtnb2JhdHRsZWxvZ3I5CxIEVXNlciIcQlRleUI3RmtaR2FMa3BxMHNjM2RCVlhqZktlMgwLEgZCYXR0bGUYgICIhff4mQoM",
+      "idx": 0,
+      "result": "W",
+      "rating": 2300,
+      "note": "",
+      "team": "palkia_origin:aqua_tail,dragon_breath,spacial_rend/ho_oh:brave_bird,incinerate,sacred_fire/primarina:charm,hydro_cannon,moonblast",
+      "oppo_team": "eternatus:dragon_tail,dynamax_cannon,flamethrower/ho_oh:brave_bird,incinerate,sacred_fire/palkia_origin:aqua_tail,dragon_breath,spacial_rend"
+    },
+    {
+      "time": 1796054084.791,
+      "set_key": "agtnb2JhdHRsZWxvZ3I5CxIEVXNlciIcQlRleUI3RmtaR2FMa3BxMHNjM2RCVlhqZktlMgwLEgZCYXR0bGUYgICIxfrdjQoM",
+      "idx": 0,
+      "result": "W",
+      "rating": 2300,
+      "note": "",
+      "team": "palkia_origin:aqua_tail,dragon_breath,spacial_rend/ho_oh:brave_bird,incinerate,sacred_fire/primarina:charm,hydro_cannon,moonblast",
+      "oppo_team": "zacian_crowned_sword:behemoth_blade,close_combat,metal_claw/lunala:moonblast,shadow_ball,shadow_claw/palkia_origin:aqua_tail,dragon_breath,spacial_rend"
+    },
+    {
+      "time": 1796053665.856,
+      "set_key": "agtnb2JhdHRsZWxvZ3I5CxIEVXNlciIcQlRleUI3RmtaR2FMa3BxMHNjM2RCVlhqZktlMgwLEgZCYXR0bGUYgICI-f7xgQoM",
+      "idx": 0,
+      "result": "W",
+      "rating": 2300,
+      "note": "",
+      "team": "palkia_origin:aqua_tail,dragon_breath,spacial_rend/ho_oh:brave_bird,incinerate,sacred_fire/primarina:charm,hydro_cannon,moonblast",
+      "oppo_team": "eternatus:dragon_tail,dynamax_cannon,flamethrower/ho_oh:brave_bird,incinerate,sacred_fire/keldeo_resolute:aqua_jet,low_kick,secret_sword"
+    },
+    {
+      "time": 1796052584.758,
+      "set_key": "agtnb2JhdHRsZWxvZ3I5CxIEVXNlciIcenRQUTEyN0VCdmRPSXFQeGZVSWRPS294azJKMwwLEgZCYXR0bGUYgICIxdvhmwsM",
+      "idx": 0,
+      "result": "",
+      "rating": 2700,
+      "note": "",
+      "team": "zacian_crowned_sword:behemoth_blade,close_combat,metal_claw/zygarde_complete:bulldoze,dragon_tail,outrage/zekrom:dragon_breath,fusion_bolt,outrage",
+      "oppo_team": "xerneas:close_combat,geomancy,moonblast/palkia_origin:aqua_tail,dragon_breath,spacial_rend/?:"
+    },
+    {
+      "time": 1796052544.209,
+      "set_key": "agtnb2JhdHRsZWxvZ3I5CxIEVXNlciIcTGZWWlJyallqcWY0UjdxNThMWnBDMkNlZ2Z2MQwLEgZCYXR0bGUYgICIxdvhmwkM",
+      "idx": 0,
+      "result": "L",
+      "rating": 2700,
+      "note": "",
+      "team": "rhyperior_shadow:drill_run,mud_slap,rock_wrecker/lunala:moonblast,shadow_ball,shadow_claw/kyurem_white:dragon_breath,fusion_flare,ice_burn",
+      "oppo_team": "reshiram:draco_meteor,dragon_breath,fusion_flare/lunala:moonblast,shadow_ball,shadow_claw/zacian_crowned_sword:behemoth_blade,close_combat,metal_claw"
+    },
+    {
+      "time": 1796052502.241,
+      "set_key": "agtnb2JhdHRsZWxvZ3I5CxIEVXNlciIcenRQUTEyN0VCdmRPSXFQeGZVSWRPS294azJKMwwLEgZCYXR0bGUYgICIuay5nAoM",
+      "idx": 0,
+      "result": "",
+      "rating": 2700,
+      "note": "",
+      "team": "zacian_crowned_sword:behemoth_blade,close_combat,metal_claw/zygarde_complete:bulldoze,dragon_tail,outrage/zekrom:dragon_breath,fusion_bolt,outrage",
+      "oppo_team": "keldeo_resolute:aqua_jet,low_kick,secret_sword/dialga_origin:dragon_breath,iron_head,roar_of_time/lunala:moonblast,shadow_ball,shadow_claw"
+    },
+    {
+      "time": 1796052353.123,
+      "set_key": "agtnb2JhdHRsZWxvZ3I5CxIEVXNlciIcenRQUTEyN0VCdmRPSXFQeGZVSWRPS294azJKMwwLEgZCYXR0bGUYgICI2afFkAoM",
+      "idx": 0,
+      "result": "",
+      "rating": 2700,
+      "note": "",
+      "team": "zacian_crowned_sword:behemoth_blade,close_combat,metal_claw/zygarde_complete:bulldoze,dragon_tail,outrage/zekrom:dragon_breath,fusion_bolt,outrage",
+      "oppo_team": "rhyperior:drill_run,mud_slap,rock_wrecker/lunala:moonblast,shadow_ball,shadow_claw/kartana:fury_cutter,leaf_blade"
+    },
+    {
+      "time": 1796052352.882,
+      "set_key": "agtnb2JhdHRsZWxvZ3I5CxIEVXNlciIcTGZWWlJyallqcWY0UjdxNThMWnBDMkNlZ2Z2MQwLEgZCYXR0bGUYgICIxdvhmwoM",
+      "idx": 0,
+      "result": "L",
+      "rating": 2700,
+      "note": "",
+      "team": "rhyperior_shadow:drill_run,mud_slap,rock_wrecker/lunala:moonblast,shadow_ball,shadow_claw/kyurem_white:dragon_breath,fusion_flare,ice_burn",
+      "oppo_team": "xerneas:close_combat,geomancy,moonblast/metagross:earthquake,meteor_mash,shadow_claw/zekrom:dragon_breath,fusion_bolt,outrage"
+    },
+    {
+      "time": 1796052140.635,
+      "set_key": "agtnb2JhdHRsZWxvZ3I5CxIEVXNlciIcTGZWWlJyallqcWY0UjdxNThMWnBDMkNlZ2Z2MQwLEgZCYXR0bGUYgICIxaTpnAoM",
+      "idx": 0,
+      "result": "L",
+      "rating": 2700,
+      "note": "",
+      "team": "rhyperior_shadow:drill_run,mud_slap,rock_wrecker/lunala:moonblast,shadow_ball,shadow_claw/kyurem_white:dragon_breath,fusion_flare,ice_burn",
+      "oppo_team": "kyogre:avalanche,origin_pulse,waterfall/xerneas:close_combat,geomancy,moonblast/lugia_shadow:aeroblast,dragon_tail,earth_power"
+    },
+    {
+      "time": 1796052127.104,
+      "set_key": "agtnb2JhdHRsZWxvZ3I5CxIEVXNlciIcenRQUTEyN0VCdmRPSXFQeGZVSWRPS294azJKMwwLEgZCYXR0bGUYgICIhZ6ckQoM",
+      "idx": 0,
+      "result": "",
+      "rating": 2700,
+      "note": "",
+      "team": "zacian_crowned_sword:behemoth_blade,close_combat,metal_claw/zygarde_complete:bulldoze,dragon_tail,outrage/zekrom:dragon_breath,fusion_bolt,outrage",
+      "oppo_team": "zekrom:dragon_breath,fusion_bolt,outrage/lugia:aeroblast,dragon_tail,earth_power/kyogre:avalanche,origin_pulse,waterfall"
+    },
+    {
+      "time": 1796051948.033,
+      "set_key": "agtnb2JhdHRsZWxvZ3I5CxIEVXNlciIcTGZWWlJyallqcWY0UjdxNThMWnBDMkNlZ2Z2MQwLEgZCYXR0bGUYgICIhfzcmQoM",
+      "idx": 0,
+      "result": "W",
+      "rating": 2700,
+      "note": "",
+      "team": "rhyperior_shadow:drill_run,mud_slap,rock_wrecker/lunala:moonblast,shadow_ball,shadow_claw/kyurem_white:dragon_breath,fusion_flare,ice_burn",
+      "oppo_team": "zekrom:dragon_breath,fusion_bolt,outrage/lugia:aeroblast,dragon_tail,earth_power/kyogre:avalanche,origin_pulse,waterfall"
+    },
+    {
+      "time": 1796051936.385,
+      "set_key": "agtnb2JhdHRsZWxvZ3I5CxIEVXNlciIcenRQUTEyN0VCdmRPSXFQeGZVSWRPS294azJKMwwLEgZCYXR0bGUYgICIuayujQoM",
+      "idx": 0,
+      "result": "",
+      "rating": 2700,
+      "note": "",
+      "team": "zacian_crowned_sword:behemoth_blade,close_combat,metal_claw/zygarde_complete:bulldoze,dragon_tail,outrage/zekrom:dragon_breath,fusion_bolt,outrage",
+      "oppo_team": "zygarde_complete:bulldoze,crunch,dragon_tail/gyarados:aqua_tail,crunch,dragon_breath/rhyperior:drill_run,mud_slap,rock_wrecker"
+    },
+    {
+      "time": 1796038204.169,
+      "set_key": "agtnb2JhdHRsZWxvZ3I5CxIEVXNlciIceDFIVFpYSmlVTVpFQ01FZ0ZDeDBJVGNsQVBOMgwLEgZCYXR0bGUYgICIhbefiAoM",
+      "idx": 0,
+      "result": "L",
+      "rating": 2500,
+      "note": "",
+      "team": "gyarados_shadow:aqua_tail,dragon_breath,twister/necrozma_dawn_wings:dark_pulse,moongeist_beam,shadow_claw/metagross:earthquake,meteor_mash,shadow_claw",
+      "oppo_team": "palkia_origin:aqua_tail,dragon_breath,spacial_rend/zamazenta_crowned_shield:behemoth_bash,close_combat,ice_fang/zacian_crowned_sword:behemoth_blade,close_combat,metal_claw"
+    },
+    {
+      "time": 1796038022.754,
+      "set_key": "agtnb2JhdHRsZWxvZ3I5CxIEVXNlciIceDFIVFpYSmlVTVpFQ01FZ0ZDeDBJVGNsQVBOMgwLEgZCYXR0bGUYgICIxZujjAkM",
+      "idx": 0,
+      "result": "L",
+      "rating": 2500,
+      "note": "",
+      "team": "gyarados_shadow:aqua_tail,dragon_breath,twister/necrozma_dawn_wings:dark_pulse,moongeist_beam,shadow_claw/metagross:earthquake,meteor_mash,shadow_claw",
+      "oppo_team": "zacian_crowned_sword:behemoth_blade,close_combat,metal_claw/zekrom:dragon_breath,fusion_bolt,outrage/palkia_origin:aqua_tail,dragon_breath,spacial_rend"
+    },
+    {
+      "time": 1796037853.09,
+      "set_key": "agtnb2JhdHRsZWxvZ3I5CxIEVXNlciIceDFIVFpYSmlVTVpFQ01FZ0ZDeDBJVGNsQVBOMgwLEgZCYXR0bGUYgICIxdngjQoM",
+      "idx": 0,
+      "result": "W",
+      "rating": 2500,
+      "note": "",
+      "team": "gyarados_shadow:aqua_tail,dragon_breath,twister/necrozma_dawn_wings:dark_pulse,moongeist_beam,shadow_claw/metagross:earthquake,meteor_mash,shadow_claw",
+      "oppo_team": "ho_oh:brave_bird,incinerate,sacred_fire/xerneas:close_combat,geomancy,moonblast/dialga_origin:dragon_breath,iron_head,roar_of_time"
+    },
+    {
+      "time": 1796037651.945,
+      "set_key": "agtnb2JhdHRsZWxvZ3I5CxIEVXNlciIceDFIVFpYSmlVTVpFQ01FZ0ZDeDBJVGNsQVBOMgwLEgZCYXR0bGUYgICIpdCqnQoM",
+      "idx": 0,
+      "result": "W",
+      "rating": 2500,
+      "note": "",
+      "team": "gyarados_shadow:aqua_tail,dragon_breath,twister/necrozma_dawn_wings:dark_pulse,moongeist_beam,shadow_claw/metagross:earthquake,meteor_mash,shadow_claw",
+      "oppo_team": "keldeo_resolute:aqua_jet,low_kick,secret_sword/reshiram:draco_meteor,dragon_breath,fusion_flare/ho_oh:brave_bird,incinerate,sacred_fire"
+    },
+    {
+      "time": 1796037432.705,
+      "set_key": "agtnb2JhdHRsZWxvZ3I5CxIEVXNlciIceDFIVFpYSmlVTVpFQ01FZ0ZDeDBJVGNsQVBOMgwLEgZCYXR0bGUYgICIxZmHlAoM",
+      "idx": 0,
+      "result": "L",
+      "rating": 2500,
+      "note": "",
+      "team": "gyarados_shadow:aqua_tail,dragon_breath,twister/necrozma_dawn_wings:dark_pulse,moongeist_beam,shadow_claw/metagross:earthquake,meteor_mash,shadow_claw",
+      "oppo_team": "ho_oh:brave_bird,incinerate,sacred_fire/metagross:earthquake,meteor_mash,shadow_claw/yveltal:dark_pulse,oblivion_wing,sucker_punch"
+    },
+    {
+      "time": 1796037289.411,
+      "set_key": "agtnb2JhdHRsZWxvZ3I5CxIEVXNlciIceDFIVFpYSmlVTVpFQ01FZ0ZDeDBJVGNsQVBOMgwLEgZCYXR0bGUYgICI-ZP0gAoM",
+      "idx": 0,
+      "result": "W",
+      "rating": 2500,
+      "note": "",
+      "team": "gyarados_shadow:aqua_tail,dragon_breath,twister/necrozma_dawn_wings:dark_pulse,moongeist_beam,shadow_claw/metagross:earthquake,meteor_mash,shadow_claw",
+      "oppo_team": "dragonite:dragon_breath,super_power,thunder_punch/gyarados:aqua_tail,crunch,dragon_breath/ursaluna:high_horsepower,ice_punch,scratch"
+    },
+    {
+      "time": 1796037289.411,
+      "set_key": "agtnb2JhdHRsZWxvZ3I5CxIEVXNlciIceDFIVFpYSmlVTVpFQ01FZ0ZDeDBJVGNsQVBOMgwLEgZCYXR0bGUYgICI-ZP0gAoM",
+      "idx": 1,
+      "result": "W",
+      "rating": 2500,
+      "note": "",
+      "team": "gyarados_shadow:aqua_tail,dragon_breath,twister/necrozma_dawn_wings:dark_pulse,moongeist_beam,shadow_claw/metagross:earthquake,meteor_mash,shadow_claw",
+      "oppo_team": "metagross:earthquake,meteor_mash,shadow_claw/florges:chilling_water,fairy_wind,moonblast/?:"
+    },
+    {
+      "time": 1796036986.921,
+      "set_key": "agtnb2JhdHRsZWxvZ3I5CxIEVXNlciIceDFIVFpYSmlVTVpFQ01FZ0ZDeDBJVGNsQVBOMgwLEgZCYXR0bGUYgICIxaT2jQoM",
+      "idx": 0,
+      "result": "L",
+      "rating": 2500,
+      "note": "",
+      "team": "gyarados_shadow:aqua_tail,dragon_breath,twister/necrozma_dawn_wings:dark_pulse,moongeist_beam,shadow_claw/metagross:earthquake,meteor_mash,shadow_claw",
+      "oppo_team": "xerneas:close_combat,geomancy,moonblast/giratina_origin:dragon_tail,ominous_wind,shadow_ball/ho_oh:brave_bird,incinerate,sacred_fire"
+    },
+    {
+      "time": 1796036862.434,
+      "set_key": "agtnb2JhdHRsZWxvZ3I5CxIEVXNlciIceDFIVFpYSmlVTVpFQ01FZ0ZDeDBJVGNsQVBOMgwLEgZCYXR0bGUYgICIhe7ymgsM",
+      "idx": 0,
+      "result": "W",
+      "rating": 2500,
+      "note": "",
+      "team": "gyarados_shadow:aqua_tail,dragon_breath,twister/necrozma_dawn_wings:dark_pulse,moongeist_beam,shadow_claw/metagross:earthquake,meteor_mash,shadow_claw",
+      "oppo_team": "zacian_crowned_sword:behemoth_blade,close_combat,metal_claw/reshiram:draco_meteor,dragon_breath,fusion_flare/keldeo_resolute:aqua_jet,low_kick,secret_sword"
+    },
+    {
+      "time": 1796036689.137,
+      "set_key": "agtnb2JhdHRsZWxvZ3I5CxIEVXNlciIceDFIVFpYSmlVTVpFQ01FZ0ZDeDBJVGNsQVBOMgwLEgZCYXR0bGUYgICIpaL3kwoM",
+      "idx": 0,
+      "result": "W",
+      "rating": 2500,
+      "note": "",
+      "team": "gyarados_shadow:aqua_tail,dragon_breath,twister/necrozma_dawn_wings:dark_pulse,moongeist_beam,shadow_claw/metagross:earthquake,meteor_mash,shadow_claw",
+      "oppo_team": "ho_oh:brave_bird,incinerate,sacred_fire/xerneas:close_combat,geomancy,moonblast/kyurem_black:dragon_tail,freeze_shock,fusion_bolt"
+    },
+    {
+      "time": 1796036443.833,
+      "set_key": "agtnb2JhdHRsZWxvZ3I5CxIEVXNlciIceDFIVFpYSmlVTVpFQ01FZ0ZDeDBJVGNsQVBOMgwLEgZCYXR0bGUYgICI-ZPgngoM",
+      "idx": 0,
+      "result": "W",
+      "rating": 2500,
+      "note": "",
+      "team": "gyarados_shadow:aqua_tail,dragon_breath,twister/necrozma_dawn_wings:dark_pulse,moongeist_beam,shadow_claw/metagross:earthquake,meteor_mash,shadow_claw",
+      "oppo_team": "ho_oh:brave_bird,incinerate,sacred_fire/dialga_origin:dragon_breath,iron_head,roar_of_time/palkia_origin:aqua_tail,dragon_breath,spacial_rend"
+    },
+    {
+      "time": 1796036251.411,
+      "set_key": "agtnb2JhdHRsZWxvZ3I5CxIEVXNlciIceDFIVFpYSmlVTVpFQ01FZ0ZDeDBJVGNsQVBOMgwLEgZCYXR0bGUYgICIuazkhQoM",
+      "idx": 0,
+      "result": "W",
+      "rating": 2500,
+      "note": "",
+      "team": "gyarados_shadow:aqua_tail,dragon_breath,twister/necrozma_dawn_wings:dark_pulse,moongeist_beam,shadow_claw/metagross:earthquake,meteor_mash,shadow_claw",
+      "oppo_team": "kyogre:avalanche,origin_pulse,waterfall/ho_oh:brave_bird,incinerate,sacred_fire/xerneas:close_combat,geomancy,moonblast"
+    },
+    {
+      "time": 1796036251.411,
+      "set_key": "agtnb2JhdHRsZWxvZ3I5CxIEVXNlciIceDFIVFpYSmlVTVpFQ01FZ0ZDeDBJVGNsQVBOMgwLEgZCYXR0bGUYgICIuazkhQoM",
+      "idx": 1,
+      "result": "W",
+      "rating": 2500,
+      "note": "",
+      "team": "gyarados_shadow:aqua_tail,dragon_breath,twister/necrozma_dawn_wings:dark_pulse,moongeist_beam,shadow_claw/metagross:earthquake,meteor_mash,shadow_claw",
+      "oppo_team": "zygarde_complete:bulldoze,crunch,dragon_tail/palkia_origin:aqua_tail,dragon_breath,spacial_rend/skeledirge:incinerate,shadow_ball,torch_song"
+    },
+    {
+      "time": 1796035849.705,
+      "set_key": "agtnb2JhdHRsZWxvZ3I5CxIEVXNlciIceDFIVFpYSmlVTVpFQ01FZ0ZDeDBJVGNsQVBOMgwLEgZCYXR0bGUYgICIhe7ymgkM",
+      "idx": 0,
+      "result": "L",
+      "rating": 2500,
+      "note": "",
+      "team": "gyarados_shadow:aqua_tail,dragon_breath,twister/necrozma_dawn_wings:dark_pulse,moongeist_beam,shadow_claw/metagross:earthquake,meteor_mash,shadow_claw",
+      "oppo_team": "zacian_crowned_sword:behemoth_blade,close_combat,metal_claw/kyurem_black:dragon_tail,freeze_shock,fusion_bolt/kyogre:avalanche,origin_pulse,waterfall"
+    },
+    {
+      "time": 1796035677.354,
+      "set_key": "agtnb2JhdHRsZWxvZ3I5CxIEVXNlciIceDFIVFpYSmlVTVpFQ01FZ0ZDeDBJVGNsQVBOMgwLEgZCYXR0bGUYgICIxaSSlAoM",
+      "idx": 0,
+      "result": "W",
+      "rating": 2500,
+      "note": "",
+      "team": "gyarados_shadow:aqua_tail,dragon_breath,twister/necrozma_dawn_wings:dark_pulse,moongeist_beam,shadow_claw/metagross:earthquake,meteor_mash,shadow_claw",
+      "oppo_team": "groudon:dragon_tail,fire_punch,precipice_blades/zacian_crowned_sword:behemoth_blade,close_combat,metal_claw/?:"
+    },
+    {
+      "time": 1796035479.337,
+      "set_key": "agtnb2JhdHRsZWxvZ3I5CxIEVXNlciIceDFIVFpYSmlVTVpFQ01FZ0ZDeDBJVGNsQVBOMgwLEgZCYXR0bGUYgICIxdvIggoM",
+      "idx": 0,
+      "result": "L",
+      "rating": 2500,
+      "note": "",
+      "team": "gyarados_shadow:aqua_tail,dragon_breath,twister/necrozma_dawn_wings:dark_pulse,moongeist_beam,shadow_claw/metagross:earthquake,meteor_mash,shadow_claw",
+      "oppo_team": "kyurem_white:dragon_breath,fusion_flare,ice_burn/zamazenta_crowned_shield:behemoth_bash,close_combat,ice_fang/kyogre:avalanche,origin_pulse,waterfall"
+    },
+    {
+      "time": 1796035289.369,
+      "set_key": "agtnb2JhdHRsZWxvZ3I5CxIEVXNlciIceDFIVFpYSmlVTVpFQ01FZ0ZDeDBJVGNsQVBOMgwLEgZCYXR0bGUYgICIxaSEhQkM",
+      "idx": 0,
+      "result": "L",
+      "rating": 2500,
+      "note": "",
+      "team": "gyarados_shadow:aqua_tail,dragon_breath,twister/necrozma_dawn_wings:dark_pulse,moongeist_beam,shadow_claw/metagross:earthquake,meteor_mash,shadow_claw",
+      "oppo_team": "dialga_origin:dragon_breath,iron_head,roar_of_time/lunala:moonblast,shadow_ball,shadow_claw/reshiram:draco_meteor,dragon_breath,fusion_flare"
+    },
+    {
+      "time": 1796035124.929,
+      "set_key": "agtnb2JhdHRsZWxvZ3I5CxIEVXNlciIceDFIVFpYSmlVTVpFQ01FZ0ZDeDBJVGNsQVBOMgwLEgZCYXR0bGUYgICIhYiQmwoM",
+      "idx": 0,
+      "result": "W",
+      "rating": 2500,
+      "note": "",
+      "team": "gyarados_shadow:aqua_tail,dragon_breath,twister/necrozma_dawn_wings:dark_pulse,moongeist_beam,shadow_claw/metagross:earthquake,meteor_mash,shadow_claw",
+      "oppo_team": "zacian_crowned_sword:behemoth_blade,close_combat,metal_claw/palkia_origin:aqua_tail,dragon_breath,spacial_rend/reshiram:draco_meteor,dragon_breath,fusion_flare"
+    },
+    {
+      "time": 1796034934.305,
+      "set_key": "agtnb2JhdHRsZWxvZ3I5CxIEVXNlciIceDFIVFpYSmlVTVpFQ01FZ0ZDeDBJVGNsQVBOMgwLEgZCYXR0bGUYgICIxZvXnQoM",
+      "idx": 0,
+      "result": "W",
+      "rating": 2500,
+      "note": "",
+      "team": "gyarados_shadow:aqua_tail,dragon_breath,twister/necrozma_dawn_wings:dark_pulse,moongeist_beam,shadow_claw/metagross:earthquake,meteor_mash,shadow_claw",
+      "oppo_team": "reshiram:draco_meteor,dragon_breath,fusion_flare/xerneas:close_combat,geomancy,moonblast/zekrom:dragon_breath,fusion_bolt,outrage"
+    },
+    {
+      "time": 1796034774.778,
+      "set_key": "agtnb2JhdHRsZWxvZ3I5CxIEVXNlciIceDFIVFpYSmlVTVpFQ01FZ0ZDeDBJVGNsQVBOMgwLEgZCYXR0bGUYgICIpaKFnQoM",
+      "idx": 0,
+      "result": "W",
+      "rating": 2500,
+      "note": "",
+      "team": "gyarados_shadow:aqua_tail,dragon_breath,twister/necrozma_dawn_wings:dark_pulse,moongeist_beam,shadow_claw/metagross:earthquake,meteor_mash,shadow_claw",
+      "oppo_team": "kyogre:avalanche,origin_pulse,waterfall/zacian_crowned_sword:behemoth_blade,close_combat,metal_claw/xerneas:close_combat,geomancy,moonblast"
+    },
+    {
+      "time": 1796034587.449,
+      "set_key": "agtnb2JhdHRsZWxvZ3I5CxIEVXNlciIceDFIVFpYSmlVTVpFQ01FZ0ZDeDBJVGNsQVBOMgwLEgZCYXR0bGUYgICI-fjqhQoM",
+      "idx": 0,
+      "result": "L",
+      "rating": 2500,
+      "note": "",
+      "team": "gyarados_shadow:aqua_tail,dragon_breath,twister/necrozma_dawn_wings:dark_pulse,moongeist_beam,shadow_claw/metagross:earthquake,meteor_mash,shadow_claw",
+      "oppo_team": "kyogre:avalanche,origin_pulse,waterfall/dialga_origin:dragon_breath,iron_head,roar_of_time/xerneas:close_combat,geomancy,moonblast"
+    },
+    {
+      "time": 1796034397.442,
+      "set_key": "agtnb2JhdHRsZWxvZ3I5CxIEVXNlciIceDFIVFpYSmlVTVpFQ01FZ0ZDeDBJVGNsQVBOMgwLEgZCYXR0bGUYgICIucf2gQoM",
+      "idx": 0,
+      "result": "L",
+      "rating": 2500,
+      "note": "",
+      "team": "gyarados_shadow:aqua_tail,dragon_breath,twister/necrozma_dawn_wings:dark_pulse,moongeist_beam,shadow_claw/metagross:earthquake,meteor_mash,shadow_claw",
+      "oppo_team": "garchomp:dragon_tail,earth_power,twister/zacian_crowned_sword:behemoth_blade,close_combat,metal_claw/eternatus:dragon_tail,dynamax_cannon,flamethrower"
+    },
+    {
+      "time": 1796032218.017,
+      "set_key": "agtnb2JhdHRsZWxvZ3I5CxIEVXNlciIceDFIVFpYSmlVTVpFQ01FZ0ZDeDBJVGNsQVBOMgwLEgZCYXR0bGUYgICIhe65lgoM",
+      "idx": 0,
+      "result": "W",
+      "rating": 2500,
+      "note": "",
+      "team": "gyarados_shadow:aqua_tail,dragon_breath,twister/necrozma_dawn_wings:dark_pulse,moongeist_beam,shadow_claw/metagross:earthquake,meteor_mash,shadow_claw",
+      "oppo_team": "zacian_crowned_sword:behemoth_blade,close_combat,metal_claw/palkia_origin:aqua_tail,dragon_breath,spacial_rend/kyurem_white:dragon_breath,fusion_flare,ice_burn"
+    },
+    {
+      "time": 1796030961.994,
+      "set_key": "agtnb2JhdHRsZWxvZ3I5CxIEVXNlciIceDFIVFpYSmlVTVpFQ01FZ0ZDeDBJVGNsQVBOMgwLEgZCYXR0bGUYgICIubbrgQoM",
+      "idx": 0,
+      "result": "W",
+      "rating": 2500,
+      "note": "",
+      "team": "gyarados_shadow:aqua_tail,dragon_breath,twister/necrozma_dawn_wings:dark_pulse,moongeist_beam,shadow_claw/metagross:earthquake,meteor_mash,shadow_claw",
+      "oppo_team": "xerneas:close_combat,geomancy,moonblast/zekrom:dragon_breath,fusion_bolt,outrage/reshiram:fire_fang"
+    },
+    {
+      "time": 1796030574.241,
+      "set_key": "agtnb2JhdHRsZWxvZ3I5CxIEVXNlciIceDFIVFpYSmlVTVpFQ01FZ0ZDeDBJVGNsQVBOMgwLEgZCYXR0bGUYgICI-eOdlgkM",
+      "idx": 0,
+      "result": "W",
+      "rating": 2500,
+      "note": "",
+      "team": "gyarados_shadow:aqua_tail,dragon_breath,twister/necrozma_dawn_wings:dark_pulse,moongeist_beam,shadow_claw/metagross:earthquake,meteor_mash,shadow_claw",
+      "oppo_team": "kyurem_white:dragon_breath,fusion_flare,ice_burn/reshiram:draco_meteor,dragon_breath,fusion_flare/zacian_crowned_sword:behemoth_blade,close_combat,metal_claw"
+    },
+    {
+      "time": 1796030272.313,
+      "set_key": "agtnb2JhdHRsZWxvZ3I5CxIEVXNlciIceDFIVFpYSmlVTVpFQ01FZ0ZDeDBJVGNsQVBOMgwLEgZCYXR0bGUYgICIuczNkAkM",
+      "idx": 0,
+      "result": "L",
+      "rating": 2500,
+      "note": "",
+      "team": "gyarados_shadow:aqua_tail,dragon_breath,twister/necrozma_dawn_wings:dark_pulse,moongeist_beam,shadow_claw/metagross:earthquake,meteor_mash,shadow_claw",
+      "oppo_team": "zacian_crowned_sword:behemoth_blade,close_combat,metal_claw/reshiram:draco_meteor,dragon_breath,fusion_flare/lunala:moonblast,shadow_ball,shadow_claw"
+    },
+    {
+      "time": 1796029796.801,
+      "set_key": "agtnb2JhdHRsZWxvZ3I5CxIEVXNlciIceDFIVFpYSmlVTVpFQ01FZ0ZDeDBJVGNsQVBOMgwLEgZCYXR0bGUYgICIpaLKlQoM",
+      "idx": 0,
+      "result": "L",
+      "rating": 2500,
+      "note": "",
+      "team": "gyarados_shadow:aqua_tail,dragon_breath,twister/necrozma_dawn_wings:dark_pulse,moongeist_beam,shadow_claw/metagross:earthquake,meteor_mash,shadow_claw",
+      "oppo_team": "lunala:moonblast,shadow_ball,shadow_claw/palkia_origin:aqua_tail,dragon_breath,spacial_rend/ho_oh:brave_bird,incinerate,sacred_fire"
+    },
+    {
+      "time": 1796021908.568,
+      "set_key": "agtnb2JhdHRsZWxvZ3I5CxIEVXNlciIceDFIVFpYSmlVTVpFQ01FZ0ZDeDBJVGNsQVBOMgwLEgZCYXR0bGUYgICIxZujjAoM",
+      "idx": 0,
+      "result": "W",
+      "rating": 2500,
+      "note": "",
+      "team": "gyarados_shadow:aqua_tail,dragon_breath,twister/necrozma_dawn_wings:dark_pulse,moongeist_beam,shadow_claw/metagross:earthquake,meteor_mash,shadow_claw",
+      "oppo_team": "zacian_crowned_sword:behemoth_blade,close_combat,metal_claw/ho_oh_shadow:brave_bird,incinerate,sacred_fire/palkia_origin:aqua_tail,dragon_breath,spacial_rend"
+    },
+    {
+      "time": 1796021653.681,
+      "set_key": "agtnb2JhdHRsZWxvZ3I5CxIEVXNlciIceDFIVFpYSmlVTVpFQ01FZ0ZDeDBJVGNsQVBOMgwLEgZCYXR0bGUYgICIpdDglQoM",
+      "idx": 0,
+      "result": "L",
+      "rating": 2500,
+      "note": "",
+      "team": "gyarados_shadow:aqua_tail,dragon_breath,twister/necrozma_dawn_wings:dark_pulse,moongeist_beam,shadow_claw/metagross:earthquake,meteor_mash,shadow_claw",
+      "oppo_team": "dialga_origin:dragon_breath,iron_head,roar_of_time/reshiram:draco_meteor,dragon_breath,fusion_flare/palkia_origin:aqua_tail,dragon_breath,spacial_rend"
+    },
+    {
+      "time": 1796020880.945,
+      "set_key": "agtnb2JhdHRsZWxvZ3I5CxIEVXNlciIceDFIVFpYSmlVTVpFQ01FZ0ZDeDBJVGNsQVBOMgwLEgZCYXR0bGUYgICIucfinwoM",
+      "idx": 0,
+      "result": "W",
+      "rating": 2500,
+      "note": "",
+      "team": "gyarados_shadow:aqua_tail,dragon_breath,twister/necrozma_dawn_wings:dark_pulse,moongeist_beam,shadow_claw/metagross:earthquake,meteor_mash,shadow_claw",
+      "oppo_team": "mewtwo:psycho_cut,psystrike,shadow_ball/zekrom:dragon_breath,fusion_bolt,outrage/zacian_crowned_sword:behemoth_blade,close_combat,metal_claw"
+    },
+    {
+      "time": 1796004117.564,
+      "set_key": "agtnb2JhdHRsZWxvZ3I5CxIEVXNlciIcQlRleUI3RmtaR2FMa3BxMHNjM2RCVlhqZktlMgwLEgZCYXR0bGUYgICIhbewhwkM",
+      "idx": 0,
+      "result": "W",
+      "rating": 2300,
+      "note": "",
+      "team": "palkia_origin:aqua_tail,dragon_breath,spacial_rend/ho_oh:brave_bird,incinerate,sacred_fire/primarina:charm,hydro_cannon,moonblast",
+      "oppo_team": "kyogre:avalanche,origin_pulse,waterfall/xerneas:close_combat,geomancy,moonblast/lugia:aeroblast,dragon_tail,earth_power"
+    },
+    {
+      "time": 1796003860.724,
+      "set_key": "agtnb2JhdHRsZWxvZ3I5CxIEVXNlciIcQlRleUI3RmtaR2FMa3BxMHNjM2RCVlhqZktlMgwLEgZCYXR0bGUYgICIubaRjgoM",
+      "idx": 0,
+      "result": "L",
+      "rating": 2300,
+      "note": "",
+      "team": "palkia_origin:aqua_tail,dragon_breath,spacial_rend/dialga_origin:dragon_breath,iron_head,roar_of_time/ho_oh:brave_bird,incinerate,sacred_fire",
+      "oppo_team": "dialga_origin:dragon_breath,iron_head,roar_of_time/xerneas:close_combat,geomancy,moonblast/ho_oh:brave_bird,incinerate,sacred_fire"
+    },
+    {
+      "time": 1796003633.455,
+      "set_key": "agtnb2JhdHRsZWxvZ3I5CxIEVXNlciIcQlRleUI3RmtaR2FMa3BxMHNjM2RCVlhqZktlMgwLEgZCYXR0bGUYgICIhfDHigoM",
+      "idx": 0,
+      "result": "L",
+      "rating": 2300,
+      "note": "",
+      "team": "palkia_origin:aqua_tail,dragon_breath,spacial_rend/dialga_origin:dragon_breath,iron_head,roar_of_time/ho_oh:brave_bird,incinerate,sacred_fire",
+      "oppo_team": "zacian_crowned_sword:behemoth_blade,close_combat,metal_claw/dialga_origin:dragon_breath,iron_head,roar_of_time/kyurem_white:dragon_breath,fusion_flare,ice_burn"
+    },
+    {
+      "time": 1796003417.176,
+      "set_key": "agtnb2JhdHRsZWxvZ3I5CxIEVXNlciIcQlRleUI3RmtaR2FMa3BxMHNjM2RCVlhqZktlMgwLEgZCYXR0bGUYgICIubWijwoM",
+      "idx": 0,
+      "result": "L",
+      "rating": 2400,
+      "note": "",
+      "team": "palkia_origin:aqua_tail,dragon_breath,spacial_rend/dialga_origin:dragon_breath,iron_head,roar_of_time/ho_oh:brave_bird,incinerate,sacred_fire",
+      "oppo_team": "kyurem_white:dragon_breath,fusion_flare,ice_burn/dialga_origin:dragon_breath,iron_head,roar_of_time/kyogre:avalanche,origin_pulse,waterfall"
+    },
+    {
+      "time": 1795964843.208,
+      "set_key": "agtnb2JhdHRsZWxvZ3I5CxIEVXNlciIcTGZWWlJyallqcWY0UjdxNThMWnBDMkNlZ2Z2MQwLEgZCYXR0bGUYgICIxZvuhAoM",
+      "idx": 0,
+      "result": "L",
+      "rating": 2700,
+      "note": "",
+      "team": "xerneas:close_combat,geomancy,moonblast/lunala:moonblast,shadow_ball,shadow_claw/kyogre:avalanche,origin_pulse,waterfall",
+      "oppo_team": "zacian_crowned_sword:behemoth_blade,close_combat,metal_claw/kyurem_white:dragon_breath,fusion_flare,ice_burn/palkia_origin:aqua_tail,dragon_breath,spacial_rend"
+    }
+  ]
+}

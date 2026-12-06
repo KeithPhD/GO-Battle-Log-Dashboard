@@ -1,0 +1,985 @@
+{
+  "league": "ultra-mega",
+  "records": [
+    {
+      "time": 1796541795.347,
+      "set_key": "agtnb2JhdHRsZWxvZ3I5CxIEVXNlciIcSnJrSERvM1FFblRqQ2NTOFVHV3NMdGRpb1R2MgwLEgZCYXR0bGUYgICI5b62hAoM",
+      "idx": 0,
+      "result": "W",
+      "rating": 0,
+      "note": "baited",
+      "team": "jellicent:hex,shadow_ball,surf/guzzlord:brutal_swing,dragon_tail,sludge_bomb/lickilicky:body_slam,rollout,shadow_ball",
+      "oppo_team": "tinkaton:bulldoze,fairy_wind,gigaton_hammer/ampharos:brutal_swing,trailblaze,volt_switch/snorlax_shadow:body_slam,earthquake,psywave"
+    },
+    {
+      "time": 1796541523.935,
+      "set_key": "agtnb2JhdHRsZWxvZ3I5CxIEVXNlciIcSnJrSERvM1FFblRqQ2NTOFVHV3NMdGRpb1R2MgwLEgZCYXR0bGUYgICI5b6imQoM",
+      "idx": 0,
+      "result": "W",
+      "rating": 0,
+      "note": "",
+      "team": "jellicent:hex,shadow_ball,surf/guzzlord:brutal_swing,dragon_tail,sludge_bomb/lickilicky:body_slam,rollout,shadow_ball",
+      "oppo_team": "kyurem:dragon_breath,dragon_claw,glaciate/bewear:low_kick,stomp,super_power/incineroar:blast_burn,brutal_swing,snarl"
+    },
+    {
+      "time": 1796541316.802,
+      "set_key": "agtnb2JhdHRsZWxvZ3I5CxIEVXNlciIcSnJrSERvM1FFblRqQ2NTOFVHV3NMdGRpb1R2MgwLEgZCYXR0bGUYgICIpbH0gQoM",
+      "idx": 0,
+      "result": "W",
+      "rating": 0,
+      "note": "wasted move",
+      "team": "jellicent:hex,shadow_ball,surf/guzzlord:brutal_swing,dragon_tail,sludge_bomb/lickilicky:body_slam,rollout,shadow_ball",
+      "oppo_team": "swampert:earthquake,hydro_cannon,mud_shot/melmetal:double_iron_bash,dynamic_punch,thunder_shock/giratina_altered:dragon_claw,shadow_claw,shadow_force"
+    },
+    {
+      "time": 1796541137.471,
+      "set_key": "agtnb2JhdHRsZWxvZ3I5CxIEVXNlciIcSnJrSERvM1FFblRqQ2NTOFVHV3NMdGRpb1R2MgwLEgZCYXR0bGUYgICIheHNiQoM",
+      "idx": 0,
+      "result": "L",
+      "rating": 0,
+      "note": "shield you fucking retard....tie",
+      "team": "jellicent:hex,shadow_ball,surf/guzzlord:brutal_swing,dragon_tail,sludge_bomb/lickilicky:body_slam,rollout,shadow_ball",
+      "oppo_team": "golisopod:aqua_jet,fury_cutter,x_scissor/primarina:hydro_cannon,moonblast,waterfall/giratina_altered:dragon_claw,shadow_claw,shadow_force"
+    },
+    {
+      "time": 1796540966.999,
+      "set_key": "agtnb2JhdHRsZWxvZ3I5CxIEVXNlciIcbFZ0TUhSVnhNamZ0VjVseUx3U1Y0QkhIRkpkMgwLEgZCYXR0bGUYgICIhb_SiQoM",
+      "idx": 0,
+      "result": "W",
+      "rating": 0,
+      "note": "",
+      "team": "skeledirge:incinerate,shadow_ball,torch_song/empoleon:drill_peck,hydro_cannon,metal_sound/snorlax_shadow:body_slam,earthquake,psywave",
+      "oppo_team": "runerigus:brutal_swing,rock_tomb,shadow_claw/virizion:double_kick,leaf_blade,sacred_sword/moltres_galarian:brave_bird,fly,sucker_punch"
+    },
+    {
+      "time": 1796540910.353,
+      "set_key": "agtnb2JhdHRsZWxvZ3I5CxIEVXNlciIcSnJrSERvM1FFblRqQ2NTOFVHV3NMdGRpb1R2MgwLEgZCYXR0bGUYgICIpbO_nQoM",
+      "idx": 0,
+      "result": "W",
+      "rating": 0,
+      "note": "",
+      "team": "jellicent:hex,shadow_ball,surf/guzzlord:brutal_swing,dragon_tail,sludge_bomb/lickilicky:body_slam,rollout,shadow_ball",
+      "oppo_team": "clefable_mega:fairy_wind,meteor_mash,moonblast_plus,mystical_fire/swampert:earthquake,hydro_cannon,mud_shot/talonflame:brave_bird,fly,incinerate"
+    },
+    {
+      "time": 1796539467.846,
+      "set_key": "agtnb2JhdHRsZWxvZ3I5CxIEVXNlciIcbFZ0TUhSVnhNamZ0VjVseUx3U1Y0QkhIRkpkMgwLEgZCYXR0bGUYgICIpdjWhwsM",
+      "idx": 0,
+      "result": "W",
+      "rating": 0,
+      "note": "",
+      "team": "skeledirge:incinerate,shadow_ball,torch_song/empoleon:drill_peck,hydro_cannon,metal_sound/snorlax_shadow:body_slam,earthquake,psywave",
+      "oppo_team": "snorlax_shadow:body_slam,earthquake,psywave/rillaboom:drum_beating,earth_power,scratch/staraptor_mega:brave_bird_plus,close_combat,heat_wave,wing_attack"
+    },
+    {
+      "time": 1796539312.073,
+      "set_key": "agtnb2JhdHRsZWxvZ3I5CxIEVXNlciIcbFZ0TUhSVnhNamZ0VjVseUx3U1Y0QkhIRkpkMgwLEgZCYXR0bGUYgICIxZWwhAoM",
+      "idx": 0,
+      "result": "W",
+      "rating": 0,
+      "note": "",
+      "team": "skeledirge:incinerate,shadow_ball,torch_song/empoleon:drill_peck,hydro_cannon,metal_sound/snorlax_shadow:body_slam,earthquake,psywave",
+      "oppo_team": "blastoise:bite,hydro_cannon,skull_bash/corviknight:air_cutter,iron_head,sand_attack/skeledirge:incinerate,shadow_ball,torch_song"
+    },
+    {
+      "time": 1796539064.144,
+      "set_key": "agtnb2JhdHRsZWxvZ3I5CxIEVXNlciIcbFZ0TUhSVnhNamZ0VjVseUx3U1Y0QkhIRkpkMgwLEgZCYXR0bGUYgICIxbeGlQoM",
+      "idx": 0,
+      "result": "W",
+      "rating": 0,
+      "note": "",
+      "team": "skeledirge:incinerate,shadow_ball,torch_song/empoleon:drill_peck,hydro_cannon,metal_sound/snorlax_shadow:body_slam,earthquake,psywave",
+      "oppo_team": "swampert_shadow:earthquake,hydro_cannon,mud_shot/melmetal:double_iron_bash,dynamic_punch,thunder_shock/cresselia:grass_knot,moonblast,psycho_cut"
+    },
+    {
+      "time": 1796533374.463,
+      "set_key": "agtnb2JhdHRsZWxvZ3I5CxIEVXNlciIcbFZ0TUhSVnhNamZ0VjVseUx3U1Y0QkhIRkpkMgwLEgZCYXR0bGUYgICI5b74iAoM",
+      "idx": 0,
+      "result": "W",
+      "rating": 0,
+      "note": "",
+      "team": "skeledirge:incinerate,shadow_ball,torch_song/empoleon:drill_peck,hydro_cannon,metal_sound/snorlax_shadow:body_slam,earthquake,psywave",
+      "oppo_team": "empoleon:drill_peck,hydro_cannon,metal_sound/toucannon:beak_blast,drill_peck,peck/skeledirge:incinerate,shadow_ball,torch_song"
+    },
+    {
+      "time": 1796505210.579,
+      "set_key": "agtnb2JhdHRsZWxvZ3I5CxIEVXNlciIcVEszM2pRS3JNUGNPbXdvUXJtc2l0c1U5WUppMgwLEgZCYXR0bGUYgICIxeX9iAoM",
+      "idx": 0,
+      "result": "L",
+      "rating": 0,
+      "note": "",
+      "team": "kommo_o:clanging_scales,dragon_tail,upper_hand/feraligatr:hydro_cannon,ice_beam,shadow_claw/jellicent:hex,shadow_ball,surf",
+      "oppo_team": "talonflame:brave_bird,fly,incinerate/guzzlord:brutal_swing,dragon_tail,sludge_bomb/kingdra:dragon_breath,surf,swift"
+    },
+    {
+      "time": 1796505210.579,
+      "set_key": "agtnb2JhdHRsZWxvZ3I5CxIEVXNlciIcVEszM2pRS3JNUGNPbXdvUXJtc2l0c1U5WUppMgwLEgZCYXR0bGUYgICIxeX9iAoM",
+      "idx": 1,
+      "result": "L",
+      "rating": 0,
+      "note": "",
+      "team": "kommo_o:clanging_scales,dragon_tail,upper_hand/feraligatr:hydro_cannon,ice_beam,shadow_claw/jellicent:hex,shadow_ball,surf",
+      "oppo_team": "florges:chilling_water,fairy_wind,moonblast/mimikyu:play_rough,shadow_claw,shadow_sneak/kommo_o:clanging_scales,dragon_tail,upper_hand"
+    },
+    {
+      "time": 1796505210.579,
+      "set_key": "agtnb2JhdHRsZWxvZ3I5CxIEVXNlciIcVEszM2pRS3JNUGNPbXdvUXJtc2l0c1U5WUppMgwLEgZCYXR0bGUYgICIxeX9iAoM",
+      "idx": 2,
+      "result": "W",
+      "rating": 0,
+      "note": "",
+      "team": "kommo_o:clanging_scales,dragon_tail,upper_hand/feraligatr:hydro_cannon,ice_beam,shadow_claw/jellicent:hex,shadow_ball,surf",
+      "oppo_team": "feraligatr:hydro_cannon,ice_beam,shadow_claw/giratina_altered:dragon_claw,shadow_claw,shadow_force/tinkaton:bulldoze,fairy_wind,gigaton_hammer"
+    },
+    {
+      "time": 1796505210.579,
+      "set_key": "agtnb2JhdHRsZWxvZ3I5CxIEVXNlciIcVEszM2pRS3JNUGNPbXdvUXJtc2l0c1U5WUppMgwLEgZCYXR0bGUYgICIxeX9iAoM",
+      "idx": 3,
+      "result": "W",
+      "rating": 0,
+      "note": "",
+      "team": "kommo_o:clanging_scales,dragon_tail,upper_hand/feraligatr:hydro_cannon,ice_beam,shadow_claw/jellicent:hex,shadow_ball,surf",
+      "oppo_team": "cresselia:grass_knot,moonblast,psycho_cut/greninja_mega:brutal_swing,hydro_cannon,surf_plus,water_shuriken/giratina_altered:dragon_claw,shadow_claw,shadow_force"
+    },
+    {
+      "time": 1796505210.579,
+      "set_key": "agtnb2JhdHRsZWxvZ3I5CxIEVXNlciIcVEszM2pRS3JNUGNPbXdvUXJtc2l0c1U5WUppMgwLEgZCYXR0bGUYgICIxeX9iAoM",
+      "idx": 4,
+      "result": "W",
+      "rating": 0,
+      "note": "",
+      "team": "kommo_o:clanging_scales,dragon_tail,upper_hand/feraligatr:hydro_cannon,ice_beam,shadow_claw/jellicent:hex,shadow_ball,surf",
+      "oppo_team": "ampharos:brutal_swing,trailblaze,volt_switch/cramorant:dive,fly,peck/florges:chilling_water,fairy_wind,moonblast"
+    },
+    {
+      "time": 1796503831.885,
+      "set_key": "agtnb2JhdHRsZWxvZ3I5CxIEVXNlciIcVEszM2pRS3JNUGNPbXdvUXJtc2l0c1U5WUppMgwLEgZCYXR0bGUYgICI-cahhQoM",
+      "idx": 0,
+      "result": "L",
+      "rating": 0,
+      "note": "",
+      "team": "clefable:fairy_wind,moonblast,mystical_fire/greninja_mega:brutal_swing,hydro_cannon,surf_plus,water_shuriken/jellicent:hex,shadow_ball,surf",
+      "oppo_team": "rillaboom:drum_beating,earth_power,scratch/kingdra:dragon_breath,surf,swift/dragonite_mega:dragon_breath,outrage_plus,super_power,thunder_punch"
+    },
+    {
+      "time": 1796503831.885,
+      "set_key": "agtnb2JhdHRsZWxvZ3I5CxIEVXNlciIcVEszM2pRS3JNUGNPbXdvUXJtc2l0c1U5WUppMgwLEgZCYXR0bGUYgICI-cahhQoM",
+      "idx": 1,
+      "result": "L",
+      "rating": 0,
+      "note": "",
+      "team": "clefable:fairy_wind,moonblast,mystical_fire/greninja_mega:brutal_swing,hydro_cannon,surf_plus,water_shuriken/jellicent:hex,shadow_ball,surf",
+      "oppo_team": "starmie:aqua_jet,psywave,triple_axel/ampharos:brutal_swing,trailblaze,volt_switch/clefable:fairy_wind,moonblast,mystical_fire"
+    },
+    {
+      "time": 1796503831.885,
+      "set_key": "agtnb2JhdHRsZWxvZ3I5CxIEVXNlciIcVEszM2pRS3JNUGNPbXdvUXJtc2l0c1U5WUppMgwLEgZCYXR0bGUYgICI-cahhQoM",
+      "idx": 2,
+      "result": "W",
+      "rating": 0,
+      "note": "",
+      "team": "clefable:fairy_wind,moonblast,mystical_fire/greninja_mega:brutal_swing,hydro_cannon,surf_plus,water_shuriken/jellicent:hex,shadow_ball,surf",
+      "oppo_team": "togekiss:aura_sphere,peck,psyshock/seismitoad:earth_power,icy_wind,mud_shot/zygarde_complete:bulldoze,crunch,dragon_tail"
+    },
+    {
+      "time": 1796503831.885,
+      "set_key": "agtnb2JhdHRsZWxvZ3I5CxIEVXNlciIcVEszM2pRS3JNUGNPbXdvUXJtc2l0c1U5WUppMgwLEgZCYXR0bGUYgICI-cahhQoM",
+      "idx": 3,
+      "result": "L",
+      "rating": 0,
+      "note": "",
+      "team": "clefable:fairy_wind,moonblast,mystical_fire/greninja_mega:brutal_swing,hydro_cannon,surf_plus,water_shuriken/jellicent:hex,shadow_ball,surf",
+      "oppo_team": "feraligatr:hydro_cannon,ice_beam,shadow_claw/kingdra:dragon_breath,surf,swift/skeledirge:incinerate,shadow_ball,torch_song"
+    },
+    {
+      "time": 1796503831.885,
+      "set_key": "agtnb2JhdHRsZWxvZ3I5CxIEVXNlciIcVEszM2pRS3JNUGNPbXdvUXJtc2l0c1U5WUppMgwLEgZCYXR0bGUYgICI-cahhQoM",
+      "idx": 4,
+      "result": "W",
+      "rating": 0,
+      "note": "",
+      "team": "clefable:fairy_wind,moonblast,mystical_fire/greninja_mega:brutal_swing,hydro_cannon,surf_plus,water_shuriken/jellicent:hex,shadow_ball,surf",
+      "oppo_team": "machamp:cross_chop,karate_chop,rock_slide/ampharos:brutal_swing,trailblaze,volt_switch/seismitoad:earth_power,icy_wind,mud_shot"
+    },
+    {
+      "time": 1796503330.943,
+      "set_key": "agtnb2JhdHRsZWxvZ3I5CxIEVXNlciIcTDhMeXVPNDNQeVpqNG9XNlZ3V3BhcDRkbU9uMQwLEgZCYXR0bGUYgICIhd30kgoM",
+      "idx": 0,
+      "result": "L",
+      "rating": 0,
+      "note": "",
+      "team": "muk_alolan:brutal_swing,ice_punch,poison_jab/giratina_altered:dragon_claw,shadow_claw,shadow_force/snorlax:body_slam,earthquake,psywave",
+      "oppo_team": "mimikyu:play_rough,shadow_claw,shadow_sneak/tinkaton:bulldoze,fairy_wind,gigaton_hammer/feraligatr:hydro_cannon,ice_beam,shadow_claw"
+    },
+    {
+      "time": 1796501191.8,
+      "set_key": "agtnb2JhdHRsZWxvZ3I5CxIEVXNlciIcTDhMeXVPNDNQeVpqNG9XNlZ3V3BhcDRkbU9uMQwLEgZCYXR0bGUYgICIpdHJhgoM",
+      "idx": 0,
+      "result": "L",
+      "rating": 0,
+      "note": "",
+      "team": "muk_alolan:brutal_swing,ice_punch,poison_jab/giratina_altered:dragon_claw,shadow_claw,shadow_force/snorlax:body_slam,earthquake,psywave",
+      "oppo_team": "feraligatr:hydro_cannon,ice_beam,shadow_claw/melmetal:double_iron_bash,dynamic_punch,thunder_shock/giratina_origin:dragon_pulse,shadow_ball,shadow_claw"
+    },
+    {
+      "time": 1796500579.16,
+      "set_key": "agtnb2JhdHRsZWxvZ3I5CxIEVXNlciIcTDhMeXVPNDNQeVpqNG9XNlZ3V3BhcDRkbU9uMQwLEgZCYXR0bGUYgICIhZKHggsM",
+      "idx": 0,
+      "result": "W",
+      "rating": 0,
+      "note": "",
+      "team": "muk_alolan:brutal_swing,ice_punch,poison_jab/giratina_altered:dragon_claw,shadow_claw,shadow_force/snorlax:body_slam,earthquake,psywave",
+      "oppo_team": "primarina:hydro_cannon,moonblast,waterfall/golurk:astonish,earth_power,shadow_punch/feraligatr:hydro_cannon,ice_beam,shadow_claw"
+    },
+    {
+      "time": 1796500257.834,
+      "set_key": "agtnb2JhdHRsZWxvZ3I5CxIEVXNlciIcTDhMeXVPNDNQeVpqNG9XNlZ3V3BhcDRkbU9uMQwLEgZCYXR0bGUYgICIhZ2imAsM",
+      "idx": 0,
+      "result": "L",
+      "rating": 0,
+      "note": "",
+      "team": "muk_alolan:brutal_swing,ice_punch,poison_jab/giratina_altered:dragon_claw,shadow_claw,shadow_force/snorlax:body_slam,earthquake,psywave",
+      "oppo_team": "salamence_mega:brutal_swing,dragon_tail,fly/skeledirge:incinerate,shadow_ball,torch_song/abomasnow:energy_ball,powder_snow,weather_ball_ice"
+    },
+    {
+      "time": 1796499413.81,
+      "set_key": "agtnb2JhdHRsZWxvZ3I5CxIEVXNlciIcVEszM2pRS3JNUGNPbXdvUXJtc2l0c1U5WUppMgwLEgZCYXR0bGUYgICI-cbsiQoM",
+      "idx": 0,
+      "result": "W",
+      "rating": 0,
+      "note": "",
+      "team": "kommo_o:clanging_scales,dragon_tail,upper_hand/feraligatr:hydro_cannon,ice_beam,shadow_claw/jellicent:hex,shadow_ball,surf",
+      "oppo_team": "corviknight:air_cutter,iron_head,sand_attack/empoleon:drill_peck,hydro_cannon,metal_sound/jellicent:hex,shadow_ball,surf"
+    },
+    {
+      "time": 1796499413.81,
+      "set_key": "agtnb2JhdHRsZWxvZ3I5CxIEVXNlciIcVEszM2pRS3JNUGNPbXdvUXJtc2l0c1U5WUppMgwLEgZCYXR0bGUYgICI-cbsiQoM",
+      "idx": 1,
+      "result": "L",
+      "rating": 0,
+      "note": "",
+      "team": "kommo_o:clanging_scales,dragon_tail,upper_hand/feraligatr:hydro_cannon,ice_beam,shadow_claw/jellicent:hex,shadow_ball,surf",
+      "oppo_team": "zekrom:dragon_breath,fusion_bolt,outrage/florges:chilling_water,fairy_wind,moonblast/cramorant:dive,fly,peck"
+    },
+    {
+      "time": 1796499413.81,
+      "set_key": "agtnb2JhdHRsZWxvZ3I5CxIEVXNlciIcVEszM2pRS3JNUGNPbXdvUXJtc2l0c1U5WUppMgwLEgZCYXR0bGUYgICI-cbsiQoM",
+      "idx": 2,
+      "result": "L",
+      "rating": 0,
+      "note": "",
+      "team": "kommo_o:clanging_scales,dragon_tail,upper_hand/feraligatr:hydro_cannon,ice_beam,shadow_claw/jellicent:hex,shadow_ball,surf",
+      "oppo_team": "tinkaton:bulldoze,fairy_wind,gigaton_hammer/giratina_altered:dragon_claw,shadow_claw,shadow_force/greninja_mega:brutal_swing,hydro_cannon,surf_plus,water_shuriken"
+    },
+    {
+      "time": 1796499413.81,
+      "set_key": "agtnb2JhdHRsZWxvZ3I5CxIEVXNlciIcVEszM2pRS3JNUGNPbXdvUXJtc2l0c1U5WUppMgwLEgZCYXR0bGUYgICI-cbsiQoM",
+      "idx": 3,
+      "result": "L",
+      "rating": 0,
+      "note": "",
+      "team": "kommo_o:clanging_scales,dragon_tail,upper_hand/feraligatr:hydro_cannon,ice_beam,shadow_claw/jellicent:hex,shadow_ball,surf",
+      "oppo_team": "ampharos:brutal_swing,trailblaze,volt_switch/raikou:aura_sphere,thunder_shock,wild_charge/?:"
+    },
+    {
+      "time": 1796499413.81,
+      "set_key": "agtnb2JhdHRsZWxvZ3I5CxIEVXNlciIcVEszM2pRS3JNUGNPbXdvUXJtc2l0c1U5WUppMgwLEgZCYXR0bGUYgICI-cbsiQoM",
+      "idx": 4,
+      "result": "W",
+      "rating": 0,
+      "note": "",
+      "team": "kommo_o:clanging_scales,dragon_tail,upper_hand/feraligatr:hydro_cannon,ice_beam,shadow_claw/jellicent:hex,shadow_ball,surf",
+      "oppo_team": "ampharos:brutal_swing,trailblaze,volt_switch/skeledirge:incinerate,shadow_ball,torch_song/empoleon:drill_peck,hydro_cannon,metal_sound"
+    },
+    {
+      "time": 1796493989.771,
+      "set_key": "agtnb2JhdHRsZWxvZ3I5CxIEVXNlciIcbFZ0TUhSVnhNamZ0VjVseUx3U1Y0QkhIRkpkMgwLEgZCYXR0bGUYgICIxda_ngoM",
+      "idx": 0,
+      "result": "W",
+      "rating": 0,
+      "note": "",
+      "team": "skeledirge:incinerate,shadow_ball,torch_song/empoleon:drill_peck,hydro_cannon,metal_sound/snorlax_shadow:body_slam,earthquake,psywave",
+      "oppo_team": "blastoise:bite,hydro_cannon,skull_bash/virizion:double_kick,leaf_blade,sacred_sword/tinkaton:bulldoze,fairy_wind,gigaton_hammer"
+    },
+    {
+      "time": 1796493988.498,
+      "set_key": "agtnb2JhdHRsZWxvZ3I5CxIEVXNlciIcbFZ0TUhSVnhNamZ0VjVseUx3U1Y0QkhIRkpkMgwLEgZCYXR0bGUYgICI-caIkAoM",
+      "idx": 0,
+      "result": "W",
+      "rating": 0,
+      "note": "",
+      "team": "skeledirge:incinerate,shadow_ball,torch_song/empoleon:drill_peck,hydro_cannon,metal_sound/snorlax_shadow:body_slam,earthquake,psywave",
+      "oppo_team": "blastoise:bite,hydro_cannon,skull_bash/virizion:double_kick,leaf_blade,sacred_sword/tinkaton:bulldoze,fairy_wind,gigaton_hammer"
+    },
+    {
+      "time": 1796492982.964,
+      "set_key": "agtnb2JhdHRsZWxvZ3I5CxIEVXNlciIcbFZ0TUhSVnhNamZ0VjVseUx3U1Y0QkhIRkpkMgwLEgZCYXR0bGUYgICIxeXpkQoM",
+      "idx": 0,
+      "result": "L",
+      "rating": 0,
+      "note": "",
+      "team": "skeledirge:incinerate,shadow_ball,torch_song/empoleon:drill_peck,hydro_cannon,metal_sound/snorlax_shadow:body_slam,earthquake,psywave",
+      "oppo_team": "altaria:dragon_breath,flamethrower,moonblast/greninja:brutal_swing,hydro_cannon,water_shuriken/tinkaton:bulldoze,fairy_wind,gigaton_hammer"
+    },
+    {
+      "time": 1796492713.346,
+      "set_key": "agtnb2JhdHRsZWxvZ3I5CxIEVXNlciIcbFZ0TUhSVnhNamZ0VjVseUx3U1Y0QkhIRkpkMgwLEgZCYXR0bGUYgICIpdGiigoM",
+      "idx": 0,
+      "result": "W",
+      "rating": 0,
+      "note": "",
+      "team": "skeledirge:incinerate,shadow_ball,torch_song/empoleon:drill_peck,hydro_cannon,metal_sound/snorlax_shadow:body_slam,earthquake,psywave",
+      "oppo_team": "clefable:fairy_wind,moonblast,mystical_fire/tinkaton:bulldoze,fairy_wind,gigaton_hammer/feraligatr_shadow:hydro_cannon,ice_beam,shadow_claw"
+    },
+    {
+      "time": 1796454164.498,
+      "set_key": "agtnb2JhdHRsZWxvZ3I5CxIEVXNlciIcbFZ0TUhSVnhNamZ0VjVseUx3U1Y0QkhIRkpkMgwLEgZCYXR0bGUYgICIxczDjAoM",
+      "idx": 0,
+      "result": "L",
+      "rating": 0,
+      "note": "",
+      "team": "skeledirge:incinerate,shadow_ball,torch_song/empoleon:drill_peck,hydro_cannon,metal_sound/snorlax_shadow:body_slam,earthquake,psywave",
+      "oppo_team": "ampharos:brutal_swing,trailblaze,volt_switch/feraligatr:hydro_cannon,ice_beam,shadow_claw/snorlax:body_slam,earthquake,psywave"
+    },
+    {
+      "time": 1796453928.302,
+      "set_key": "agtnb2JhdHRsZWxvZ3I5CxIEVXNlciIcbFZ0TUhSVnhNamZ0VjVseUx3U1Y0QkhIRkpkMgwLEgZCYXR0bGUYgICIxaX6kgkM",
+      "idx": 0,
+      "result": "W",
+      "rating": 0,
+      "note": "",
+      "team": "skeledirge:incinerate,shadow_ball,torch_song/empoleon:drill_peck,hydro_cannon,metal_sound/snorlax_shadow:body_slam,earthquake,psywave",
+      "oppo_team": "slowbro_mega:confusion,drain_punch,ice_beam/rillaboom:drum_beating,earth_power,scratch/incineroar:blast_burn,brutal_swing,snarl"
+    },
+    {
+      "time": 1796453675.902,
+      "set_key": "agtnb2JhdHRsZWxvZ3I5CxIEVXNlciIcbFZ0TUhSVnhNamZ0VjVseUx3U1Y0QkhIRkpkMgwLEgZCYXR0bGUYgICI5Z6OnAoM",
+      "idx": 0,
+      "result": "W",
+      "rating": 0,
+      "note": "",
+      "team": "skeledirge:incinerate,shadow_ball,torch_song/empoleon:drill_peck,hydro_cannon,metal_sound/snorlax_shadow:body_slam,earthquake,psywave",
+      "oppo_team": "cresselia:grass_knot,moonblast,psycho_cut/florges:chilling_water,fairy_wind,moonblast/typhlosion:blast_burn,incinerate,thunder_punch"
+    },
+    {
+      "time": 1796453441.986,
+      "set_key": "agtnb2JhdHRsZWxvZ3I5CxIEVXNlciIcbFZ0TUhSVnhNamZ0VjVseUx3U1Y0QkhIRkpkMgwLEgZCYXR0bGUYgICI5Z6SjQoM",
+      "idx": 0,
+      "result": "W",
+      "rating": 0,
+      "note": "",
+      "team": "skeledirge:incinerate,shadow_ball,torch_song/empoleon:drill_peck,hydro_cannon,metal_sound/snorlax_shadow:body_slam,earthquake,psywave",
+      "oppo_team": "greninja:brutal_swing,hydro_cannon,water_shuriken/skeledirge:incinerate,shadow_ball,torch_song/tinkaton:bulldoze,fairy_wind,gigaton_hammer"
+    },
+    {
+      "time": 1796453223.306,
+      "set_key": "agtnb2JhdHRsZWxvZ3I5CxIEVXNlciIcbFZ0TUhSVnhNamZ0VjVseUx3U1Y0QkhIRkpkMgwLEgZCYXR0bGUYgICIpbiQgAoM",
+      "idx": 0,
+      "result": "W",
+      "rating": 0,
+      "note": "",
+      "team": "skeledirge:incinerate,shadow_ball,torch_song/empoleon:drill_peck,hydro_cannon,metal_sound/snorlax_shadow:body_slam,earthquake,psywave",
+      "oppo_team": "mandibuzz:dark_pulse,shadow_ball,snarl/empoleon:drill_peck,hydro_cannon,metal_sound/tinkaton:bulldoze,fairy_wind,gigaton_hammer"
+    },
+    {
+      "time": 1796452656.182,
+      "set_key": "agtnb2JhdHRsZWxvZ3I5CxIEVXNlciIcbFZ0TUhSVnhNamZ0VjVseUx3U1Y0QkhIRkpkMgwLEgZCYXR0bGUYgICIxde3yAkM",
+      "idx": 0,
+      "result": "W",
+      "rating": 0,
+      "note": "",
+      "team": "skeledirge:incinerate,shadow_ball,torch_song/empoleon:drill_peck,hydro_cannon,metal_sound/snorlax_shadow:body_slam,earthquake,psywave",
+      "oppo_team": "skeledirge:incinerate,shadow_ball,torch_song/raikou:aura_sphere,thunder_shock,wild_charge/grimmsnarl:draining_kiss,foul_play,sucker_punch"
+    },
+    {
+      "time": 1796444955.699,
+      "set_key": "agtnb2JhdHRsZWxvZ3I5CxIEVXNlciIcSnJrSERvM1FFblRqQ2NTOFVHV3NMdGRpb1R2MgwLEgZCYXR0bGUYgICI-YakmwoM",
+      "idx": 0,
+      "result": "W",
+      "rating": 0,
+      "note": "",
+      "team": "jellicent:hex,shadow_ball,surf/guzzlord:brutal_swing,dragon_tail,sludge_bomb/lickilicky:body_slam,rollout,shadow_ball",
+      "oppo_team": "eternatus:dragon_tail,dynamax_cannon,sludge_bomb/yveltal:dark_pulse,oblivion_wing,sucker_punch/skeledirge:incinerate,shadow_ball,torch_song"
+    },
+    {
+      "time": 1796444738.542,
+      "set_key": "agtnb2JhdHRsZWxvZ3I5CxIEVXNlciIcSnJrSERvM1FFblRqQ2NTOFVHV3NMdGRpb1R2MgwLEgZCYXR0bGUYgICIpdidjwoM",
+      "idx": 0,
+      "result": "W",
+      "rating": 0,
+      "note": "",
+      "team": "jellicent:hex,shadow_ball,surf/guzzlord:brutal_swing,dragon_tail,sludge_bomb/lickilicky:body_slam,rollout,shadow_ball",
+      "oppo_team": "flamigo:brave_bird,peck,upper_hand/giratina_altered:dragon_claw,shadow_claw,shadow_force/walrein:earthquake,icicle_spear,powder_snow"
+    },
+    {
+      "time": 1796444496.91,
+      "set_key": "agtnb2JhdHRsZWxvZ3I5CxIEVXNlciIcSnJrSERvM1FFblRqQ2NTOFVHV3NMdGRpb1R2MgwLEgZCYXR0bGUYgICI5dyAkwoM",
+      "idx": 0,
+      "result": "L",
+      "rating": 0,
+      "note": "dumb switch dipshit",
+      "team": "jellicent:hex,shadow_ball,surf/guzzlord:brutal_swing,dragon_tail,sludge_bomb/lickilicky:body_slam,rollout,shadow_ball",
+      "oppo_team": "greninja_mega:brutal_swing,hydro_cannon,surf_plus,water_shuriken/florges:chilling_water,fairy_wind,moonblast/skeledirge:incinerate,shadow_ball,torch_song"
+    },
+    {
+      "time": 1796444255.515,
+      "set_key": "agtnb2JhdHRsZWxvZ3I5CxIEVXNlciIcSnJrSERvM1FFblRqQ2NTOFVHV3NMdGRpb1R2MgwLEgZCYXR0bGUYgICIxde3iAoM",
+      "idx": 0,
+      "result": "L",
+      "rating": 0,
+      "note": "",
+      "team": "jellicent:hex,shadow_ball,surf/guzzlord:brutal_swing,dragon_tail,sludge_bomb/lickilicky:body_slam,rollout,shadow_ball",
+      "oppo_team": "muk_alolan:brutal_swing,ice_punch,poison_jab/seismitoad:earth_power,icy_wind,mud_shot/zapdos:drill_peck,heat_wave,thunder_shock"
+    },
+    {
+      "time": 1796444001.933,
+      "set_key": "agtnb2JhdHRsZWxvZ3I5CxIEVXNlciIcSnJrSERvM1FFblRqQ2NTOFVHV3NMdGRpb1R2MgwLEgZCYXR0bGUYgICIhd-cmwoM",
+      "idx": 0,
+      "result": "W",
+      "rating": 0,
+      "note": "",
+      "team": "jellicent:hex,shadow_ball,surf/guzzlord:brutal_swing,dragon_tail,sludge_bomb/lickilicky:body_slam,rollout,shadow_ball",
+      "oppo_team": "talonflame:brave_bird,fly,incinerate/sylveon:draining_kiss,fairy_wind,shadow_ball/giratina_altered:dragon_claw,shadow_claw,shadow_force"
+    },
+    {
+      "time": 1796443773.754,
+      "set_key": "agtnb2JhdHRsZWxvZ3I5CxIEVXNlciIcSnJrSERvM1FFblRqQ2NTOFVHV3NMdGRpb1R2MgwLEgZCYXR0bGUYgICIpdjJlgoM",
+      "idx": 0,
+      "result": "W",
+      "rating": 0,
+      "note": "",
+      "team": "jellicent:hex,shadow_ball,surf/guzzlord:brutal_swing,dragon_tail,sludge_bomb/lickilicky:body_slam,rollout,shadow_ball",
+      "oppo_team": "greninja_mega:brutal_swing,hydro_cannon,surf_plus,water_shuriken/dragonite_mega:dragon_breath,outrage_plus,super_power,thunder_punch/melmetal:double_iron_bash,dynamic_punch,thunder_shock"
+    },
+    {
+      "time": 1796443558.49,
+      "set_key": "agtnb2JhdHRsZWxvZ3I5CxIEVXNlciIcSnJrSERvM1FFblRqQ2NTOFVHV3NMdGRpb1R2MgwLEgZCYXR0bGUYgICIpdjWhwoM",
+      "idx": 0,
+      "result": "W",
+      "rating": 0,
+      "note": "",
+      "team": "jellicent:hex,shadow_ball,surf/guzzlord:brutal_swing,dragon_tail,sludge_bomb/lickilicky:body_slam,rollout,shadow_ball",
+      "oppo_team": "ampharos:brutal_swing,trailblaze,volt_switch/swampert:earthquake,hydro_cannon,mud_shot/drapion:aqua_tail,crunch,poison_sting"
+    },
+    {
+      "time": 1796443363.046,
+      "set_key": "agtnb2JhdHRsZWxvZ3I5CxIEVXNlciIcSnJrSERvM1FFblRqQ2NTOFVHV3NMdGRpb1R2MgwLEgZCYXR0bGUYgICIhaGThgoM",
+      "idx": 0,
+      "result": "L",
+      "rating": 0,
+      "note": "retard - wasted shield",
+      "team": "jellicent:hex,shadow_ball,surf/guzzlord:brutal_swing,dragon_tail,sludge_bomb/lickilicky:body_slam,rollout,shadow_ball",
+      "oppo_team": "golurk:astonish,earth_power,shadow_punch/kyogre:avalanche,origin_pulse,waterfall/primarina:hydro_cannon,moonblast,waterfall"
+    },
+    {
+      "time": 1796443132.372,
+      "set_key": "agtnb2JhdHRsZWxvZ3I5CxIEVXNlciIcSnJrSERvM1FFblRqQ2NTOFVHV3NMdGRpb1R2MgwLEgZCYXR0bGUYgICI5Z7ElAoM",
+      "idx": 0,
+      "result": "W",
+      "rating": 0,
+      "note": "",
+      "team": "jellicent:hex,shadow_ball,surf/guzzlord:brutal_swing,dragon_tail,sludge_bomb/lickilicky:body_slam,rollout,shadow_ball",
+      "oppo_team": "ninetales_alolan:chilling_water,powder_snow,weather_ball_ice/rillaboom:drum_beating,earth_power,scratch/empoleon:drill_peck,hydro_cannon,metal_sound"
+    },
+    {
+      "time": 1796443132.372,
+      "set_key": "agtnb2JhdHRsZWxvZ3I5CxIEVXNlciIcSnJrSERvM1FFblRqQ2NTOFVHV3NMdGRpb1R2MgwLEgZCYXR0bGUYgICI5Z7ElAoM",
+      "idx": 1,
+      "result": "W",
+      "rating": 0,
+      "note": "",
+      "team": "jellicent:hex,shadow_ball,surf/guzzlord:brutal_swing,dragon_tail,sludge_bomb/lickilicky:body_slam,rollout,shadow_ball",
+      "oppo_team": "excadrill:drill_run,mud_shot,rock_slide/giratina_altered:dragon_claw,shadow_claw,shadow_force/swampert:earthquake,hydro_cannon,mud_shot"
+    },
+    {
+      "time": 1796434086.592,
+      "set_key": "agtnb2JhdHRsZWxvZ3I5CxIEVXNlciIcMFNITHFNeWp2VFRndk5xemM3SVRpVHJ6M3pyMQwLEgZCYXR0bGUYgICI-fr_igoM",
+      "idx": 0,
+      "result": "L",
+      "rating": 0,
+      "note": "",
+      "team": "raichu_mega_x:brick_break,trailblaze,volt_switch,volt_tackle_plus/mimikyu:shadow_claw,shadow_sneak,thunder/tinkaton:bulldoze,fairy_wind,gigaton_hammer",
+      "oppo_team": "muk_alolan:brutal_swing,ice_punch,poison_jab/corviknight:air_cutter,iron_head,sand_attack/feraligatr:hydro_cannon,ice_beam,shadow_claw"
+    },
+    {
+      "time": 1796434086.592,
+      "set_key": "agtnb2JhdHRsZWxvZ3I5CxIEVXNlciIcMFNITHFNeWp2VFRndk5xemM3SVRpVHJ6M3pyMQwLEgZCYXR0bGUYgICI-fr_igoM",
+      "idx": 1,
+      "result": "W",
+      "rating": 0,
+      "note": "",
+      "team": "raichu_mega_x:brick_break,trailblaze,volt_switch,volt_tackle_plus/mimikyu:shadow_claw,shadow_sneak,thunder/tinkaton:bulldoze,fairy_wind,gigaton_hammer",
+      "oppo_team": "typhlosion:blast_burn,incinerate,thunder_punch/gastrodon:body_slam,earth_power,mud_slap/raikou:aura_sphere,thunder_shock,wild_charge"
+    },
+    {
+      "time": 1796434086.592,
+      "set_key": "agtnb2JhdHRsZWxvZ3I5CxIEVXNlciIcMFNITHFNeWp2VFRndk5xemM3SVRpVHJ6M3pyMQwLEgZCYXR0bGUYgICI-fr_igoM",
+      "idx": 2,
+      "result": "W",
+      "rating": 0,
+      "note": "",
+      "team": "raichu_mega_x:brick_break,trailblaze,volt_switch,volt_tackle_plus/mimikyu:shadow_claw,shadow_sneak,thunder/tinkaton:bulldoze,fairy_wind,gigaton_hammer",
+      "oppo_team": "feraligatr_shadow:hydro_cannon,ice_beam,shadow_claw/annihilape_shadow:ice_punch,low_kick,rage_fist/zygarde_complete:bulldoze,crunch,dragon_tail"
+    },
+    {
+      "time": 1796434086.592,
+      "set_key": "agtnb2JhdHRsZWxvZ3I5CxIEVXNlciIcMFNITHFNeWp2VFRndk5xemM3SVRpVHJ6M3pyMQwLEgZCYXR0bGUYgICI-fr_igoM",
+      "idx": 3,
+      "result": "L",
+      "rating": 0,
+      "note": "",
+      "team": "raichu_mega_x:brick_break,trailblaze,volt_switch,volt_tackle_plus/mimikyu:shadow_claw,shadow_sneak,thunder/tinkaton:bulldoze,fairy_wind,gigaton_hammer",
+      "oppo_team": "seismitoad:earth_power,icy_wind,mud_shot/turtonator:brutal_swing,dragon_claw,incinerate/?:"
+    },
+    {
+      "time": 1796434086.592,
+      "set_key": "agtnb2JhdHRsZWxvZ3I5CxIEVXNlciIcMFNITHFNeWp2VFRndk5xemM3SVRpVHJ6M3pyMQwLEgZCYXR0bGUYgICI-fr_igoM",
+      "idx": 4,
+      "result": "L",
+      "rating": 0,
+      "note": "",
+      "team": "raichu_mega_x:brick_break,trailblaze,volt_switch,volt_tackle_plus/mimikyu:shadow_claw,shadow_sneak,thunder/tinkaton:bulldoze,fairy_wind,gigaton_hammer",
+      "oppo_team": "melmetal:double_iron_bash,dynamic_punch,thunder_shock/blastoise:bite,hydro_cannon,skull_bash/tinkaton:bulldoze,fairy_wind,gigaton_hammer"
+    },
+    {
+      "time": 1796433102.55,
+      "set_key": "agtnb2JhdHRsZWxvZ3I5CxIEVXNlciIcMFNITHFNeWp2VFRndk5xemM3SVRpVHJ6M3pyMQwLEgZCYXR0bGUYgICIpdPulgoM",
+      "idx": 0,
+      "result": "L",
+      "rating": 0,
+      "note": "",
+      "team": "raichu_mega_x:brick_break,trailblaze,volt_switch,volt_tackle_plus/mimikyu:shadow_claw,shadow_sneak,thunder/tinkaton:bulldoze,fairy_wind,gigaton_hammer",
+      "oppo_team": "clefable_mega:fairy_wind,meteor_mash,moonblast_plus,mystical_fire/seismitoad:earth_power,icy_wind,mud_shot/turtonator:brutal_swing,dragon_claw,incinerate"
+    },
+    {
+      "time": 1796433102.55,
+      "set_key": "agtnb2JhdHRsZWxvZ3I5CxIEVXNlciIcMFNITHFNeWp2VFRndk5xemM3SVRpVHJ6M3pyMQwLEgZCYXR0bGUYgICIpdPulgoM",
+      "idx": 1,
+      "result": "L",
+      "rating": 0,
+      "note": "",
+      "team": "raichu_mega_x:brick_break,trailblaze,volt_switch,volt_tackle_plus/mimikyu:shadow_claw,shadow_sneak,thunder/tinkaton:bulldoze,fairy_wind,gigaton_hammer",
+      "oppo_team": "golisopod:aqua_jet,fury_cutter,x_scissor/ampharos:focus_blast,volt_switch/skeledirge:hex,torch_song"
+    },
+    {
+      "time": 1796433102.55,
+      "set_key": "agtnb2JhdHRsZWxvZ3I5CxIEVXNlciIcMFNITHFNeWp2VFRndk5xemM3SVRpVHJ6M3pyMQwLEgZCYXR0bGUYgICIpdPulgoM",
+      "idx": 2,
+      "result": "W",
+      "rating": 0,
+      "note": "",
+      "team": "raichu_mega_x:brick_break,trailblaze,volt_switch,volt_tackle_plus/mimikyu:shadow_claw,shadow_sneak,thunder/tinkaton:bulldoze,fairy_wind,gigaton_hammer",
+      "oppo_team": "ampharos:brutal_swing,trailblaze,volt_switch/venusaur:frenzy_plant,sludge,vine_whip/skeledirge:incinerate,shadow_ball,torch_song"
+    },
+    {
+      "time": 1796433102.55,
+      "set_key": "agtnb2JhdHRsZWxvZ3I5CxIEVXNlciIcMFNITHFNeWp2VFRndk5xemM3SVRpVHJ6M3pyMQwLEgZCYXR0bGUYgICIpdPulgoM",
+      "idx": 3,
+      "result": "W",
+      "rating": 0,
+      "note": "",
+      "team": "raichu_mega_x:brick_break,trailblaze,volt_switch,volt_tackle_plus/mimikyu:shadow_claw,shadow_sneak,thunder/tinkaton:bulldoze,fairy_wind,gigaton_hammer",
+      "oppo_team": "virizion:double_kick,leaf_blade,sacred_sword/dialga_origin:dragon_breath,iron_head,roar_of_time/tapu_fini:natures_madness,surf,water_gun"
+    },
+    {
+      "time": 1796433102.55,
+      "set_key": "agtnb2JhdHRsZWxvZ3I5CxIEVXNlciIcMFNITHFNeWp2VFRndk5xemM3SVRpVHJ6M3pyMQwLEgZCYXR0bGUYgICIpdPulgoM",
+      "idx": 4,
+      "result": "L",
+      "rating": 0,
+      "note": "",
+      "team": "raichu_mega_x:brick_break,trailblaze,volt_switch,volt_tackle_plus/mimikyu:shadow_claw,shadow_sneak,thunder/tinkaton:bulldoze,fairy_wind,gigaton_hammer",
+      "oppo_team": "houndoom:foul_play,incinerate,trailblaze/golurk:astonish,earth_power,shadow_punch/ampharos:brutal_swing,trailblaze,volt_switch"
+    },
+    {
+      "time": 1796431999.766,
+      "set_key": "agtnb2JhdHRsZWxvZ3I5CxIEVXNlciIcMFNITHFNeWp2VFRndk5xemM3SVRpVHJ6M3pyMQwLEgZCYXR0bGUYgICI5aCyiwoM",
+      "idx": 0,
+      "result": "L",
+      "rating": 0,
+      "note": "",
+      "team": "raichu_mega_x:brick_break,trailblaze,volt_switch,volt_tackle_plus/mimikyu:shadow_claw,shadow_sneak,thunder/tinkaton:bulldoze,fairy_wind,gigaton_hammer",
+      "oppo_team": "coalossal:fire_spin,flame_charge,rock_slide/rillaboom:drum_beating,earth_power,scratch/clefable:fairy_wind,moonblast,mystical_fire"
+    },
+    {
+      "time": 1796431999.766,
+      "set_key": "agtnb2JhdHRsZWxvZ3I5CxIEVXNlciIcMFNITHFNeWp2VFRndk5xemM3SVRpVHJ6M3pyMQwLEgZCYXR0bGUYgICI5aCyiwoM",
+      "idx": 1,
+      "result": "L",
+      "rating": 0,
+      "note": "",
+      "team": "raichu_mega_x:brick_break,trailblaze,volt_switch,volt_tackle_plus/mimikyu:shadow_claw,shadow_sneak,thunder/tinkaton:bulldoze,fairy_wind,gigaton_hammer",
+      "oppo_team": "eternatus:dragon_tail,dynamax_cannon,sludge_bomb/skeledirge:incinerate,shadow_ball,torch_song/empoleon:drill_peck,hydro_cannon,metal_sound"
+    },
+    {
+      "time": 1796431999.766,
+      "set_key": "agtnb2JhdHRsZWxvZ3I5CxIEVXNlciIcMFNITHFNeWp2VFRndk5xemM3SVRpVHJ6M3pyMQwLEgZCYXR0bGUYgICI5aCyiwoM",
+      "idx": 2,
+      "result": "L",
+      "rating": 0,
+      "note": "",
+      "team": "raichu_mega_x:brick_break,trailblaze,volt_switch,volt_tackle_plus/mimikyu:shadow_claw,shadow_sneak,thunder/tinkaton:bulldoze,fairy_wind,gigaton_hammer",
+      "oppo_team": "guzzlord:brutal_swing,dragon_tail,sludge_bomb/clefable:fairy_wind,moonblast,mystical_fire/seismitoad:earth_power,icy_wind,mud_shot"
+    },
+    {
+      "time": 1796431999.766,
+      "set_key": "agtnb2JhdHRsZWxvZ3I5CxIEVXNlciIcMFNITHFNeWp2VFRndk5xemM3SVRpVHJ6M3pyMQwLEgZCYXR0bGUYgICI5aCyiwoM",
+      "idx": 3,
+      "result": "W",
+      "rating": 0,
+      "note": "",
+      "team": "raichu_mega_x:brick_break,trailblaze,volt_switch,volt_tackle_plus/mimikyu:shadow_claw,shadow_sneak,thunder/tinkaton:bulldoze,fairy_wind,gigaton_hammer",
+      "oppo_team": "clefable:fairy_wind,moonblast,mystical_fire/guzzlord:brutal_swing,dragon_tail,sludge_bomb/empoleon:drill_peck,hydro_cannon,metal_sound"
+    },
+    {
+      "time": 1796431999.766,
+      "set_key": "agtnb2JhdHRsZWxvZ3I5CxIEVXNlciIcMFNITHFNeWp2VFRndk5xemM3SVRpVHJ6M3pyMQwLEgZCYXR0bGUYgICI5aCyiwoM",
+      "idx": 4,
+      "result": "W",
+      "rating": 0,
+      "note": "",
+      "team": "raichu_mega_x:brick_break,trailblaze,volt_switch,volt_tackle_plus/mimikyu:shadow_claw,shadow_sneak,thunder/tinkaton:bulldoze,fairy_wind,gigaton_hammer",
+      "oppo_team": "giratina_altered:dragon_claw,shadow_claw,shadow_force/walrein:earthquake,icicle_spear,powder_snow/charizard_shadow:air_cutter,blast_burn,dragon_breath"
+    },
+    {
+      "time": 1796430913.714,
+      "set_key": "agtnb2JhdHRsZWxvZ3I5CxIEVXNlciIcMFNITHFNeWp2VFRndk5xemM3SVRpVHJ6M3pyMQwLEgZCYXR0bGUYgICI5c2EmAkM",
+      "idx": 0,
+      "result": "W",
+      "rating": 0,
+      "note": "",
+      "team": "raichu_mega_x:brick_break,trailblaze,volt_switch,volt_tackle_plus/mimikyu:shadow_claw,shadow_sneak,thunder/tinkaton:bulldoze,fairy_wind,gigaton_hammer",
+      "oppo_team": "seismitoad:earth_power,icy_wind,mud_shot/moltres_galarian:brave_bird,fly,sucker_punch/talonflame:brave_bird,fly,incinerate"
+    },
+    {
+      "time": 1796430913.714,
+      "set_key": "agtnb2JhdHRsZWxvZ3I5CxIEVXNlciIcMFNITHFNeWp2VFRndk5xemM3SVRpVHJ6M3pyMQwLEgZCYXR0bGUYgICI5c2EmAkM",
+      "idx": 1,
+      "result": "W",
+      "rating": 0,
+      "note": "",
+      "team": "raichu_mega_x:brick_break,trailblaze,volt_switch,volt_tackle_plus/mimikyu:shadow_claw,shadow_sneak,thunder/tinkaton:bulldoze,fairy_wind,gigaton_hammer",
+      "oppo_team": "galvantula_shadow:discharge,lunge,volt_switch/guzzlord:brutal_swing,dragon_tail,sludge_bomb/lapras_shadow:ice_beam,psywave,sparkling_aria"
+    },
+    {
+      "time": 1796430913.714,
+      "set_key": "agtnb2JhdHRsZWxvZ3I5CxIEVXNlciIcMFNITHFNeWp2VFRndk5xemM3SVRpVHJ6M3pyMQwLEgZCYXR0bGUYgICI5c2EmAkM",
+      "idx": 2,
+      "result": "W",
+      "rating": 0,
+      "note": "",
+      "team": "raichu_mega_x:brick_break,trailblaze,volt_switch,volt_tackle_plus/mimikyu:shadow_claw,shadow_sneak,thunder/tinkaton:bulldoze,fairy_wind,gigaton_hammer",
+      "oppo_team": "swampert:earthquake,hydro_cannon,mud_shot/dusknoir_shadow:astonish,dynamic_punch,shadow_punch/togekiss:aura_sphere,peck,psyshock"
+    },
+    {
+      "time": 1796430913.714,
+      "set_key": "agtnb2JhdHRsZWxvZ3I5CxIEVXNlciIcMFNITHFNeWp2VFRndk5xemM3SVRpVHJ6M3pyMQwLEgZCYXR0bGUYgICI5c2EmAkM",
+      "idx": 3,
+      "result": "W",
+      "rating": 0,
+      "note": "",
+      "team": "raichu_mega_x:brick_break,trailblaze,volt_switch,volt_tackle_plus/mimikyu:shadow_claw,shadow_sneak,thunder/tinkaton:bulldoze,fairy_wind,gigaton_hammer",
+      "oppo_team": "seismitoad:earth_power,icy_wind,mud_shot/corviknight:air_cutter,iron_head,sand_attack/ampharos:brutal_swing,trailblaze,volt_switch"
+    },
+    {
+      "time": 1796430913.714,
+      "set_key": "agtnb2JhdHRsZWxvZ3I5CxIEVXNlciIcMFNITHFNeWp2VFRndk5xemM3SVRpVHJ6M3pyMQwLEgZCYXR0bGUYgICI5c2EmAkM",
+      "idx": 4,
+      "result": "L",
+      "rating": 0,
+      "note": "",
+      "team": "raichu_mega_x:brick_break,trailblaze,volt_switch,volt_tackle_plus/mimikyu:shadow_claw,shadow_sneak,thunder/tinkaton:bulldoze,fairy_wind,gigaton_hammer",
+      "oppo_team": "skeledirge:incinerate,shadow_ball,torch_song/pangoro:close_combat,karate_chop,night_slash/ampharos:brutal_swing,trailblaze,volt_switch"
+    },
+    {
+      "time": 1796429848.854,
+      "set_key": "agtnb2JhdHRsZWxvZ3I5CxIEVXNlciIcMFNITHFNeWp2VFRndk5xemM3SVRpVHJ6M3pyMQwLEgZCYXR0bGUYgICIpcrllAoM",
+      "idx": 0,
+      "result": "L",
+      "rating": 0,
+      "note": "",
+      "team": "raichu_mega_x:brick_break,trailblaze,volt_switch,volt_tackle_plus/mimikyu:shadow_claw,shadow_sneak,thunder/tinkaton:bulldoze,fairy_wind,gigaton_hammer",
+      "oppo_team": "seismitoad:earth_power,icy_wind,mud_shot/turtonator:brutal_swing,dragon_claw,incinerate/walrein:earthquake,icicle_spear,powder_snow"
+    },
+    {
+      "time": 1796429848.854,
+      "set_key": "agtnb2JhdHRsZWxvZ3I5CxIEVXNlciIcMFNITHFNeWp2VFRndk5xemM3SVRpVHJ6M3pyMQwLEgZCYXR0bGUYgICIpcrllAoM",
+      "idx": 1,
+      "result": "L",
+      "rating": 0,
+      "note": "",
+      "team": "raichu_mega_x:brick_break,trailblaze,volt_switch,volt_tackle_plus/mimikyu:shadow_claw,shadow_sneak,thunder/tinkaton:bulldoze,fairy_wind,gigaton_hammer",
+      "oppo_team": "rillaboom:drum_beating,earth_power,scratch/tinkaton:bulldoze,fairy_wind,gigaton_hammer/cramorant:dive,fly,peck"
+    },
+    {
+      "time": 1796429848.854,
+      "set_key": "agtnb2JhdHRsZWxvZ3I5CxIEVXNlciIcMFNITHFNeWp2VFRndk5xemM3SVRpVHJ6M3pyMQwLEgZCYXR0bGUYgICIpcrllAoM",
+      "idx": 2,
+      "result": "L",
+      "rating": 0,
+      "note": "",
+      "team": "raichu_mega_x:brick_break,trailblaze,volt_switch,volt_tackle_plus/mimikyu:shadow_claw,shadow_sneak,thunder/tinkaton:bulldoze,fairy_wind,gigaton_hammer",
+      "oppo_team": "muk_alolan:brutal_swing,ice_punch,poison_jab/zapdos:drill_peck,heat_wave,thunder_shock/annihilape:ice_punch,low_kick,rage_fist"
+    },
+    {
+      "time": 1796429848.854,
+      "set_key": "agtnb2JhdHRsZWxvZ3I5CxIEVXNlciIcMFNITHFNeWp2VFRndk5xemM3SVRpVHJ6M3pyMQwLEgZCYXR0bGUYgICIpcrllAoM",
+      "idx": 3,
+      "result": "L",
+      "rating": 0,
+      "note": "",
+      "team": "raichu_mega_x:brick_break,trailblaze,volt_switch,volt_tackle_plus/mimikyu:shadow_claw,shadow_sneak,thunder/tinkaton:bulldoze,fairy_wind,gigaton_hammer",
+      "oppo_team": "clefable:fairy_wind,moonblast,mystical_fire/greninja_mega:brutal_swing,hydro_cannon,surf_plus,water_shuriken/jellicent:hex,shadow_ball,surf"
+    },
+    {
+      "time": 1796429848.854,
+      "set_key": "agtnb2JhdHRsZWxvZ3I5CxIEVXNlciIcMFNITHFNeWp2VFRndk5xemM3SVRpVHJ6M3pyMQwLEgZCYXR0bGUYgICIpcrllAoM",
+      "idx": 4,
+      "result": "W",
+      "rating": 0,
+      "note": "",
+      "team": "raichu_mega_x:brick_break,trailblaze,volt_switch,volt_tackle_plus/mimikyu:shadow_claw,shadow_sneak,thunder/tinkaton:bulldoze,fairy_wind,gigaton_hammer",
+      "oppo_team": "greninja_shadow:brutal_swing,hydro_cannon,water_shuriken/zygarde_complete:bulldoze,crunch,dragon_tail/typhlosion_shadow:blast_burn,incinerate,thunder_punch"
+    },
+    {
+      "time": 1796426475.675,
+      "set_key": "agtnb2JhdHRsZWxvZ3I5CxIEVXNlciIceGR5Nm5ReFdVbFMzWFRaUjlyVWxIS3lzVVA3MgwLEgZCYXR0bGUYgICI5aDkkgoM",
+      "idx": 0,
+      "result": "W",
+      "rating": 0,
+      "note": "",
+      "team": "corviknight:air_cutter,iron_head,sand_attack/snorlax:body_slam,earthquake,psywave/altaria_mega:dragon_breath,flamethrower,moonblast",
+      "oppo_team": "armaldo:rock_blast,rock_slide,struggle_bug/infernape:blast_burn,close_combat,fire_spin/kyurem:dragon_breath,dragon_claw,glaciate"
+    },
+    {
+      "time": 1796426249.409,
+      "set_key": "agtnb2JhdHRsZWxvZ3I5CxIEVXNlciIceGR5Nm5ReFdVbFMzWFRaUjlyVWxIS3lzVVA3MgwLEgZCYXR0bGUYgICI-ZSGlAkM",
+      "idx": 0,
+      "result": "W",
+      "rating": 0,
+      "note": "",
+      "team": "corviknight:air_cutter,iron_head,sand_attack/snorlax:body_slam,earthquake,psywave/altaria_mega:dragon_breath,flamethrower,moonblast",
+      "oppo_team": "regieleki:hyper_beam,thunder_cage,thunder_shock/kyogre_primal:avalanche,surf,waterfall/charizard:air_cutter,blast_burn,fire_spin"
+    },
+    {
+      "time": 1796419471.918,
+      "set_key": "agtnb2JhdHRsZWxvZ3I5CxIEVXNlciIcVEszM2pRS3JNUGNPbXdvUXJtc2l0c1U5WUppMgwLEgZCYXR0bGUYgICIpZjzgwoM",
+      "idx": 0,
+      "result": "W",
+      "rating": 0,
+      "note": "",
+      "team": "kommo_o:clanging_scales,dragon_tail,upper_hand/feraligatr:hydro_cannon,ice_beam,shadow_claw/tentacruel:acid,payback,scald",
+      "oppo_team": "tinkaton:bulldoze,fairy_wind,gigaton_hammer/mimikyu:play_rough,shadow_claw,shadow_sneak/zygarde_complete:bulldoze,crunch,dragon_tail"
+    },
+    {
+      "time": 1796419471.918,
+      "set_key": "agtnb2JhdHRsZWxvZ3I5CxIEVXNlciIcVEszM2pRS3JNUGNPbXdvUXJtc2l0c1U5WUppMgwLEgZCYXR0bGUYgICIpZjzgwoM",
+      "idx": 1,
+      "result": "W",
+      "rating": 0,
+      "note": "",
+      "team": "kommo_o:clanging_scales,dragon_tail,upper_hand/feraligatr:hydro_cannon,ice_beam,shadow_claw/tentacruel:acid,payback,scald",
+      "oppo_team": "skeledirge:incinerate,shadow_ball,torch_song/dondozo:outrage,surf,waterfall/mimikyu:play_rough,shadow_claw,shadow_sneak"
+    },
+    {
+      "time": 1796419471.918,
+      "set_key": "agtnb2JhdHRsZWxvZ3I5CxIEVXNlciIcVEszM2pRS3JNUGNPbXdvUXJtc2l0c1U5WUppMgwLEgZCYXR0bGUYgICIpZjzgwoM",
+      "idx": 2,
+      "result": "W",
+      "rating": 0,
+      "note": "",
+      "team": "kommo_o:clanging_scales,dragon_tail,upper_hand/feraligatr:hydro_cannon,ice_beam,shadow_claw/tentacruel:acid,payback,scald",
+      "oppo_team": "zygarde_complete:bulldoze,crunch,dragon_tail/magnezone:magnet_bomb,volt_switch,wild_charge/feraligatr:hydro_cannon,ice_beam,shadow_claw"
+    },
+    {
+      "time": 1796419471.918,
+      "set_key": "agtnb2JhdHRsZWxvZ3I5CxIEVXNlciIcVEszM2pRS3JNUGNPbXdvUXJtc2l0c1U5WUppMgwLEgZCYXR0bGUYgICIpZjzgwoM",
+      "idx": 3,
+      "result": "W",
+      "rating": 0,
+      "note": "",
+      "team": "kommo_o:clanging_scales,dragon_tail,upper_hand/feraligatr:hydro_cannon,ice_beam,shadow_claw/tentacruel:acid,payback,scald",
+      "oppo_team": "moltres_galarian:brave_bird,fly,sucker_punch/feraligatr:hydro_cannon,ice_beam,shadow_claw/empoleon:drill_peck,hydro_cannon,metal_sound"
+    },
+    {
+      "time": 1796419471.918,
+      "set_key": "agtnb2JhdHRsZWxvZ3I5CxIEVXNlciIcVEszM2pRS3JNUGNPbXdvUXJtc2l0c1U5WUppMgwLEgZCYXR0bGUYgICIpZjzgwoM",
+      "idx": 4,
+      "result": "W",
+      "rating": 0,
+      "note": "",
+      "team": "kommo_o:clanging_scales,dragon_tail,upper_hand/feraligatr:hydro_cannon,ice_beam,shadow_claw/tentacruel:acid,payback,scald",
+      "oppo_team": "feraligatr:hydro_cannon,ice_beam,shadow_claw/houndoom_mega:dark_pulse_plus,flamethrower,incinerate,trailblaze/?:"
+    },
+    {
+      "time": 1796417546.642,
+      "set_key": "agtnb2JhdHRsZWxvZ3I5CxIEVXNlciIcVEszM2pRS3JNUGNPbXdvUXJtc2l0c1U5WUppMgwLEgZCYXR0bGUYgICI5cCNjQoM",
+      "idx": 0,
+      "result": "W",
+      "rating": 0,
+      "note": "",
+      "team": "kommo_o:clanging_scales,dragon_tail,upper_hand/feraligatr:hydro_cannon,ice_beam,shadow_claw/tentacruel:acid,payback,scald",
+      "oppo_team": "gallade:low_kick,sacred_sword,synchronoise/?:/?:"
+    },
+    {
+      "time": 1796417546.642,
+      "set_key": "agtnb2JhdHRsZWxvZ3I5CxIEVXNlciIcVEszM2pRS3JNUGNPbXdvUXJtc2l0c1U5WUppMgwLEgZCYXR0bGUYgICI5cCNjQoM",
+      "idx": 1,
+      "result": "W",
+      "rating": 0,
+      "note": "",
+      "team": "kommo_o:clanging_scales,dragon_tail,upper_hand/feraligatr:hydro_cannon,ice_beam,shadow_claw/tentacruel:acid,payback,scald",
+      "oppo_team": "guzzlord:brutal_swing,dragon_tail,sludge_bomb/tinkaton:bulldoze,fairy_wind,gigaton_hammer/seismitoad:earth_power,icy_wind,mud_shot"
+    },
+    {
+      "time": 1796417546.642,
+      "set_key": "agtnb2JhdHRsZWxvZ3I5CxIEVXNlciIcVEszM2pRS3JNUGNPbXdvUXJtc2l0c1U5WUppMgwLEgZCYXR0bGUYgICI5cCNjQoM",
+      "idx": 2,
+      "result": "L",
+      "rating": 0,
+      "note": "",
+      "team": "kommo_o:clanging_scales,dragon_tail,upper_hand/feraligatr:hydro_cannon,ice_beam,shadow_claw/tentacruel:acid,payback,scald",
+      "oppo_team": "beedrill_mega:drill_run,fell_stinger_plus,infestation,sludge_bomb/electivire:ice_punch,thunder_shock,wild_charge/guzzlord:brutal_swing,dragon_tail,sludge_bomb"
+    },
+    {
+      "time": 1796417546.642,
+      "set_key": "agtnb2JhdHRsZWxvZ3I5CxIEVXNlciIcVEszM2pRS3JNUGNPbXdvUXJtc2l0c1U5WUppMgwLEgZCYXR0bGUYgICI5cCNjQoM",
+      "idx": 3,
+      "result": "W",
+      "rating": 0,
+      "note": "",
+      "team": "kommo_o:clanging_scales,dragon_tail,upper_hand/feraligatr:hydro_cannon,ice_beam,shadow_claw/tentacruel:acid,payback,scald",
+      "oppo_team": "ampharos:brutal_swing,trailblaze,volt_switch/florges:chilling_water,fairy_wind,moonblast/golisopod:aqua_jet,fury_cutter,x_scissor"
+    },
+    {
+      "time": 1796417546.642,
+      "set_key": "agtnb2JhdHRsZWxvZ3I5CxIEVXNlciIcVEszM2pRS3JNUGNPbXdvUXJtc2l0c1U5WUppMgwLEgZCYXR0bGUYgICI5cCNjQoM",
+      "idx": 4,
+      "result": "L",
+      "rating": 0,
+      "note": "",
+      "team": "kommo_o:clanging_scales,dragon_tail,upper_hand/feraligatr:hydro_cannon,ice_beam,shadow_claw/tentacruel:acid,payback,scald",
+      "oppo_team": "drifblim:hex,icy_wind,shadow_ball/ampharos:brutal_swing,trailblaze,volt_switch/zygarde_complete:bulldoze,crunch,dragon_tail"
+    },
+    {
+      "time": 1796416578.374,
+      "set_key": "agtnb2JhdHRsZWxvZ3I5CxIEVXNlciIcVEszM2pRS3JNUGNPbXdvUXJtc2l0c1U5WUppMgwLEgZCYXR0bGUYgICI-YvZlgoM",
+      "idx": 0,
+      "result": "L",
+      "rating": 0,
+      "note": "",
+      "team": "kommo_o:clanging_scales,dragon_tail,upper_hand/feraligatr:hydro_cannon,ice_beam,shadow_claw/tentacruel:acid,payback,scald",
+      "oppo_team": "rillaboom:drum_beating,earth_power,scratch/ampharos:brutal_swing,trailblaze,volt_switch/seismitoad:earth_power,icy_wind,mud_shot"
+    },
+    {
+      "time": 1796416578.374,
+      "set_key": "agtnb2JhdHRsZWxvZ3I5CxIEVXNlciIcVEszM2pRS3JNUGNPbXdvUXJtc2l0c1U5WUppMgwLEgZCYXR0bGUYgICI-YvZlgoM",
+      "idx": 1,
+      "result": "W",
+      "rating": 0,
+      "note": "",
+      "team": "kommo_o:clanging_scales,dragon_tail,upper_hand/feraligatr:hydro_cannon,ice_beam,shadow_claw/tentacruel:acid,payback,scald",
+      "oppo_team": "jellicent:hex,shadow_ball,surf/drapion:aqua_tail,crunch,poison_sting/ninetales_alolan:chilling_water,powder_snow,weather_ball_ice"
+    },
+    {
+      "time": 1796416578.374,
+      "set_key": "agtnb2JhdHRsZWxvZ3I5CxIEVXNlciIcVEszM2pRS3JNUGNPbXdvUXJtc2l0c1U5WUppMgwLEgZCYXR0bGUYgICI-YvZlgoM",
+      "idx": 2,
+      "result": "L",
+      "rating": 0,
+      "note": "",
+      "team": "kommo_o:clanging_scales,dragon_tail,upper_hand/feraligatr:hydro_cannon,ice_beam,shadow_claw/tentacruel:acid,payback,scald",
+      "oppo_team": "guzzlord:brutal_swing,dragon_tail,sludge_bomb/primarina:hydro_cannon,moonblast,waterfall/ampharos:brutal_swing,trailblaze,volt_switch"
+    },
+    {
+      "time": 1796416578.374,
+      "set_key": "agtnb2JhdHRsZWxvZ3I5CxIEVXNlciIcVEszM2pRS3JNUGNPbXdvUXJtc2l0c1U5WUppMgwLEgZCYXR0bGUYgICI-YvZlgoM",
+      "idx": 3,
+      "result": "W",
+      "rating": 0,
+      "note": "",
+      "team": "kommo_o:clanging_scales,dragon_tail,upper_hand/feraligatr:hydro_cannon,ice_beam,shadow_claw/tentacruel:acid,payback,scald",
+      "oppo_team": "ampharos:brutal_swing,trailblaze,volt_switch/skeledirge:incinerate,shadow_ball,torch_song/empoleon:drill_peck,hydro_cannon,metal_sound"
+    },
+    {
+      "time": 1796416578.374,
+      "set_key": "agtnb2JhdHRsZWxvZ3I5CxIEVXNlciIcVEszM2pRS3JNUGNPbXdvUXJtc2l0c1U5WUppMgwLEgZCYXR0bGUYgICI-YvZlgoM",
+      "idx": 4,
+      "result": "W",
+      "rating": 0,
+      "note": "",
+      "team": "kommo_o:clanging_scales,dragon_tail,upper_hand/feraligatr:hydro_cannon,ice_beam,shadow_claw/tentacruel:acid,payback,scald",
+      "oppo_team": "golisopod:aqua_jet,fury_cutter,x_scissor/hydreigon:brutal_swing,dragon_breath,fly/honchkrow_shadow:brave_bird,dark_pulse,peck"
+    },
+    {
+      "time": 1796415357.315,
+      "set_key": "agtnb2JhdHRsZWxvZ3I5CxIEVXNlciIcVEszM2pRS3JNUGNPbXdvUXJtc2l0c1U5WUppMgwLEgZCYXR0bGUYgICI5cDRlAoM",
+      "idx": 0,
+      "result": "W",
+      "rating": 0,
+      "note": "",
+      "team": "kommo_o:clanging_scales,dragon_tail,upper_hand/feraligatr:hydro_cannon,ice_beam,shadow_claw/tentacruel:acid,payback,scald",
+      "oppo_team": "hydreigon:brutal_swing,dragon_breath,fly/typhlosion:blast_burn,incinerate,thunder_punch/gyarados:aqua_tail,dragon_breath,twister"
+    },
+    {
+      "time": 1796415357.315,
+      "set_key": "agtnb2JhdHRsZWxvZ3I5CxIEVXNlciIcVEszM2pRS3JNUGNPbXdvUXJtc2l0c1U5WUppMgwLEgZCYXR0bGUYgICI5cDRlAoM",
+      "idx": 1,
+      "result": "W",
+      "rating": 0,
+      "note": "",
+      "team": "kommo_o:clanging_scales,dragon_tail,upper_hand/feraligatr:hydro_cannon,ice_beam,shadow_claw/tentacruel:acid,payback,scald",
+      "oppo_team": "aurorus:meteor_beam,powder_snow,weather_ball_ice/machamp:cross_chop,karate_chop,rock_slide/talonflame:brave_bird,fly,incinerate"
+    },
+    {
+      "time": 1796415357.315,
+      "set_key": "agtnb2JhdHRsZWxvZ3I5CxIEVXNlciIcVEszM2pRS3JNUGNPbXdvUXJtc2l0c1U5WUppMgwLEgZCYXR0bGUYgICI5cDRlAoM",
+      "idx": 2,
+      "result": "W",
+      "rating": 0,
+      "note": "",
+      "team": "kommo_o:clanging_scales,dragon_tail,upper_hand/feraligatr:hydro_cannon,ice_beam,shadow_claw/tentacruel:acid,payback,scald",
+      "oppo_team": "drifblim:hex,icy_wind,shadow_ball/sylveon:draining_kiss,fairy_wind,shadow_ball/typhlosion:blast_burn,incinerate,thunder_punch"
+    },
+    {
+      "time": 1796415357.315,
+      "set_key": "agtnb2JhdHRsZWxvZ3I5CxIEVXNlciIcVEszM2pRS3JNUGNPbXdvUXJtc2l0c1U5WUppMgwLEgZCYXR0bGUYgICI5cDRlAoM",
+      "idx": 3,
+      "result": "W",
+      "rating": 0,
+      "note": "",
+      "team": "kommo_o:clanging_scales,dragon_tail,upper_hand/feraligatr:hydro_cannon,ice_beam,shadow_claw/tentacruel:acid,payback,scald",
+      "oppo_team": "moltres_galarian:brave_bird,fly,sucker_punch/walrein:earthquake,icicle_spear,powder_snow/machamp:cross_chop,karate_chop,rock_slide"
+    },
+    {
+      "time": 1796415357.315,
+      "set_key": "agtnb2JhdHRsZWxvZ3I5CxIEVXNlciIcVEszM2pRS3JNUGNPbXdvUXJtc2l0c1U5WUppMgwLEgZCYXR0bGUYgICI5cDRlAoM",
+      "idx": 4,
+      "result": "W",
+      "rating": 0,
+      "note": "",
+      "team": "kommo_o:clanging_scales,dragon_tail,upper_hand/feraligatr:hydro_cannon,ice_beam,shadow_claw/tentacruel:acid,payback,scald",
+      "oppo_team": "galvantula:discharge,lunge,volt_switch/lickilicky:body_slam,rollout,shadow_ball/seismitoad:earth_power,icy_wind,mud_shot"
+    },
+    {
+      "time": 1796411611.526,
+      "set_key": "agtnb2JhdHRsZWxvZ3I5CxIEVXNlciIcTDhMeXVPNDNQeVpqNG9XNlZ3V3BhcDRkbU9uMQwLEgZCYXR0bGUYgICIxZexkgoM",
+      "idx": 0,
+      "result": "L",
+      "rating": 0,
+      "note": "",
+      "team": "gyarados:aqua_tail,dragon_breath,twister/snorlax:body_slam,earthquake,psywave/giratina_altered:dragon_claw,shadow_claw,shadow_sneak",
+      "oppo_team": "florges:chilling_water,fairy_wind,moonblast/gastrodon:body_slam,earth_power,mud_slap/nidoqueen:earth_power,mud_slap,poison_fang"
+    },
+    {
+      "time": 1796367384.318,
+      "set_key": "agtnb2JhdHRsZWxvZ3I5CxIEVXNlciIcbFZ0TUhSVnhNamZ0VjVseUx3U1Y0QkhIRkpkMgwLEgZCYXR0bGUYgICI-eHflwoM",
+      "idx": 0,
+      "result": "W",
+      "rating": 0,
+      "note": "",
+      "team": "skeledirge:incinerate,shadow_ball,torch_song/snorlax_shadow:body_slam,earthquake,psywave/feraligatr:hydro_cannon,ice_beam,shadow_claw",
+      "oppo_team": "tentacruel_shadow:acid,payback,scald/feraligatr:hydro_cannon,ice_beam,shadow_claw/golurk:astonish,earth_power,shadow_punch"
+    }
+  ]
+}

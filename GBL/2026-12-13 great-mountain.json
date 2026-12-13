@@ -1,0 +1,1445 @@
+{
+  "league": "great-mountain",
+  "records": [
+    {
+      "time": 1797163259.399,
+      "set_key": "agtnb2JhdHRsZWxvZ3I5CxIEVXNlciIcZU5tNmtTV1JNOU5uRVBpeWV3V3o5YVVDc2FRMgwLEgZCYXR0bGUYgICI1YTGhAoM",
+      "idx": 0,
+      "result": "W",
+      "rating": 0,
+      "note": "",
+      "team": "swampert_shadow:earthquake,hydro_cannon,mud_shot/walrein_shadow:earthquake,icicle_spear,powder_snow/forretress:bug_bite,rock_tomb,sand_tomb",
+      "oppo_team": "quagsire:aqua_tail,mud_shot,stone_edge/cradily:bullet_seed,grass_knot,rock_slide/mawile_shadow:fairy_wind,iron_head,vice_grip"
+    },
+    {
+      "time": 1797163259.399,
+      "set_key": "agtnb2JhdHRsZWxvZ3I5CxIEVXNlciIcZU5tNmtTV1JNOU5uRVBpeWV3V3o5YVVDc2FRMgwLEgZCYXR0bGUYgICI1YTGhAoM",
+      "idx": 1,
+      "result": "W",
+      "rating": 0,
+      "note": "",
+      "team": "swampert_shadow:earthquake,hydro_cannon,mud_shot/walrein_shadow:earthquake,icicle_spear,powder_snow/forretress:bug_bite,rock_tomb,sand_tomb",
+      "oppo_team": "swampert_shadow:earthquake,hydro_cannon,mud_shot/abomasnow:energy_ball,powder_snow,weather_ball_ice/magcargo:heat_wave,incinerate,rock_tomb"
+    },
+    {
+      "time": 1797163259.399,
+      "set_key": "agtnb2JhdHRsZWxvZ3I5CxIEVXNlciIcZU5tNmtTV1JNOU5uRVBpeWV3V3o5YVVDc2FRMgwLEgZCYXR0bGUYgICI1YTGhAoM",
+      "idx": 2,
+      "result": "L",
+      "rating": 0,
+      "note": "Era bait",
+      "team": "swampert_shadow:earthquake,hydro_cannon,mud_shot/walrein_shadow:earthquake,icicle_spear,powder_snow/forretress:bug_bite,rock_tomb,sand_tomb",
+      "oppo_team": "diggersby:dig,fire_punch,mud_shot/lapras:psywave,skull_bash,sparkling_aria/sealeo_shadow:body_slam,powder_snow,surf"
+    },
+    {
+      "time": 1797163259.399,
+      "set_key": "agtnb2JhdHRsZWxvZ3I5CxIEVXNlciIcZU5tNmtTV1JNOU5uRVBpeWV3V3o5YVVDc2FRMgwLEgZCYXR0bGUYgICI1YTGhAoM",
+      "idx": 3,
+      "result": "W",
+      "rating": 0,
+      "note": "",
+      "team": "swampert_shadow:earthquake,hydro_cannon,mud_shot/walrein_shadow:earthquake,icicle_spear,powder_snow/forretress:bug_bite,rock_tomb,sand_tomb",
+      "oppo_team": "stunfisk:discharge,mud_bomb,thunder_shock/gastrodon:body_slam,earth_power,mud_slap/?:"
+    },
+    {
+      "time": 1797163259.399,
+      "set_key": "agtnb2JhdHRsZWxvZ3I5CxIEVXNlciIcZU5tNmtTV1JNOU5uRVBpeWV3V3o5YVVDc2FRMgwLEgZCYXR0bGUYgICI1YTGhAoM",
+      "idx": 4,
+      "result": "L",
+      "rating": 0,
+      "note": "No avente el cargado",
+      "team": "swampert_shadow:earthquake,hydro_cannon,mud_shot/walrein_shadow:earthquake,icicle_spear,powder_snow/forretress:bug_bite,rock_tomb,sand_tomb",
+      "oppo_team": "corviknight:air_cutter,payback,sand_attack/sandslash_alolan_shadow:drill_run,ice_punch,powder_snow/toedscruel:earth_power,mud_slap,seed_bomb"
+    },
+    {
+      "time": 1797160788.716,
+      "set_key": "agtnb2JhdHRsZWxvZ3I5CxIEVXNlciIcZU5tNmtTV1JNOU5uRVBpeWV3V3o5YVVDc2FRMgwLEgZCYXR0bGUYgICIxcGEggoM",
+      "idx": 0,
+      "result": "L",
+      "rating": 0,
+      "note": "",
+      "team": "wormadam_trash:bug_buzz,iron_head,sucker_punch/walrein_shadow:earthquake,icicle_spear,powder_snow/seismitoad:earth_power,icy_wind,mud_shot",
+      "oppo_team": "corviknight:air_cutter,payback,sand_attack/swampert_shadow:earthquake,hydro_cannon,mud_shot/aegislash_shield:aegislash_charge_psycho_cut,gyro_ball,shadow_ball"
+    },
+    {
+      "time": 1797160788.716,
+      "set_key": "agtnb2JhdHRsZWxvZ3I5CxIEVXNlciIcZU5tNmtTV1JNOU5uRVBpeWV3V3o5YVVDc2FRMgwLEgZCYXR0bGUYgICIxcGEggoM",
+      "idx": 1,
+      "result": "L",
+      "rating": 0,
+      "note": "",
+      "team": "wormadam_trash:bug_buzz,iron_head,sucker_punch/walrein_shadow:earthquake,icicle_spear,powder_snow/seismitoad:earth_power,icy_wind,mud_shot",
+      "oppo_team": "sealeo:body_slam,powder_snow,surf/quagsire:aqua_tail,mud_shot,stone_edge/corviknight:air_cutter,payback,sand_attack"
+    },
+    {
+      "time": 1797160788.716,
+      "set_key": "agtnb2JhdHRsZWxvZ3I5CxIEVXNlciIcZU5tNmtTV1JNOU5uRVBpeWV3V3o5YVVDc2FRMgwLEgZCYXR0bGUYgICIxcGEggoM",
+      "idx": 2,
+      "result": "W",
+      "rating": 0,
+      "note": "",
+      "team": "wormadam_trash:bug_buzz,iron_head,sucker_punch/walrein_shadow:earthquake,icicle_spear,powder_snow/seismitoad:earth_power,icy_wind,mud_shot",
+      "oppo_team": "corviknight:air_cutter,payback,sand_attack/sealeo:body_slam,powder_snow,surf/seismitoad:earth_power,icy_wind,mud_shot"
+    },
+    {
+      "time": 1797160788.716,
+      "set_key": "agtnb2JhdHRsZWxvZ3I5CxIEVXNlciIcZU5tNmtTV1JNOU5uRVBpeWV3V3o5YVVDc2FRMgwLEgZCYXR0bGUYgICIxcGEggoM",
+      "idx": 3,
+      "result": "L",
+      "rating": 0,
+      "note": "",
+      "team": "wormadam_trash:bug_buzz,iron_head,sucker_punch/walrein_shadow:earthquake,icicle_spear,powder_snow/seismitoad:earth_power,icy_wind,mud_shot",
+      "oppo_team": "magcargo:heat_wave,incinerate,rock_tomb/lucario:aura_sphere,blaze_kick,force_palm/abomasnow:energy_ball,powder_snow,weather_ball_ice"
+    },
+    {
+      "time": 1797160788.716,
+      "set_key": "agtnb2JhdHRsZWxvZ3I5CxIEVXNlciIcZU5tNmtTV1JNOU5uRVBpeWV3V3o5YVVDc2FRMgwLEgZCYXR0bGUYgICIxcGEggoM",
+      "idx": 4,
+      "result": "W",
+      "rating": 0,
+      "note": "",
+      "team": "wormadam_trash:bug_buzz,iron_head,sucker_punch/walrein_shadow:earthquake,icicle_spear,powder_snow/seismitoad:earth_power,icy_wind,mud_shot",
+      "oppo_team": "gligar:dig,fury_cutter,night_slash/mamoswine:high_horsepower,icicle_spear,powder_snow/whiscash:mud_bomb,mud_shot,scald"
+    },
+    {
+      "time": 1797159443.313,
+      "set_key": "agtnb2JhdHRsZWxvZ3I5CxIEVXNlciIcZU5tNmtTV1JNOU5uRVBpeWV3V3o5YVVDc2FRMgwLEgZCYXR0bGUYgICIxd2wngkM",
+      "idx": 0,
+      "result": "W",
+      "rating": 0,
+      "note": "",
+      "team": "wormadam_trash:bug_buzz,iron_head,sucker_punch/walrein_shadow:earthquake,icicle_spear,powder_snow/seismitoad:earth_power,icy_wind,mud_shot",
+      "oppo_team": "quagsire:aqua_tail,mud_shot,stone_edge/stunfisk_galarian:earthquake,mud_shot,rock_slide/tinkaton:bulldoze,fairy_wind,gigaton_hammer"
+    },
+    {
+      "time": 1797159443.313,
+      "set_key": "agtnb2JhdHRsZWxvZ3I5CxIEVXNlciIcZU5tNmtTV1JNOU5uRVBpeWV3V3o5YVVDc2FRMgwLEgZCYXR0bGUYgICIxd2wngkM",
+      "idx": 1,
+      "result": "L",
+      "rating": 0,
+      "note": "",
+      "team": "wormadam_trash:bug_buzz,iron_head,sucker_punch/walrein_shadow:earthquake,icicle_spear,powder_snow/seismitoad:earth_power,icy_wind,mud_shot",
+      "oppo_team": "nidoqueen_shadow:earth_power,mud_slap,poison_fang/lapras_shadow:ice_beam,psywave,sparkling_aria/lucario:aura_sphere,blaze_kick,force_palm"
+    },
+    {
+      "time": 1797159443.313,
+      "set_key": "agtnb2JhdHRsZWxvZ3I5CxIEVXNlciIcZU5tNmtTV1JNOU5uRVBpeWV3V3o5YVVDc2FRMgwLEgZCYXR0bGUYgICIxd2wngkM",
+      "idx": 2,
+      "result": "W",
+      "rating": 0,
+      "note": "",
+      "team": "wormadam_trash:bug_buzz,iron_head,sucker_punch/walrein_shadow:earthquake,icicle_spear,powder_snow/seismitoad:earth_power,icy_wind,mud_shot",
+      "oppo_team": "bronzong:bulldoze,confusion,psyshock/heatran_shadow:earth_power,fire_spin,magma_storm/dewgong:drill_run,ice_shard,icy_wind"
+    },
+    {
+      "time": 1797159443.313,
+      "set_key": "agtnb2JhdHRsZWxvZ3I5CxIEVXNlciIcZU5tNmtTV1JNOU5uRVBpeWV3V3o5YVVDc2FRMgwLEgZCYXR0bGUYgICIxd2wngkM",
+      "idx": 3,
+      "result": "L",
+      "rating": 0,
+      "note": "",
+      "team": "wormadam_trash:bug_buzz,iron_head,sucker_punch/walrein_shadow:earthquake,icicle_spear,powder_snow/seismitoad:earth_power,icy_wind,mud_shot",
+      "oppo_team": "sealeo:body_slam,powder_snow,surf/forretress_shadow:bug_bite,rock_tomb,sand_tomb/gastrodon:body_slam,earth_power,mud_slap"
+    },
+    {
+      "time": 1797159443.313,
+      "set_key": "agtnb2JhdHRsZWxvZ3I5CxIEVXNlciIcZU5tNmtTV1JNOU5uRVBpeWV3V3o5YVVDc2FRMgwLEgZCYXR0bGUYgICIxd2wngkM",
+      "idx": 4,
+      "result": "W",
+      "rating": 0,
+      "note": "",
+      "team": "wormadam_trash:bug_buzz,iron_head,sucker_punch/walrein_shadow:earthquake,icicle_spear,powder_snow/seismitoad:earth_power,icy_wind,mud_shot",
+      "oppo_team": "torterra:frenzy_plant,mud_slap,sand_tomb/skarmory:air_slash,brave_bird,drill_run/lapras:psywave,skull_bash,sparkling_aria"
+    },
+    {
+      "time": 1797156838.455,
+      "set_key": "agtnb2JhdHRsZWxvZ3I5CxIEVXNlciIcdXhsRXRsdzFvZWFObE5sSWFHbzF5VkY2WERTMgwLEgZCYXR0bGUYgICI5fmLjQkM",
+      "idx": 0,
+      "result": "W",
+      "rating": 2200,
+      "note": "",
+      "team": "dewgong:drill_run,ice_shard,icy_wind/lucario:aura_sphere,blaze_kick,force_palm/doublade:iron_head,sacred_sword,shadow_claw",
+      "oppo_team": "sealeo_shadow:body_slam,powder_snow,surf/toedscruel:earth_power,mud_slap,seed_bomb/lucario:aura_sphere,blaze_kick,force_palm"
+    },
+    {
+      "time": 1797156607.4,
+      "set_key": "agtnb2JhdHRsZWxvZ3I5CxIEVXNlciIcdXhsRXRsdzFvZWFObE5sSWFHbzF5VkY2WERTMgwLEgZCYXR0bGUYgICI5fPjmAoM",
+      "idx": 0,
+      "result": "W",
+      "rating": 2200,
+      "note": "",
+      "team": "dewgong:drill_run,ice_shard,icy_wind/lucario:aura_sphere,blaze_kick,force_palm/doublade:iron_head,sacred_sword,shadow_claw",
+      "oppo_team": "toedscruel:earth_power,mud_slap,seed_bomb/ninetales_alolan_shadow:chilling_water,powder_snow,weather_ball_ice/abomasnow_shadow:energy_ball,powder_snow,weather_ball_ice"
+    },
+    {
+      "time": 1797156428.095,
+      "set_key": "agtnb2JhdHRsZWxvZ3I5CxIEVXNlciIcdXhsRXRsdzFvZWFObE5sSWFHbzF5VkY2WERTMgwLEgZCYXR0bGUYgICI5fi2gQkM",
+      "idx": 0,
+      "result": "W",
+      "rating": 2200,
+      "note": "",
+      "team": "dewgong:drill_run,ice_shard,icy_wind/lucario:aura_sphere,blaze_kick,force_palm/doublade:iron_head,sacred_sword,shadow_claw",
+      "oppo_team": "swampert_shadow:earthquake,hydro_cannon,mud_shot/corviknight:air_cutter,payback,sand_attack/lapras:psywave,skull_bash,sparkling_aria"
+    },
+    {
+      "time": 1797156261.803,
+      "set_key": "agtnb2JhdHRsZWxvZ3I5CxIEVXNlciIcdXhsRXRsdzFvZWFObE5sSWFHbzF5VkY2WERTMgwLEgZCYXR0bGUYgICIhfOC2goM",
+      "idx": 0,
+      "result": "W",
+      "rating": 2200,
+      "note": "",
+      "team": "dewgong:drill_run,ice_shard,icy_wind/lucario:aura_sphere,blaze_kick,force_palm/doublade:iron_head,sacred_sword,shadow_claw",
+      "oppo_team": "quagsire_shadow:aqua_tail,mud_shot,stone_edge/ferrothorn:bullet_seed,power_whip,thunder/lucario:aura_sphere,blaze_kick,force_palm"
+    },
+    {
+      "time": 1797156036.844,
+      "set_key": "agtnb2JhdHRsZWxvZ3I5CxIEVXNlciIcdXhsRXRsdzFvZWFObE5sSWFHbzF5VkY2WERTMgwLEgZCYXR0bGUYgICI5fjdiQoM",
+      "idx": 0,
+      "result": "W",
+      "rating": 2200,
+      "note": "",
+      "team": "dewgong:drill_run,ice_shard,icy_wind/lucario:aura_sphere,blaze_kick,force_palm/doublade:iron_head,sacred_sword,shadow_claw",
+      "oppo_team": "abomasnow_shadow:energy_ball,powder_snow,weather_ball_ice/gastrodon:body_slam,earth_power,mud_slap/melmetal:double_iron_bash,dynamic_punch,thunder_shock"
+    },
+    {
+      "time": 1797155802.13,
+      "set_key": "agtnb2JhdHRsZWxvZ3I5CxIEVXNlciIcdXhsRXRsdzFvZWFObE5sSWFHbzF5VkY2WERTMgwLEgZCYXR0bGUYgICIxYi6hQkM",
+      "idx": 0,
+      "result": "L",
+      "rating": 2200,
+      "note": "didnt count the scratches",
+      "team": "dewgong:drill_run,ice_shard,icy_wind/lucario:aura_sphere,blaze_kick,force_palm/doublade:iron_head,sacred_sword,shadow_claw",
+      "oppo_team": "jirachi:aura_sphere,confusion,doom_desire/diggersby:dig,fire_punch,mud_shot/ursaluna:fire_punch,scratch,swift"
+    },
+    {
+      "time": 1797155449.682,
+      "set_key": "agtnb2JhdHRsZWxvZ3I5CxIEVXNlciIcdXhsRXRsdzFvZWFObE5sSWFHbzF5VkY2WERTMgwLEgZCYXR0bGUYgICIlayniAoM",
+      "idx": 0,
+      "result": "",
+      "rating": 2200,
+      "note": "",
+      "team": "dewgong:drill_run,ice_shard,icy_wind/lucario:aura_sphere,blaze_kick,force_palm/doublade:iron_head,sacred_sword,shadow_claw",
+      "oppo_team": "mawile_shadow:fairy_wind,iron_head,vice_grip/lapras:psywave,skull_bash,sparkling_aria/?:"
+    },
+    {
+      "time": 1797155267.874,
+      "set_key": "agtnb2JhdHRsZWxvZ3I5CxIEVXNlciIcdXhsRXRsdzFvZWFObE5sSWFHbzF5VkY2WERTMgwLEgZCYXR0bGUYgICI5fipkAoM",
+      "idx": 0,
+      "result": "W",
+      "rating": 2200,
+      "note": "",
+      "team": "dewgong:drill_run,ice_shard,icy_wind/lucario:aura_sphere,blaze_kick,force_palm/doublade:iron_head,sacred_sword,shadow_claw",
+      "oppo_team": "forretress_shadow:bug_bite,rock_tomb,sand_tomb/quagsire_shadow:aqua_tail,mud_shot,stone_edge/swampert_shadow:earthquake,hydro_cannon,mud_shot"
+    },
+    {
+      "time": 1797155055.926,
+      "set_key": "agtnb2JhdHRsZWxvZ3I5CxIEVXNlciIcdXhsRXRsdzFvZWFObE5sSWFHbzF5VkY2WERTMgwLEgZCYXR0bGUYgICIxYGfnQoM",
+      "idx": 0,
+      "result": "L",
+      "rating": 2200,
+      "note": "needed to do an extra force palm to KO mag",
+      "team": "dewgong:drill_run,ice_shard,icy_wind/lucario:aura_sphere,blaze_kick,force_palm/doublade:iron_head,sacred_sword,shadow_claw",
+      "oppo_team": "magcargo:heat_wave,incinerate,rock_tomb/corviknight:air_cutter,payback,sand_attack/ferrothorn:bullet_seed,power_whip,thunder"
+    },
+    {
+      "time": 1797154790.067,
+      "set_key": "agtnb2JhdHRsZWxvZ3I5CxIEVXNlciIcdXhsRXRsdzFvZWFObE5sSWFHbzF5VkY2WERTMgwLEgZCYXR0bGUYgICI1YTcmQoM",
+      "idx": 0,
+      "result": "W",
+      "rating": 2200,
+      "note": "",
+      "team": "dewgong:drill_run,ice_shard,icy_wind/lucario:aura_sphere,blaze_kick,force_palm/doublade:iron_head,sacred_sword,shadow_claw",
+      "oppo_team": "lapras:psywave,skull_bash,sparkling_aria/corviknight:air_cutter,payback,sand_attack/froslass_shadow:avalanche,powder_snow,triple_axel"
+    },
+    {
+      "time": 1797154543.992,
+      "set_key": "agtnb2JhdHRsZWxvZ3I5CxIEVXNlciIcdXhsRXRsdzFvZWFObE5sSWFHbzF5VkY2WERTMgwLEgZCYXR0bGUYgICIpYyCmQsM",
+      "idx": 0,
+      "result": "W",
+      "rating": 2200,
+      "note": "",
+      "team": "dewgong:drill_run,ice_shard,icy_wind/lucario:aura_sphere,blaze_kick,force_palm/doublade:iron_head,sacred_sword,shadow_claw",
+      "oppo_team": "gastrodon:body_slam,earth_power,mud_slap/lucario:aura_sphere,blaze_kick,force_palm/sealeo_shadow:body_slam,powder_snow,surf"
+    },
+    {
+      "time": 1797154327.203,
+      "set_key": "agtnb2JhdHRsZWxvZ3I5CxIEVXNlciIcdXhsRXRsdzFvZWFObE5sSWFHbzF5VkY2WERTMgwLEgZCYXR0bGUYgICIlay9kQoM",
+      "idx": 0,
+      "result": "L",
+      "rating": 2200,
+      "note": "",
+      "team": "dewgong:drill_run,ice_shard,icy_wind/lucario:aura_sphere,blaze_kick,force_palm/doublade:iron_head,sacred_sword,shadow_claw",
+      "oppo_team": "gligar_shadow:dig,fury_cutter,night_slash/corviknight:air_cutter,payback,sand_attack/doublade:iron_head,sacred_sword,shadow_claw"
+    },
+    {
+      "time": 1797154009.338,
+      "set_key": "agtnb2JhdHRsZWxvZ3I5CxIEVXNlciIcdXhsRXRsdzFvZWFObE5sSWFHbzF5VkY2WERTMgwLEgZCYXR0bGUYgICI5fP5iQoM",
+      "idx": 0,
+      "result": "W",
+      "rating": 2200,
+      "note": "",
+      "team": "dewgong:drill_run,ice_shard,icy_wind/lucario:aura_sphere,blaze_kick,force_palm/doublade:iron_head,sacred_sword,shadow_claw",
+      "oppo_team": "lucario:aura_sphere,blaze_kick,force_palm/quagsire:aqua_tail,mud_shot,stone_edge/swampert_shadow:earthquake,hydro_cannon,mud_shot"
+    },
+    {
+      "time": 1797153792.821,
+      "set_key": "agtnb2JhdHRsZWxvZ3I5CxIEVXNlciIcdXhsRXRsdzFvZWFObE5sSWFHbzF5VkY2WERTMgwLEgZCYXR0bGUYgICIlfbJjwoM",
+      "idx": 0,
+      "result": "W",
+      "rating": 2200,
+      "note": "",
+      "team": "dewgong:drill_run,ice_shard,icy_wind/lucario:aura_sphere,blaze_kick,force_palm/doublade:iron_head,sacred_sword,shadow_claw",
+      "oppo_team": "magcargo:heat_wave,incinerate,rock_tomb/cradily:bullet_seed,grass_knot,rock_slide/abomasnow_shadow:energy_ball,powder_snow,weather_ball_ice"
+    },
+    {
+      "time": 1797153615.982,
+      "set_key": "agtnb2JhdHRsZWxvZ3I5CxIEVXNlciIcdXhsRXRsdzFvZWFObE5sSWFHbzF5VkY2WERTMgwLEgZCYXR0bGUYgICIpcX3lgoM",
+      "idx": 0,
+      "result": "W",
+      "rating": 2200,
+      "note": "",
+      "team": "dewgong:drill_run,ice_shard,icy_wind/lucario:aura_sphere,blaze_kick,force_palm/doublade:iron_head,sacred_sword,shadow_claw",
+      "oppo_team": "abomasnow:energy_ball,powder_snow,weather_ball_ice/swampert_shadow:earthquake,hydro_cannon,mud_shot/quagsire:aqua_tail,mud_shot,stone_edge"
+    },
+    {
+      "time": 1797153366.127,
+      "set_key": "agtnb2JhdHRsZWxvZ3I5CxIEVXNlciIcdXhsRXRsdzFvZWFObE5sSWFHbzF5VkY2WERTMgwLEgZCYXR0bGUYgICIpZa0iwkM",
+      "idx": 0,
+      "result": "L",
+      "rating": 2200,
+      "note": "",
+      "team": "dewgong:drill_run,ice_shard,icy_wind/lucario:aura_sphere,blaze_kick,force_palm/doublade:iron_head,sacred_sword,shadow_claw",
+      "oppo_team": "lucario:aura_sphere,blaze_kick,force_palm/coalossal:fire_spin,flame_charge,rock_slide/?:"
+    },
+    {
+      "time": 1797153201.66,
+      "set_key": "agtnb2JhdHRsZWxvZ3I5CxIEVXNlciIcdXhsRXRsdzFvZWFObE5sSWFHbzF5VkY2WERTMgwLEgZCYXR0bGUYgICIhbPPkgkM",
+      "idx": 0,
+      "result": "L",
+      "rating": 2200,
+      "note": "",
+      "team": "dewgong:drill_run,ice_shard,icy_wind/lucario:aura_sphere,blaze_kick,force_palm/doublade:iron_head,sacred_sword,shadow_claw",
+      "oppo_team": "quagsire_shadow:aqua_tail,mud_shot,stone_edge/corviknight:air_cutter,payback,sand_attack/lucario:aura_sphere,blaze_kick,force_palm"
+    },
+    {
+      "time": 1797153045.666,
+      "set_key": "agtnb2JhdHRsZWxvZ3I5CxIEVXNlciIcdXhsRXRsdzFvZWFObE5sSWFHbzF5VkY2WERTMgwLEgZCYXR0bGUYgICI5fOekAoM",
+      "idx": 0,
+      "result": "",
+      "rating": 2200,
+      "note": "",
+      "team": "dewgong:drill_run,ice_shard,icy_wind/lucario:aura_sphere,blaze_kick,force_palm/doublade:iron_head,sacred_sword,shadow_claw",
+      "oppo_team": "empoleon_shadow:drill_peck,hydro_cannon,waterfall/camerupt_shadow:earth_power,incinerate,rock_tomb/lapras:psywave,skull_bash,sparkling_aria"
+    },
+    {
+      "time": 1797152852.549,
+      "set_key": "agtnb2JhdHRsZWxvZ3I5CxIEVXNlciIcdXhsRXRsdzFvZWFObE5sSWFHbzF5VkY2WERTMgwLEgZCYXR0bGUYgICI5fi2gQoM",
+      "idx": 0,
+      "result": "L",
+      "rating": 2200,
+      "note": "",
+      "team": "dewgong:drill_run,ice_shard,icy_wind/lucario:aura_sphere,blaze_kick,force_palm/doublade:iron_head,sacred_sword,shadow_claw",
+      "oppo_team": "lapras:psywave,skull_bash,sparkling_aria/runerigus:brutal_swing,rock_tomb,shadow_claw/corviknight:air_cutter,payback,sand_attack"
+    },
+    {
+      "time": 1797141585.056,
+      "set_key": "agtnb2JhdHRsZWxvZ3I5CxIEVXNlciIcdXhsRXRsdzFvZWFObE5sSWFHbzF5VkY2WERTMgwLEgZCYXR0bGUYgICIlazpgAoM",
+      "idx": 0,
+      "result": "W",
+      "rating": 2200,
+      "note": "",
+      "team": "dewgong:drill_run,ice_shard,icy_wind/lucario:aura_sphere,blaze_kick,force_palm/doublade:iron_head,sacred_sword,shadow_claw",
+      "oppo_team": "cetitan:icicle_spear,powder_snow,super_power/swampert:earthquake,hydro_cannon,mud_shot/seismitoad:earth_power,icy_wind,mud_shot"
+    },
+    {
+      "time": 1797135794.518,
+      "set_key": "agtnb2JhdHRsZWxvZ3I5CxIEVXNlciIcZU5tNmtTV1JNOU5uRVBpeWV3V3o5YVVDc2FRMgwLEgZCYXR0bGUYgICIxZ2njwkM",
+      "idx": 0,
+      "result": "W",
+      "rating": 0,
+      "note": "",
+      "team": "forretress_shadow:bug_bite,rock_tomb,sand_tomb/walrein_shadow:earthquake,icicle_spear,powder_snow/diggersby:dig,fire_punch,mud_shot",
+      "oppo_team": "abomasnow:energy_ball,powder_snow,weather_ball_ice/bronzong:bulldoze,confusion,psyshock/gligar:dig,fury_cutter,night_slash"
+    },
+    {
+      "time": 1797135794.518,
+      "set_key": "agtnb2JhdHRsZWxvZ3I5CxIEVXNlciIcZU5tNmtTV1JNOU5uRVBpeWV3V3o5YVVDc2FRMgwLEgZCYXR0bGUYgICIxZ2njwkM",
+      "idx": 1,
+      "result": "L",
+      "rating": 0,
+      "note": "",
+      "team": "forretress_shadow:bug_bite,rock_tomb,sand_tomb/walrein_shadow:earthquake,icicle_spear,powder_snow/diggersby:dig,fire_punch,mud_shot",
+      "oppo_team": "magnezone:magnet_bomb,volt_switch,wild_charge/dewgong:drill_run,ice_shard,icy_wind/camerupt:earth_power,incinerate,rock_tomb"
+    },
+    {
+      "time": 1797135794.518,
+      "set_key": "agtnb2JhdHRsZWxvZ3I5CxIEVXNlciIcZU5tNmtTV1JNOU5uRVBpeWV3V3o5YVVDc2FRMgwLEgZCYXR0bGUYgICIxZ2njwkM",
+      "idx": 2,
+      "result": "W",
+      "rating": 0,
+      "note": "",
+      "team": "forretress_shadow:bug_bite,rock_tomb,sand_tomb/walrein_shadow:earthquake,icicle_spear,powder_snow/diggersby:dig,fire_punch,mud_shot",
+      "oppo_team": "camerupt:earth_power,incinerate,rock_tomb/ferrothorn:bullet_seed,power_whip,thunder/?:"
+    },
+    {
+      "time": 1797135794.518,
+      "set_key": "agtnb2JhdHRsZWxvZ3I5CxIEVXNlciIcZU5tNmtTV1JNOU5uRVBpeWV3V3o5YVVDc2FRMgwLEgZCYXR0bGUYgICIxZ2njwkM",
+      "idx": 3,
+      "result": "L",
+      "rating": 0,
+      "note": "",
+      "team": "forretress_shadow:bug_bite,rock_tomb,sand_tomb/walrein_shadow:earthquake,icicle_spear,powder_snow/diggersby:dig,fire_punch,mud_shot",
+      "oppo_team": "empoleon:drill_peck,hydro_cannon,waterfall/corviknight:air_cutter,payback,sand_attack/quagsire:aqua_tail,mud_shot,stone_edge"
+    },
+    {
+      "time": 1797135794.518,
+      "set_key": "agtnb2JhdHRsZWxvZ3I5CxIEVXNlciIcZU5tNmtTV1JNOU5uRVBpeWV3V3o5YVVDc2FRMgwLEgZCYXR0bGUYgICIxZ2njwkM",
+      "idx": 4,
+      "result": "L",
+      "rating": 0,
+      "note": "",
+      "team": "forretress_shadow:bug_bite,rock_tomb,sand_tomb/walrein_shadow:earthquake,icicle_spear,powder_snow/diggersby:dig,fire_punch,mud_shot",
+      "oppo_team": "lucario:aura_sphere,blaze_kick,force_palm/dewgong:drill_run,ice_shard,icy_wind/abomasnow:energy_ball,powder_snow,weather_ball_ice"
+    },
+    {
+      "time": 1797133613.037,
+      "set_key": "agtnb2JhdHRsZWxvZ3I5CxIEVXNlciIcZU5tNmtTV1JNOU5uRVBpeWV3V3o5YVVDc2FRMgwLEgZCYXR0bGUYgICIhfPmhwoM",
+      "idx": 0,
+      "result": "W",
+      "rating": 0,
+      "note": "",
+      "team": "dewgong:drill_run,ice_shard,icy_wind/lucario:aura_sphere,blaze_kick,force_palm/doublade:iron_head,sacred_sword,shadow_claw",
+      "oppo_team": "lucario:aura_sphere,blaze_kick,force_palm/diggersby:dig,fire_punch,mud_shot/aegislash_shield:aegislash_charge_psycho_cut,gyro_ball,shadow_ball"
+    },
+    {
+      "time": 1797133613.037,
+      "set_key": "agtnb2JhdHRsZWxvZ3I5CxIEVXNlciIcZU5tNmtTV1JNOU5uRVBpeWV3V3o5YVVDc2FRMgwLEgZCYXR0bGUYgICIhfPmhwoM",
+      "idx": 1,
+      "result": "L",
+      "rating": 0,
+      "note": "",
+      "team": "dewgong:drill_run,ice_shard,icy_wind/lucario:aura_sphere,blaze_kick,force_palm/doublade:iron_head,sacred_sword,shadow_claw",
+      "oppo_team": "lucario:aura_sphere,blaze_kick,force_palm/corviknight:air_cutter,payback,sand_attack/?:"
+    },
+    {
+      "time": 1797133613.037,
+      "set_key": "agtnb2JhdHRsZWxvZ3I5CxIEVXNlciIcZU5tNmtTV1JNOU5uRVBpeWV3V3o5YVVDc2FRMgwLEgZCYXR0bGUYgICIhfPmhwoM",
+      "idx": 2,
+      "result": "L",
+      "rating": 0,
+      "note": "",
+      "team": "dewgong:drill_run,ice_shard,icy_wind/lucario:aura_sphere,blaze_kick,force_palm/doublade:iron_head,sacred_sword,shadow_claw",
+      "oppo_team": "doublade:iron_head,sacred_sword,shadow_claw/swampert:earthquake,hydro_cannon,mud_shot/cradily:bullet_seed,grass_knot,rock_slide"
+    },
+    {
+      "time": 1797131997.43,
+      "set_key": "agtnb2JhdHRsZWxvZ3I5CxIEVXNlciIcZU5tNmtTV1JNOU5uRVBpeWV3V3o5YVVDc2FRMgwLEgZCYXR0bGUYgICI5fj4jgoM",
+      "idx": 0,
+      "result": "W",
+      "rating": 0,
+      "note": "",
+      "team": "dewgong:drill_run,ice_shard,icy_wind/lucario:aura_sphere,blaze_kick,force_palm/doublade:iron_head,sacred_sword,shadow_claw",
+      "oppo_team": "corviknight:air_cutter,payback,sand_attack/lapras:psywave,skull_bash,sparkling_aria/diggersby:dig,fire_punch,mud_shot"
+    },
+    {
+      "time": 1797131997.43,
+      "set_key": "agtnb2JhdHRsZWxvZ3I5CxIEVXNlciIcZU5tNmtTV1JNOU5uRVBpeWV3V3o5YVVDc2FRMgwLEgZCYXR0bGUYgICI5fj4jgoM",
+      "idx": 1,
+      "result": "L",
+      "rating": 0,
+      "note": "",
+      "team": "dewgong:drill_run,ice_shard,icy_wind/lucario:aura_sphere,blaze_kick,force_palm/doublade:iron_head,sacred_sword,shadow_claw",
+      "oppo_team": "dewgong:drill_run,ice_shard,icy_wind/lucario:aura_sphere,blaze_kick,force_palm/swampert:earthquake,hydro_cannon,mud_shot"
+    },
+    {
+      "time": 1797122068.322,
+      "set_key": "agtnb2JhdHRsZWxvZ3I5CxIEVXNlciIcdXhsRXRsdzFvZWFObE5sSWFHbzF5VkY2WERTMgwLEgZCYXR0bGUYgICIxYjwiQsM",
+      "idx": 0,
+      "result": "L",
+      "rating": 2200,
+      "note": "doublade let through icy wind bait",
+      "team": "dewgong:drill_run,ice_shard,icy_wind/lucario:aura_sphere,blaze_kick,force_palm/doublade:iron_head,sacred_sword,shadow_claw",
+      "oppo_team": "swampert:earthquake,hydro_cannon,mud_shot/corviknight:air_cutter,payback,sand_attack/doublade:iron_head,sacred_sword,shadow_claw"
+    },
+    {
+      "time": 1797121831.735,
+      "set_key": "agtnb2JhdHRsZWxvZ3I5CxIEVXNlciIcdXhsRXRsdzFvZWFObE5sSWFHbzF5VkY2WERTMgwLEgZCYXR0bGUYgICIpYztjAoM",
+      "idx": 0,
+      "result": "L",
+      "rating": 2200,
+      "note": "",
+      "team": "dewgong:drill_run,ice_shard,icy_wind/lucario:aura_sphere,blaze_kick,force_palm/doublade:iron_head,sacred_sword,shadow_claw",
+      "oppo_team": "abomasnow:energy_ball,powder_snow,weather_ball_ice/gastrodon:body_slam,earth_power,mud_slap/doublade:iron_head,sacred_sword,shadow_claw"
+    },
+    {
+      "time": 1797121680.267,
+      "set_key": "agtnb2JhdHRsZWxvZ3I5CxIEVXNlciIcdXhsRXRsdzFvZWFObE5sSWFHbzF5VkY2WERTMgwLEgZCYXR0bGUYgICI5dm_igsM",
+      "idx": 0,
+      "result": "W",
+      "rating": 2200,
+      "note": "",
+      "team": "dewgong:drill_run,ice_shard,icy_wind/lucario:aura_sphere,blaze_kick,force_palm/doublade:iron_head,sacred_sword,shadow_claw",
+      "oppo_team": "lucario:aura_sphere,blaze_kick,force_palm/quagsire_shadow:aqua_tail,mud_shot,stone_edge/abomasnow:energy_ball,powder_snow,weather_ball_ice"
+    },
+    {
+      "time": 1797121531.544,
+      "set_key": "agtnb2JhdHRsZWxvZ3I5CxIEVXNlciIcdXhsRXRsdzFvZWFObE5sSWFHbzF5VkY2WERTMgwLEgZCYXR0bGUYgICI-dmZhgoM",
+      "idx": 0,
+      "result": "W",
+      "rating": 2200,
+      "note": "",
+      "team": "dewgong:drill_run,ice_shard,icy_wind/lucario:aura_sphere,blaze_kick,force_palm/doublade:iron_head,sacred_sword,shadow_claw",
+      "oppo_team": "corviknight:air_cutter,payback,sand_attack/melmetal:double_iron_bash,dynamic_punch,thunder_shock/quagsire_shadow:aqua_tail,mud_shot,stone_edge"
+    },
+    {
+      "time": 1797121346.238,
+      "set_key": "agtnb2JhdHRsZWxvZ3I5CxIEVXNlciIcdXhsRXRsdzFvZWFObE5sSWFHbzF5VkY2WERTMgwLEgZCYXR0bGUYgICI1fjjgAoM",
+      "idx": 0,
+      "result": "W",
+      "rating": 2200,
+      "note": "",
+      "team": "dewgong:drill_run,ice_shard,icy_wind/lucario:aura_sphere,blaze_kick,force_palm/doublade:iron_head,sacred_sword,shadow_claw",
+      "oppo_team": "froslass_shadow:avalanche,powder_snow,triple_axel/sudowoodo:low_kick,rock_slide,trailblaze/carracosta:low_kick,rock_slide,surf"
+    },
+    {
+      "time": 1797121212.567,
+      "set_key": "agtnb2JhdHRsZWxvZ3I5CxIEVXNlciIcdXhsRXRsdzFvZWFObE5sSWFHbzF5VkY2WERTMgwLEgZCYXR0bGUYgICI5fOUnwoM",
+      "idx": 0,
+      "result": "L",
+      "rating": 2200,
+      "note": "",
+      "team": "dewgong:drill_run,ice_shard,icy_wind/lucario:aura_sphere,blaze_kick,force_palm/doublade:iron_head,sacred_sword,shadow_claw",
+      "oppo_team": "cradily:bullet_seed,grass_knot,rock_slide/camerupt_shadow:earth_power,incinerate,rock_tomb/magcargo:heat_wave,incinerate,rock_tomb"
+    },
+    {
+      "time": 1797121030.069,
+      "set_key": "agtnb2JhdHRsZWxvZ3I5CxIEVXNlciIcdXhsRXRsdzFvZWFObE5sSWFHbzF5VkY2WERTMgwLEgZCYXR0bGUYgICI5bnngQkM",
+      "idx": 0,
+      "result": "W",
+      "rating": 2200,
+      "note": "",
+      "team": "dewgong:drill_run,ice_shard,icy_wind/lucario:aura_sphere,blaze_kick,force_palm/doublade:iron_head,sacred_sword,shadow_claw",
+      "oppo_team": "lucario:aura_sphere,blaze_kick,force_palm/quagsire_shadow:aqua_tail,mud_shot,stone_edge/abomasnow_shadow:energy_ball,powder_snow,weather_ball_ice"
+    },
+    {
+      "time": 1797120723.751,
+      "set_key": "agtnb2JhdHRsZWxvZ3I5CxIEVXNlciIcdXhsRXRsdzFvZWFObE5sSWFHbzF5VkY2WERTMgwLEgZCYXR0bGUYgICI5bjvlwoM",
+      "idx": 0,
+      "result": "D",
+      "rating": 2200,
+      "note": "win if i shield ferro thunder on lucario",
+      "team": "dewgong:drill_run,ice_shard,icy_wind/lucario:aura_sphere,blaze_kick,force_palm/doublade:iron_head,sacred_sword,shadow_claw",
+      "oppo_team": "whiscash:mud_bomb,mud_shot,scald/forretress:bug_bite,rock_tomb,sand_tomb/ferrothorn:bullet_seed,power_whip,thunder"
+    },
+    {
+      "time": 1797120475.152,
+      "set_key": "agtnb2JhdHRsZWxvZ3I5CxIEVXNlciIcdXhsRXRsdzFvZWFObE5sSWFHbzF5VkY2WERTMgwLEgZCYXR0bGUYgICIpaCnnAoM",
+      "idx": 0,
+      "result": "L",
+      "rating": 2200,
+      "note": "",
+      "team": "dewgong:drill_run,ice_shard,icy_wind/lucario:aura_sphere,blaze_kick,force_palm/doublade:iron_head,sacred_sword,shadow_claw",
+      "oppo_team": "abomasnow:energy_ball,powder_snow,weather_ball_ice/quagsire_shadow:aqua_tail,mud_shot,stone_edge/swampert_shadow:earthquake,hydro_cannon,mud_shot"
+    },
+    {
+      "time": 1797120281.863,
+      "set_key": "agtnb2JhdHRsZWxvZ3I5CxIEVXNlciIcdXhsRXRsdzFvZWFObE5sSWFHbzF5VkY2WERTMgwLEgZCYXR0bGUYgICIpYzxlQoM",
+      "idx": 0,
+      "result": "L",
+      "rating": 2200,
+      "note": "",
+      "team": "dewgong:drill_run,ice_shard,icy_wind/lucario:aura_sphere,blaze_kick,force_palm/doublade:iron_head,sacred_sword,shadow_claw",
+      "oppo_team": "toedscruel:earth_power,mud_slap,seed_bomb/lapras:psywave,skull_bash,sparkling_aria/magcargo:heat_wave,incinerate,rock_tomb"
+    },
+    {
+      "time": 1797120059.873,
+      "set_key": "agtnb2JhdHRsZWxvZ3I5CxIEVXNlciIcdXhsRXRsdzFvZWFObE5sSWFHbzF5VkY2WERTMgwLEgZCYXR0bGUYgICI5biLhgoM",
+      "idx": 0,
+      "result": "W",
+      "rating": 2300,
+      "note": "",
+      "team": "dewgong:drill_run,ice_shard,icy_wind/lucario:aura_sphere,blaze_kick,force_palm/doublade:iron_head,sacred_sword,shadow_claw",
+      "oppo_team": "quagsire_shadow:aqua_tail,mud_shot,stone_edge/melmetal:double_iron_bash,dynamic_punch,thunder_shock/lucario:aura_sphere,blaze_kick,force_palm"
+    },
+    {
+      "time": 1797103402.272,
+      "set_key": "agtnb2JhdHRsZWxvZ3I5CxIEVXNlciIcVFVwdWRxT090VVdyR3FFc2ZJWnVMaTN5UUlHMwwLEgZCYXR0bGUYgICI-dmOmwoM",
+      "idx": 0,
+      "result": "L",
+      "rating": 0,
+      "note": "",
+      "team": "corviknight:air_cutter,payback,sand_attack/sealeo:body_slam,powder_snow,surf/lapras_shadow:ice_beam,psywave,sparkling_aria",
+      "oppo_team": "forretress:bug_bite,rock_tomb,sand_tomb/quagsire:aqua_tail,mud_shot,stone_edge/abomasnow:energy_ball,powder_snow,weather_ball_ice"
+    },
+    {
+      "time": 1797103180.031,
+      "set_key": "agtnb2JhdHRsZWxvZ3I5CxIEVXNlciIcVFVwdWRxT090VVdyR3FFc2ZJWnVMaTN5UUlHMwwLEgZCYXR0bGUYgICI5fm6mAoM",
+      "idx": 0,
+      "result": "W",
+      "rating": 0,
+      "note": "",
+      "team": "corviknight:air_cutter,payback,sand_attack/sealeo:body_slam,powder_snow,surf/lapras_shadow:ice_beam,psywave,sparkling_aria",
+      "oppo_team": "seismitoad:earth_power,icy_wind,mud_shot/gastrodon:body_slam,earth_power,mud_slap/abomasnow_shadow:energy_ball,powder_snow,weather_ball_ice"
+    },
+    {
+      "time": 1797102960.979,
+      "set_key": "agtnb2JhdHRsZWxvZ3I5CxIEVXNlciIcVFVwdWRxT090VVdyR3FFc2ZJWnVMaTN5UUlHMwwLEgZCYXR0bGUYgICI5bOthgoM",
+      "idx": 0,
+      "result": "W",
+      "rating": 0,
+      "note": "",
+      "team": "corviknight:air_cutter,payback,sand_attack/sealeo:body_slam,powder_snow,surf/lapras_shadow:ice_beam,psywave,sparkling_aria",
+      "oppo_team": "diggersby:dig,fire_punch,mud_shot/cradily:bullet_seed,grass_knot,rock_slide/corviknight:air_cutter,payback,sand_attack"
+    },
+    {
+      "time": 1797102740.239,
+      "set_key": "agtnb2JhdHRsZWxvZ3I5CxIEVXNlciIcVFVwdWRxT090VVdyR3FFc2ZJWnVMaTN5UUlHMwwLEgZCYXR0bGUYgICIxYjLnAoM",
+      "idx": 0,
+      "result": "W",
+      "rating": 0,
+      "note": "",
+      "team": "corviknight:air_cutter,payback,sand_attack/sealeo:body_slam,powder_snow,surf/lapras_shadow:ice_beam,psywave,sparkling_aria",
+      "oppo_team": "toedscruel:earth_power,mud_slap,seed_bomb/diggersby:dig,fire_punch,mud_shot/corviknight:air_cutter,payback,sand_attack"
+    },
+    {
+      "time": 1797102439.639,
+      "set_key": "agtnb2JhdHRsZWxvZ3I5CxIEVXNlciIcVFVwdWRxT090VVdyR3FFc2ZJWnVMaTN5UUlHMwwLEgZCYXR0bGUYgICIpYyCmQoM",
+      "idx": 0,
+      "result": "L",
+      "rating": 0,
+      "note": "",
+      "team": "melmetal:double_iron_bash,dynamic_punch,thunder_shock/sealeo:body_slam,powder_snow,surf/empoleon:drill_peck,hydro_cannon,waterfall",
+      "oppo_team": "lucario:aura_sphere,blaze_kick,force_palm/swampert:earthquake,hydro_cannon,mud_shot/corviknight:air_cutter,payback,sand_attack"
+    },
+    {
+      "time": 1797102137.794,
+      "set_key": "agtnb2JhdHRsZWxvZ3I5CxIEVXNlciIcVFVwdWRxT090VVdyR3FFc2ZJWnVMaTN5UUlHMwwLEgZCYXR0bGUYgICIhbPPkgoM",
+      "idx": 0,
+      "result": "L",
+      "rating": 0,
+      "note": "",
+      "team": "sealeo:body_slam,powder_snow,surf/melmetal:double_iron_bash,dynamic_punch,thunder_shock/registeel:flash_cannon,focus_blast,lock_on",
+      "oppo_team": "quagsire:aqua_tail,mud_shot,stone_edge/lucario:aura_sphere,blaze_kick,force_palm/?:"
+    },
+    {
+      "time": 1797102027.441,
+      "set_key": "agtnb2JhdHRsZWxvZ3I5CxIEVXNlciIcVFVwdWRxT090VVdyR3FFc2ZJWnVMaTN5UUlHMwwLEgZCYXR0bGUYgICI5cqhmgkM",
+      "idx": 0,
+      "result": "L",
+      "rating": 0,
+      "note": "",
+      "team": "sealeo:body_slam,powder_snow,surf/melmetal:double_iron_bash,dynamic_punch,thunder_shock/registeel:flash_cannon,focus_blast,lock_on",
+      "oppo_team": "empoleon:drill_peck,hydro_cannon,waterfall/whiscash:mud_bomb,mud_shot,scald/ferrothorn:bullet_seed,power_whip,thunder"
+    },
+    {
+      "time": 1797101814.258,
+      "set_key": "agtnb2JhdHRsZWxvZ3I5CxIEVXNlciIcVFVwdWRxT090VVdyR3FFc2ZJWnVMaTN5UUlHMwwLEgZCYXR0bGUYgICIxZ2njwoM",
+      "idx": 0,
+      "result": "W",
+      "rating": 0,
+      "note": "",
+      "team": "sealeo:body_slam,powder_snow,surf/melmetal:double_iron_bash,dynamic_punch,thunder_shock/registeel:flash_cannon,focus_blast,lock_on",
+      "oppo_team": "golurk_shadow:dynamic_punch,mud_slap,shadow_punch/abomasnow_shadow:energy_ball,powder_snow,weather_ball_ice/magcargo:heat_wave,incinerate,rock_tomb"
+    },
+    {
+      "time": 1797101639.245,
+      "set_key": "agtnb2JhdHRsZWxvZ3I5CxIEVXNlciIcVFVwdWRxT090VVdyR3FFc2ZJWnVMaTN5UUlHMwwLEgZCYXR0bGUYgICIxZ39lgoM",
+      "idx": 0,
+      "result": "L",
+      "rating": 0,
+      "note": "",
+      "team": "sealeo:body_slam,powder_snow,surf/melmetal:double_iron_bash,dynamic_punch,thunder_shock/registeel:flash_cannon,focus_blast,lock_on",
+      "oppo_team": "quagsire_shadow:aqua_tail,mud_shot,stone_edge/lucario:aura_sphere,blaze_kick,force_palm/?:"
+    },
+    {
+      "time": 1797097338.432,
+      "set_key": "agtnb2JhdHRsZWxvZ3I5CxIEVXNlciIcS0I4U1lZcHlDNlZONWxOOHUzNWxIZFlvRTJoMgwLEgZCYXR0bGUYgICI5fnwkAoM",
+      "idx": 0,
+      "result": "W",
+      "rating": 0,
+      "note": "",
+      "team": "empoleon:drill_peck,hydro_cannon,waterfall/escavalier:bug_bite,drill_run,razor_shell/skarmory:air_slash,brave_bird,drill_run",
+      "oppo_team": "stunfisk_galarian:earthquake,mud_shot,rock_slide/skarmory:air_slash,brave_bird,drill_run/?:"
+    },
+    {
+      "time": 1797097238.144,
+      "set_key": "agtnb2JhdHRsZWxvZ3I5CxIEVXNlciIcS0I4U1lZcHlDNlZONWxOOHUzNWxIZFlvRTJoMgwLEgZCYXR0bGUYgICIlbaVgwkM",
+      "idx": 0,
+      "result": "W",
+      "rating": 0,
+      "note": "",
+      "team": "empoleon:drill_peck,hydro_cannon,waterfall/escavalier:bug_bite,drill_run,razor_shell/skarmory:air_slash,brave_bird,drill_run",
+      "oppo_team": "kingambit:iron_head,kowtow_cleave,low_kick/forretress:bug_bite,rock_tomb,sand_tomb/seismitoad:earth_power,icy_wind,mud_shot"
+    },
+    {
+      "time": 1797097057.795,
+      "set_key": "agtnb2JhdHRsZWxvZ3I5CxIEVXNlciIcS0I4U1lZcHlDNlZONWxOOHUzNWxIZFlvRTJoMgwLEgZCYXR0bGUYgICI5bOxmwoM",
+      "idx": 0,
+      "result": "L",
+      "rating": 0,
+      "note": "",
+      "team": "empoleon:drill_peck,hydro_cannon,waterfall/escavalier:bug_bite,drill_run,razor_shell/skarmory:air_slash,brave_bird,drill_run",
+      "oppo_team": "dewgong:drill_run,ice_shard,icy_wind/lucario:aura_sphere,blaze_kick,force_palm/?:"
+    },
+    {
+      "time": 1797096901.377,
+      "set_key": "agtnb2JhdHRsZWxvZ3I5CxIEVXNlciIcS0I4U1lZcHlDNlZONWxOOHUzNWxIZFlvRTJoMgwLEgZCYXR0bGUYgICIhbPTgwoM",
+      "idx": 0,
+      "result": "W",
+      "rating": 0,
+      "note": "",
+      "team": "empoleon:drill_peck,hydro_cannon,waterfall/escavalier:bug_bite,drill_run,razor_shell/skarmory:air_slash,brave_bird,drill_run",
+      "oppo_team": "glalie:avalanche,rollout,shadow_ball/corviknight:air_cutter,payback,sand_attack/steelix:crunch,psychic_fangs,thunder_fang"
+    },
+    {
+      "time": 1797096666.903,
+      "set_key": "agtnb2JhdHRsZWxvZ3I5CxIEVXNlciIcS0I4U1lZcHlDNlZONWxOOHUzNWxIZFlvRTJoMgwLEgZCYXR0bGUYgICIpZbgkgoM",
+      "idx": 0,
+      "result": "L",
+      "rating": 0,
+      "note": "",
+      "team": "empoleon:drill_peck,hydro_cannon,waterfall/escavalier:bug_bite,drill_run,razor_shell/skarmory:air_slash,brave_bird,drill_run",
+      "oppo_team": "quagsire:aqua_tail,mud_shot,stone_edge/minior_core:acrobatics,power_gem,rollout/empoleon:drill_peck,hydro_cannon,waterfall"
+    },
+    {
+      "time": 1797096395.602,
+      "set_key": "agtnb2JhdHRsZWxvZ3I5CxIEVXNlciIcS0I4U1lZcHlDNlZONWxOOHUzNWxIZFlvRTJoMgwLEgZCYXR0bGUYgICIlbWYjAoM",
+      "idx": 0,
+      "result": "W",
+      "rating": 0,
+      "note": "",
+      "team": "empoleon:drill_peck,hydro_cannon,waterfall/escavalier:bug_bite,drill_run,razor_shell/skarmory:air_slash,brave_bird,drill_run",
+      "oppo_team": "tinkaton:bulldoze,fairy_wind,gigaton_hammer/lucario:aura_sphere,blaze_kick,force_palm/gastrodon:body_slam,earth_power,mud_slap"
+    },
+    {
+      "time": 1797096220.07,
+      "set_key": "agtnb2JhdHRsZWxvZ3I5CxIEVXNlciIcS0I4U1lZcHlDNlZONWxOOHUzNWxIZFlvRTJoMgwLEgZCYXR0bGUYgICIxYihlAoM",
+      "idx": 0,
+      "result": "W",
+      "rating": 0,
+      "note": "",
+      "team": "empoleon:drill_peck,hydro_cannon,waterfall/escavalier:bug_bite,drill_run,razor_shell/skarmory:air_slash,brave_bird,drill_run",
+      "oppo_team": "empoleon:drill_peck,hydro_cannon,waterfall/marowak:bone_club,mud_slap,rock_slide/camerupt:earth_power,incinerate,rock_tomb"
+    },
+    {
+      "time": 1797096025.87,
+      "set_key": "agtnb2JhdHRsZWxvZ3I5CxIEVXNlciIcS0I4U1lZcHlDNlZONWxOOHUzNWxIZFlvRTJoMgwLEgZCYXR0bGUYgICIxfCXkAkM",
+      "idx": 0,
+      "result": "W",
+      "rating": 0,
+      "note": "",
+      "team": "empoleon:drill_peck,hydro_cannon,waterfall/escavalier:bug_bite,drill_run,razor_shell/skarmory:air_slash,brave_bird,drill_run",
+      "oppo_team": "corviknight:air_cutter,payback,sand_attack/sealeo:body_slam,powder_snow,surf/walrein:earthquake,icicle_spear,powder_snow"
+    },
+    {
+      "time": 1797095811.537,
+      "set_key": "agtnb2JhdHRsZWxvZ3I5CxIEVXNlciIcS0I4U1lZcHlDNlZONWxOOHUzNWxIZFlvRTJoMgwLEgZCYXR0bGUYgICIpYeDnQkM",
+      "idx": 0,
+      "result": "W",
+      "rating": 0,
+      "note": "",
+      "team": "empoleon:drill_peck,hydro_cannon,waterfall/escavalier:bug_bite,drill_run,razor_shell/skarmory:air_slash,brave_bird,drill_run",
+      "oppo_team": "kabutops:aqua_jet,fury_cutter,stone_edge/torterra:frenzy_plant,mud_slap,sand_tomb/lucario:aura_sphere,blaze_kick,force_palm"
+    },
+    {
+      "time": 1797095649.548,
+      "set_key": "agtnb2JhdHRsZWxvZ3I5CxIEVXNlciIcS0I4U1lZcHlDNlZONWxOOHUzNWxIZFlvRTJoMgwLEgZCYXR0bGUYgICIxZKSmwoM",
+      "idx": 0,
+      "result": "L",
+      "rating": 0,
+      "note": "",
+      "team": "empoleon:drill_peck,hydro_cannon,waterfall/escavalier:bug_bite,drill_run,razor_shell/skarmory:air_slash,brave_bird,drill_run",
+      "oppo_team": "seismitoad:earth_power,icy_wind,mud_shot/corviknight:air_cutter,payback,sand_attack/quagsire:aqua_tail,mud_shot,stone_edge"
+    },
+    {
+      "time": 1797095404.899,
+      "set_key": "agtnb2JhdHRsZWxvZ3I5CxIEVXNlciIcS0I4U1lZcHlDNlZONWxOOHUzNWxIZFlvRTJoMgwLEgZCYXR0bGUYgICIldWPlQoM",
+      "idx": 0,
+      "result": "L",
+      "rating": 0,
+      "note": "",
+      "team": "empoleon:drill_peck,hydro_cannon,waterfall/escavalier:bug_bite,drill_run,razor_shell/skarmory:air_slash,brave_bird,drill_run",
+      "oppo_team": "palossand:astonish,chilling_water,earth_power/magcargo:heat_wave,incinerate,rock_tomb/stunfisk:discharge,mud_bomb,thunder_shock"
+    },
+    {
+      "time": 1797095222.729,
+      "set_key": "agtnb2JhdHRsZWxvZ3I5CxIEVXNlciIcS0I4U1lZcHlDNlZONWxOOHUzNWxIZFlvRTJoMgwLEgZCYXR0bGUYgICIpaCSmAkM",
+      "idx": 0,
+      "result": "W",
+      "rating": 0,
+      "note": "",
+      "team": "empoleon:drill_peck,hydro_cannon,waterfall/escavalier:bug_bite,drill_run,razor_shell/skarmory:air_slash,brave_bird,drill_run",
+      "oppo_team": "stunfisk_galarian:earthquake,mud_shot,rock_slide/crustle:fury_cutter,rock_wrecker,x_scissor/bisharp:dark_pulse,iron_head,snarl"
+    },
+    {
+      "time": 1797095116.134,
+      "set_key": "agtnb2JhdHRsZWxvZ3I5CxIEVXNlciIcS0I4U1lZcHlDNlZONWxOOHUzNWxIZFlvRTJoMgwLEgZCYXR0bGUYgICIxZ3phwoM",
+      "idx": 0,
+      "result": "W",
+      "rating": 0,
+      "note": "",
+      "team": "empoleon:drill_peck,hydro_cannon,waterfall/escavalier:bug_bite,drill_run,razor_shell/skarmory:air_slash,brave_bird,drill_run",
+      "oppo_team": "abomasnow:energy_ball,powder_snow,weather_ball_ice/nidoking:avalanche,earth_power,poison_sting/lapras:psywave,skull_bash,sparkling_aria"
+    },
+    {
+      "time": 1797094923.688,
+      "set_key": "agtnb2JhdHRsZWxvZ3I5CxIEVXNlciIcS0I4U1lZcHlDNlZONWxOOHUzNWxIZFlvRTJoMgwLEgZCYXR0bGUYgICI5bnngQoM",
+      "idx": 0,
+      "result": "W",
+      "rating": 0,
+      "note": "",
+      "team": "empoleon:drill_peck,hydro_cannon,waterfall/escavalier:bug_bite,drill_run,razor_shell/skarmory:air_slash,brave_bird,drill_run",
+      "oppo_team": "kabutops:aqua_jet,fury_cutter,stone_edge/gastrodon:body_slam,earth_power,mud_slap/sandslash_alolan:drill_run,ice_punch,powder_snow"
+    },
+    {
+      "time": 1797094763.102,
+      "set_key": "agtnb2JhdHRsZWxvZ3I5CxIEVXNlciIcS0I4U1lZcHlDNlZONWxOOHUzNWxIZFlvRTJoMgwLEgZCYXR0bGUYgICIxYi6hQoM",
+      "idx": 0,
+      "result": "W",
+      "rating": 0,
+      "note": "",
+      "team": "empoleon:drill_peck,hydro_cannon,waterfall/escavalier:bug_bite,drill_run,razor_shell/skarmory:air_slash,brave_bird,drill_run",
+      "oppo_team": "dewgong:drill_run,ice_shard,icy_wind/swampert_shadow:earthquake,hydro_cannon,mud_shot/lucario:aura_sphere,blaze_kick,force_palm"
+    },
+    {
+      "time": 1797078148.849,
+      "set_key": "agtnb2JhdHRsZWxvZ3I5CxIEVXNlciIcZU5tNmtTV1JNOU5uRVBpeWV3V3o5YVVDc2FRMgwLEgZCYXR0bGUYgICI5bOYggoM",
+      "idx": 0,
+      "result": "W",
+      "rating": 0,
+      "note": "",
+      "team": "dewgong:drill_run,ice_shard,icy_wind/lucario:aura_sphere,blaze_kick,force_palm/doublade:iron_head,sacred_sword,shadow_claw",
+      "oppo_team": "gastrodon:body_slam,earth_power,mud_slap/diggersby:dig,fire_punch,mud_shot/corviknight:air_cutter,payback,sand_attack"
+    },
+    {
+      "time": 1797078148.849,
+      "set_key": "agtnb2JhdHRsZWxvZ3I5CxIEVXNlciIcZU5tNmtTV1JNOU5uRVBpeWV3V3o5YVVDc2FRMgwLEgZCYXR0bGUYgICI5bOYggoM",
+      "idx": 1,
+      "result": "L",
+      "rating": 0,
+      "note": "",
+      "team": "dewgong:drill_run,ice_shard,icy_wind/lucario:aura_sphere,blaze_kick,force_palm/doublade:iron_head,sacred_sword,shadow_claw",
+      "oppo_team": "escavalier:bug_bite,drill_run,razor_shell/marowak_shadow:bone_club,mud_slap,rock_slide/?:"
+    },
+    {
+      "time": 1797078148.849,
+      "set_key": "agtnb2JhdHRsZWxvZ3I5CxIEVXNlciIcZU5tNmtTV1JNOU5uRVBpeWV3V3o5YVVDc2FRMgwLEgZCYXR0bGUYgICI5bOYggoM",
+      "idx": 2,
+      "result": "W",
+      "rating": 0,
+      "note": "",
+      "team": "dewgong:drill_run,ice_shard,icy_wind/lucario:aura_sphere,blaze_kick,force_palm/doublade:iron_head,sacred_sword,shadow_claw",
+      "oppo_team": "mawile_shadow:fairy_wind,iron_head,vice_grip/aegislash_shield:aegislash_charge_psycho_cut,gyro_ball,shadow_ball/sealeo:body_slam,powder_snow,surf"
+    },
+    {
+      "time": 1797078148.849,
+      "set_key": "agtnb2JhdHRsZWxvZ3I5CxIEVXNlciIcZU5tNmtTV1JNOU5uRVBpeWV3V3o5YVVDc2FRMgwLEgZCYXR0bGUYgICI5bOYggoM",
+      "idx": 3,
+      "result": "W",
+      "rating": 0,
+      "note": "",
+      "team": "dewgong:drill_run,ice_shard,icy_wind/lucario:aura_sphere,blaze_kick,force_palm/doublade:iron_head,sacred_sword,shadow_claw",
+      "oppo_team": "swampert_shadow:earthquake,hydro_cannon,mud_shot/ninetales_alolan:chilling_water,powder_snow,weather_ball_ice/diggersby:dig,fire_punch,mud_shot"
+    },
+    {
+      "time": 1797069416.06,
+      "set_key": "agtnb2JhdHRsZWxvZ3I5CxIEVXNlciIcdXhsRXRsdzFvZWFObE5sSWFHbzF5VkY2WERTMgwLEgZCYXR0bGUYgICIpYW7jQoM",
+      "idx": 0,
+      "result": "L",
+      "rating": 2300,
+      "note": "",
+      "team": "dewgong:drill_run,ice_shard,icy_wind/lucario:aura_sphere,blaze_kick,force_palm/doublade:iron_head,sacred_sword,shadow_claw",
+      "oppo_team": "camerupt_shadow:earth_power,incinerate,rock_tomb/corviknight:air_cutter,payback,sand_attack/ferrothorn:bullet_seed,power_whip,thunder"
+    },
+    {
+      "time": 1797069126.789,
+      "set_key": "agtnb2JhdHRsZWxvZ3I5CxIEVXNlciIcdXhsRXRsdzFvZWFObE5sSWFHbzF5VkY2WERTMgwLEgZCYXR0bGUYgICI5dOPnQoM",
+      "idx": 0,
+      "result": "L",
+      "rating": 2300,
+      "note": "",
+      "team": "dewgong:drill_run,ice_shard,icy_wind/lucario:aura_sphere,blaze_kick,force_palm/doublade:iron_head,sacred_sword,shadow_claw",
+      "oppo_team": "lucario:aura_sphere,blaze_kick,force_palm/swampert:earthquake,hydro_cannon,mud_shot/whiscash_shadow:mud_bomb,mud_shot,scald"
+    },
+    {
+      "time": 1797068818.153,
+      "set_key": "agtnb2JhdHRsZWxvZ3I5CxIEVXNlciIcdXhsRXRsdzFvZWFObE5sSWFHbzF5VkY2WERTMgwLEgZCYXR0bGUYgICI5b-LigoM",
+      "idx": 0,
+      "result": "W",
+      "rating": 2300,
+      "note": "",
+      "team": "dewgong:drill_run,ice_shard,icy_wind/lucario:aura_sphere,blaze_kick,force_palm/doublade:iron_head,sacred_sword,shadow_claw",
+      "oppo_team": "swampert:earthquake,hydro_cannon,mud_shot/camerupt_shadow:earth_power,incinerate,rock_tomb/ferrothorn:bullet_seed,power_whip,thunder"
+    },
+    {
+      "time": 1797068710.574,
+      "set_key": "agtnb2JhdHRsZWxvZ3I5CxIEVXNlciIcdXhsRXRsdzFvZWFObE5sSWFHbzF5VkY2WERTMgwLEgZCYXR0bGUYgICI5crskgkM",
+      "idx": 0,
+      "result": "W",
+      "rating": 2300,
+      "note": "",
+      "team": "dewgong:drill_run,ice_shard,icy_wind/lucario:aura_sphere,blaze_kick,force_palm/doublade:iron_head,sacred_sword,shadow_claw",
+      "oppo_team": "quagsire_shadow:aqua_tail,mud_shot,stone_edge/doublade:iron_head,sacred_sword,shadow_claw/wormadam_trash:bug_buzz,iron_head,sucker_punch"
+    },
+    {
+      "time": 1797068406.705,
+      "set_key": "agtnb2JhdHRsZWxvZ3I5CxIEVXNlciIcdXhsRXRsdzFvZWFObE5sSWFHbzF5VkY2WERTMgwLEgZCYXR0bGUYgICIleebkwoM",
+      "idx": 0,
+      "result": "W",
+      "rating": 2300,
+      "note": "waterfall",
+      "team": "dewgong:drill_run,ice_shard,icy_wind/lucario:aura_sphere,blaze_kick,force_palm/doublade:iron_head,sacred_sword,shadow_claw",
+      "oppo_team": "empoleon:drill_peck,hydro_cannon,waterfall/corviknight:air_cutter,payback,sand_attack/quagsire:aqua_tail,mud_shot,stone_edge"
+    },
+    {
+      "time": 1797068102.259,
+      "set_key": "agtnb2JhdHRsZWxvZ3I5CxIEVXNlciIcdXhsRXRsdzFvZWFObE5sSWFHbzF5VkY2WERTMgwLEgZCYXR0bGUYgICIhbO-jQoM",
+      "idx": 0,
+      "result": "D",
+      "rating": 2300,
+      "note": "could have won if i'd thrown a final move with lucario instead of farming",
+      "team": "dewgong:drill_run,ice_shard,icy_wind/lucario:aura_sphere,blaze_kick,force_palm/doublade:iron_head,sacred_sword,shadow_claw",
+      "oppo_team": "swampert_shadow:earthquake,hydro_cannon,mud_shot/corviknight:air_cutter,payback,sand_attack/lucario:aura_sphere,blaze_kick,force_palm"
+    },
+    {
+      "time": 1797067868.056,
+      "set_key": "agtnb2JhdHRsZWxvZ3I5CxIEVXNlciIcdXhsRXRsdzFvZWFObE5sSWFHbzF5VkY2WERTMgwLEgZCYXR0bGUYgICI5crskgoM",
+      "idx": 0,
+      "result": "L",
+      "rating": 2300,
+      "note": "",
+      "team": "dewgong:drill_run,ice_shard,icy_wind/lucario:aura_sphere,blaze_kick,force_palm/doublade:iron_head,sacred_sword,shadow_claw",
+      "oppo_team": "corviknight:air_cutter,payback,sand_attack/kingambit:iron_head,kowtow_cleave,low_kick/quagsire_shadow:aqua_tail,mud_shot,stone_edge"
+    },
+    {
+      "time": 1797067559.511,
+      "set_key": "agtnb2JhdHRsZWxvZ3I5CxIEVXNlciIcdXhsRXRsdzFvZWFObE5sSWFHbzF5VkY2WERTMgwLEgZCYXR0bGUYgICIlefNggoM",
+      "idx": 0,
+      "result": "W",
+      "rating": 2300,
+      "note": "",
+      "team": "dewgong:drill_run,ice_shard,icy_wind/lucario:aura_sphere,blaze_kick,force_palm/doublade:iron_head,sacred_sword,shadow_claw",
+      "oppo_team": "lapras:psywave,skull_bash,sparkling_aria/quagsire_shadow:aqua_tail,mud_shot,stone_edge/corviknight:air_cutter,payback,sand_attack"
+    },
+    {
+      "time": 1797067285.53,
+      "set_key": "agtnb2JhdHRsZWxvZ3I5CxIEVXNlciIcdXhsRXRsdzFvZWFObE5sSWFHbzF5VkY2WERTMgwLEgZCYXR0bGUYgICIxfDOjgoM",
+      "idx": 0,
+      "result": "W",
+      "rating": 2300,
+      "note": "",
+      "team": "dewgong:drill_run,ice_shard,icy_wind/lucario:aura_sphere,blaze_kick,force_palm/doublade:iron_head,sacred_sword,shadow_claw",
+      "oppo_team": "abomasnow_shadow:energy_ball,powder_snow,weather_ball_ice/gastrodon:body_slam,earth_power,mud_slap/melmetal:double_iron_bash,dynamic_punch,thunder_shock"
+    },
+    {
+      "time": 1797067173.952,
+      "set_key": "agtnb2JhdHRsZWxvZ3I5CxIEVXNlciIcdXhsRXRsdzFvZWFObE5sSWFHbzF5VkY2WERTMgwLEgZCYXR0bGUYgICI5b-VkwoM",
+      "idx": 0,
+      "result": "L",
+      "rating": 2300,
+      "note": "let opposing doublade win mirror switch with iron head",
+      "team": "dewgong:drill_run,ice_shard,icy_wind/lucario:aura_sphere,blaze_kick,force_palm/doublade:iron_head,sacred_sword,shadow_claw",
+      "oppo_team": "walrein:earthquake,icicle_spear,powder_snow/doublade:iron_head,sacred_sword,shadow_claw/solrock:psywave,rock_slide,weather_ball_fire"
+    },
+    {
+      "time": 1797029735.785,
+      "set_key": "agtnb2JhdHRsZWxvZ3I5CxIEVXNlciIcdXhsRXRsdzFvZWFObE5sSWFHbzF5VkY2WERTMgwLEgZCYXR0bGUYgICIpcDVnwkM",
+      "idx": 0,
+      "result": "L",
+      "rating": 2300,
+      "note": "",
+      "team": "dewgong:drill_run,ice_shard,icy_wind/lucario:aura_sphere,blaze_kick,force_palm/doublade:iron_head,sacred_sword,shadow_claw",
+      "oppo_team": "lucario:aura_sphere,blaze_kick,force_palm/quagsire_shadow:aqua_tail,mud_shot,stone_edge/abomasnow_shadow:energy_ball,powder_snow,weather_ball_ice"
+    },
+    {
+      "time": 1797029595.037,
+      "set_key": "agtnb2JhdHRsZWxvZ3I5CxIEVXNlciIccHRyUk1sNnljMGg5R2NzSW5NeDRpSnhmNTk2MwwLEgZCYXR0bGUYgICIxfDSlwoM",
+      "idx": 0,
+      "result": "L",
+      "rating": 0,
+      "note": "",
+      "team": "swampert:earthquake,hydro_cannon,mud_shot/melmetal:double_iron_bash,dynamic_punch,thunder_shock/wormadam_trash:bug_buzz,iron_head,sucker_punch",
+      "oppo_team": "tinkaton:bulldoze,fairy_wind,gigaton_hammer/whiscash:mud_bomb,mud_shot,scald/camerupt:earth_power,incinerate,rock_tomb"
+    },
+    {
+      "time": 1797029586.029,
+      "set_key": "agtnb2JhdHRsZWxvZ3I5CxIEVXNlciIcdXhsRXRsdzFvZWFObE5sSWFHbzF5VkY2WERTMgwLEgZCYXR0bGUYgICIpYekmQoM",
+      "idx": 0,
+      "result": "W",
+      "rating": 2300,
+      "note": "",
+      "team": "dewgong:drill_run,ice_shard,icy_wind/lucario:aura_sphere,blaze_kick,force_palm/doublade:iron_head,sacred_sword,shadow_claw",
+      "oppo_team": "whiscash:mud_bomb,mud_shot,scald/avalugg:avalanche,chilling_water,ice_fang/jirachi:aura_sphere,confusion,doom_desire"
+    },
+    {
+      "time": 1797029379.874,
+      "set_key": "agtnb2JhdHRsZWxvZ3I5CxIEVXNlciIcdXhsRXRsdzFvZWFObE5sSWFHbzF5VkY2WERTMgwLEgZCYXR0bGUYgICIpcDVnwoM",
+      "idx": 0,
+      "result": "L",
+      "rating": 2300,
+      "note": "",
+      "team": "dewgong:drill_run,ice_shard,icy_wind/lucario:aura_sphere,blaze_kick,force_palm/doublade:iron_head,sacred_sword,shadow_claw",
+      "oppo_team": "doublade:iron_head,sacred_sword,shadow_claw/swampert:earthquake,hydro_cannon,mud_shot/quagsire_shadow:aqua_tail,mud_shot,stone_edge"
+    },
+    {
+      "time": 1797029359.596,
+      "set_key": "agtnb2JhdHRsZWxvZ3I5CxIEVXNlciIccHRyUk1sNnljMGg5R2NzSW5NeDRpSnhmNTk2MwwLEgZCYXR0bGUYgICI-Zm_ggoM",
+      "idx": 0,
+      "result": "W",
+      "rating": 0,
+      "note": "",
+      "team": "swampert:earthquake,hydro_cannon,mud_shot/melmetal:double_iron_bash,dynamic_punch,thunder_shock/wormadam_trash:bug_buzz,iron_head,sucker_punch",
+      "oppo_team": "quagsire:aqua_tail,mud_shot,stone_edge/lapras:psywave,skull_bash,sparkling_aria/gastrodon:body_slam,earth_power,mud_slap"
+    },
+    {
+      "time": 1797029161.348,
+      "set_key": "agtnb2JhdHRsZWxvZ3I5CxIEVXNlciIcdXhsRXRsdzFvZWFObE5sSWFHbzF5VkY2WERTMgwLEgZCYXR0bGUYgICIlazijwoM",
+      "idx": 0,
+      "result": "",
+      "rating": 2200,
+      "note": "",
+      "team": "dewgong:drill_run,ice_shard,icy_wind/lucario:aura_sphere,blaze_kick,force_palm/doublade:iron_head,sacred_sword,shadow_claw",
+      "oppo_team": "froslass_shadow:avalanche,powder_snow,triple_axel/camerupt_shadow:earth_power,incinerate,rock_tomb/corviknight:air_cutter,payback,sand_attack"
+    },
+    {
+      "time": 1797029122.463,
+      "set_key": "agtnb2JhdHRsZWxvZ3I5CxIEVXNlciIccHRyUk1sNnljMGg5R2NzSW5NeDRpSnhmNTk2MwwLEgZCYXR0bGUYgICIhbPqlAoM",
+      "idx": 0,
+      "result": "L",
+      "rating": 0,
+      "note": "",
+      "team": "swampert:earthquake,hydro_cannon,mud_shot/melmetal:double_iron_bash,dynamic_punch,thunder_shock/wormadam_trash:bug_buzz,iron_head,sucker_punch",
+      "oppo_team": "quagsire_shadow:aqua_tail,mud_shot,stone_edge/melmetal:double_iron_bash,dynamic_punch,thunder_shock/lucario:aura_sphere,blaze_kick,force_palm"
+    },
+    {
+      "time": 1797028986.413,
+      "set_key": "agtnb2JhdHRsZWxvZ3I5CxIEVXNlciIcdXhsRXRsdzFvZWFObE5sSWFHbzF5VkY2WERTMgwLEgZCYXR0bGUYgICIldbnmAsM",
+      "idx": 0,
+      "result": "L",
+      "rating": 2200,
+      "note": "got caught",
+      "team": "dewgong:drill_run,ice_shard,icy_wind/lucario:aura_sphere,blaze_kick,force_palm/doublade:iron_head,sacred_sword,shadow_claw",
+      "oppo_team": "cetitan:icicle_spear,powder_snow,super_power/quagsire_shadow:aqua_tail,mud_shot,stone_edge/doublade:iron_head,sacred_sword,shadow_claw"
+    },
+    {
+      "time": 1797028925.846,
+      "set_key": "agtnb2JhdHRsZWxvZ3I5CxIEVXNlciIccHRyUk1sNnljMGg5R2NzSW5NeDRpSnhmNTk2MwwLEgZCYXR0bGUYgICIxeKrggoM",
+      "idx": 0,
+      "result": "W",
+      "rating": 0,
+      "note": "",
+      "team": "swampert:earthquake,hydro_cannon,mud_shot/melmetal:double_iron_bash,dynamic_punch,thunder_shock/wormadam_trash:bug_buzz,iron_head,sucker_punch",
+      "oppo_team": "quagsire_shadow:aqua_tail,mud_shot,stone_edge/bastiodon:flamethrower,smack_down,stone_edge/walrein:earthquake,icicle_spear,powder_snow"
+    },
+    {
+      "time": 1797028732.202,
+      "set_key": "agtnb2JhdHRsZWxvZ3I5CxIEVXNlciIcdXhsRXRsdzFvZWFObE5sSWFHbzF5VkY2WERTMgwLEgZCYXR0bGUYgICIpcChjgoM",
+      "idx": 0,
+      "result": "W",
+      "rating": 2200,
+      "note": "",
+      "team": "dewgong:drill_run,ice_shard,icy_wind/lucario:aura_sphere,blaze_kick,force_palm/doublade:iron_head,sacred_sword,shadow_claw",
+      "oppo_team": "froslass_shadow:avalanche,powder_snow,triple_axel/corviknight:air_cutter,payback,sand_attack/lucario:aura_sphere,blaze_kick,force_palm"
+    },
+    {
+      "time": 1797028707.84,
+      "set_key": "agtnb2JhdHRsZWxvZ3I5CxIEVXNlciIccHRyUk1sNnljMGg5R2NzSW5NeDRpSnhmNTk2MwwLEgZCYXR0bGUYgICIlee8lQoM",
+      "idx": 0,
+      "result": "W",
+      "rating": 0,
+      "note": "",
+      "team": "swampert:earthquake,hydro_cannon,mud_shot/melmetal:double_iron_bash,dynamic_punch,thunder_shock/wormadam_trash:bug_buzz,iron_head,sucker_punch",
+      "oppo_team": "seismitoad:earth_power,icy_wind,mud_shot/arctibax:avalanche,dragon_breath,dragon_claw/gastrodon:body_slam,earth_power,mud_slap"
+    },
+    {
+      "time": 1797028553.385,
+      "set_key": "agtnb2JhdHRsZWxvZ3I5CxIEVXNlciIcdXhsRXRsdzFvZWFObE5sSWFHbzF5VkY2WERTMgwLEgZCYXR0bGUYgICIpea4mAoM",
+      "idx": 0,
+      "result": "W",
+      "rating": 2200,
+      "note": "",
+      "team": "dewgong:drill_run,ice_shard,icy_wind/lucario:aura_sphere,blaze_kick,force_palm/doublade:iron_head,sacred_sword,shadow_claw",
+      "oppo_team": "camerupt_shadow:earth_power,incinerate,rock_tomb/ferrothorn:bullet_seed,power_whip,thunder/abomasnow_shadow:energy_ball,powder_snow,weather_ball_ice"
+    },
+    {
+      "time": 1797028388.039,
+      "set_key": "agtnb2JhdHRsZWxvZ3I5CxIEVXNlciIcdXhsRXRsdzFvZWFObE5sSWFHbzF5VkY2WERTMgwLEgZCYXR0bGUYgICIpaaviQoM",
+      "idx": 0,
+      "result": "W",
+      "rating": 2200,
+      "note": "",
+      "team": "dewgong:drill_run,ice_shard,icy_wind/lucario:aura_sphere,blaze_kick,force_palm/doublade:iron_head,sacred_sword,shadow_claw",
+      "oppo_team": "seismitoad:earth_power,icy_wind,mud_shot/doublade:iron_head,sacred_sword,shadow_claw/ferrothorn:bullet_seed,power_whip,thunder"
+    },
+    {
+      "time": 1797027015.767,
+      "set_key": "agtnb2JhdHRsZWxvZ3I5CxIEVXNlciIcdXhsRXRsdzFvZWFObE5sSWFHbzF5VkY2WERTMgwLEgZCYXR0bGUYgICIlefohAoM",
+      "idx": 0,
+      "result": "W",
+      "rating": 2200,
+      "note": "",
+      "team": "dewgong:drill_run,ice_shard,icy_wind/lucario:aura_sphere,blaze_kick,force_palm/doublade:iron_head,sacred_sword,shadow_claw",
+      "oppo_team": "abomasnow:energy_ball,powder_snow,weather_ball_ice/corviknight:air_cutter,payback,sand_attack/swampert:earthquake,hydro_cannon,mud_shot"
+    },
+    {
+      "time": 1797026888.799,
+      "set_key": "agtnb2JhdHRsZWxvZ3I5CxIEVXNlciIcdXhsRXRsdzFvZWFObE5sSWFHbzF5VkY2WERTMgwLEgZCYXR0bGUYgICI5dP0iAkM",
+      "idx": 0,
+      "result": "W",
+      "rating": 2200,
+      "note": "",
+      "team": "dewgong:drill_run,ice_shard,icy_wind/lucario:aura_sphere,blaze_kick,force_palm/doublade:iron_head,sacred_sword,shadow_claw",
+      "oppo_team": "swampert_shadow:earthquake,hydro_cannon,mud_shot/forretress:bug_bite,rock_tomb,sand_tomb/lucario:aura_sphere,blaze_kick,force_palm"
+    },
+    {
+      "time": 1797022860.872,
+      "set_key": "agtnb2JhdHRsZWxvZ3I5CxIEVXNlciIccHRyUk1sNnljMGg5R2NzSW5NeDRpSnhmNTk2MwwLEgZCYXR0bGUYgICIxfCkhgoM",
+      "idx": 0,
+      "result": "L",
+      "rating": 0,
+      "note": "",
+      "team": "swampert:earthquake,hydro_cannon,mud_shot/melmetal:double_iron_bash,dynamic_punch,thunder_shock/wormadam_trash:bug_buzz,iron_head,sucker_punch",
+      "oppo_team": "corviknight:air_cutter,payback,sand_attack/diggersby:dig,fire_punch,mud_shot/swampert_shadow:earthquake,hydro_cannon,mud_shot"
+    },
+    {
+      "time": 1797021369.758,
+      "set_key": "agtnb2JhdHRsZWxvZ3I5CxIEVXNlciIcbmw5NXhTV2duUlVuZjFxNG5BS1dES1lSTlh2MgwLEgZCYXR0bGUYgICIlZXWmgoM",
+      "idx": 0,
+      "result": "W",
+      "rating": 2100,
+      "note": "",
+      "team": "swampert:earthquake,hydro_cannon,mud_shot/quagsire_shadow:aqua_tail,mud_shot,stone_edge/aegislash_shield:aegislash_charge_psycho_cut,gyro_ball,shadow_ball",
+      "oppo_team": "gligar:dig,fury_cutter,night_slash/walrein:earthquake,icicle_spear,powder_snow/lapras:psywave,skull_bash,sparkling_aria"
+    },
+    {
+      "time": 1797020770.596,
+      "set_key": "agtnb2JhdHRsZWxvZ3I5CxIEVXNlciIcbmw5NXhTV2duUlVuZjFxNG5BS1dES1lSTlh2MgwLEgZCYXR0bGUYgICI5biwnQoM",
+      "idx": 0,
+      "result": "W",
+      "rating": 2100,
+      "note": "",
+      "team": "swampert:earthquake,hydro_cannon,mud_shot/quagsire_shadow:aqua_tail,mud_shot,stone_edge/aegislash_shield:aegislash_charge_psycho_cut,gyro_ball,shadow_ball",
+      "oppo_team": "lucario:aura_sphere,blaze_kick,force_palm/quagsire_shadow:aqua_tail,mud_shot,stone_edge/magcargo:heat_wave,incinerate,rock_tomb"
+    },
+    {
+      "time": 1797020604.926,
+      "set_key": "agtnb2JhdHRsZWxvZ3I5CxIEVXNlciIcbmw5NXhTV2duUlVuZjFxNG5BS1dES1lSTlh2MgwLEgZCYXR0bGUYgICI-ZnhlQkM",
+      "idx": 0,
+      "result": "L",
+      "rating": 2100,
+      "note": "",
+      "team": "swampert:earthquake,hydro_cannon,mud_shot/quagsire_shadow:aqua_tail,mud_shot,stone_edge/aegislash_shield:aegislash_charge_psycho_cut,gyro_ball,shadow_ball",
+      "oppo_team": "toedscruel:earth_power,mud_slap,seed_bomb/walrein:earthquake,icicle_spear,powder_snow/coalossal:fire_spin,flame_charge,rock_slide"
+    },
+    {
+      "time": 1797020083.732,
+      "set_key": "agtnb2JhdHRsZWxvZ3I5CxIEVXNlciIcbmw5NXhTV2duUlVuZjFxNG5BS1dES1lSTlh2MgwLEgZCYXR0bGUYgICI-ZmrnQoM",
+      "idx": 0,
+      "result": "L",
+      "rating": 2100,
+      "note": "",
+      "team": "swampert:earthquake,hydro_cannon,mud_shot/quagsire_shadow:aqua_tail,mud_shot,stone_edge/aegislash_shield:aegislash_charge_psycho_cut,gyro_ball,shadow_ball",
+      "oppo_team": "lucario:aura_sphere,blaze_kick,force_palm/toedscruel:earth_power,mud_slap,seed_bomb/melmetal:double_iron_bash,dynamic_punch,thunder_shock"
+    },
+    {
+      "time": 1797019904.995,
+      "set_key": "agtnb2JhdHRsZWxvZ3I5CxIEVXNlciIcbmw5NXhTV2duUlVuZjFxNG5BS1dES1lSTlh2MgwLEgZCYXR0bGUYgICI5djnjAoM",
+      "idx": 0,
+      "result": "L",
+      "rating": 2100,
+      "note": "",
+      "team": "swampert:earthquake,hydro_cannon,mud_shot/quagsire_shadow:aqua_tail,mud_shot,stone_edge/aegislash_shield:aegislash_charge_psycho_cut,gyro_ball,shadow_ball",
+      "oppo_team": "seismitoad:earth_power,icy_wind,mud_shot/abomasnow_shadow:energy_ball,powder_snow,weather_ball_ice/doublade:iron_head,sacred_sword,shadow_claw"
+    },
+    {
+      "time": 1797019617.89,
+      "set_key": "agtnb2JhdHRsZWxvZ3I5CxIEVXNlciIcbmw5NXhTV2duUlVuZjFxNG5BS1dES1lSTlh2MgwLEgZCYXR0bGUYgICIhbOQmAoM",
+      "idx": 0,
+      "result": "W",
+      "rating": 2100,
+      "note": "",
+      "team": "swampert:earthquake,hydro_cannon,mud_shot/quagsire_shadow:aqua_tail,mud_shot,stone_edge/aegislash_shield:aegislash_charge_psycho_cut,gyro_ball,shadow_ball",
+      "oppo_team": "empoleon:drill_peck,hydro_cannon,waterfall/seismitoad:earth_power,icy_wind,mud_shot/froslass:powder_snow,shadow_ball,triple_axel"
+    },
+    {
+      "time": 1797019453.903,
+      "set_key": "agtnb2JhdHRsZWxvZ3I5CxIEVXNlciIcbmw5NXhTV2duUlVuZjFxNG5BS1dES1lSTlh2MgwLEgZCYXR0bGUYgICIpcC6lwoM",
+      "idx": 0,
+      "result": "W",
+      "rating": 2100,
+      "note": "",
+      "team": "swampert:earthquake,hydro_cannon,mud_shot/quagsire_shadow:aqua_tail,mud_shot,stone_edge/aegislash_shield:aegislash_charge_psycho_cut,gyro_ball,shadow_ball",
+      "oppo_team": "camerupt:earth_power,incinerate,rock_tomb/swampert:earthquake,hydro_cannon,mud_shot/ferrothorn:bullet_seed,power_whip,thunder"
+    },
+    {
+      "time": 1797019259.599,
+      "set_key": "agtnb2JhdHRsZWxvZ3I5CxIEVXNlciIcbmw5NXhTV2duUlVuZjFxNG5BS1dES1lSTlh2MgwLEgZCYXR0bGUYgICIpYWCiQoM",
+      "idx": 0,
+      "result": "L",
+      "rating": 2100,
+      "note": "",
+      "team": "swampert:earthquake,hydro_cannon,mud_shot/quagsire_shadow:aqua_tail,mud_shot,stone_edge/aegislash_shield:aegislash_charge_psycho_cut,gyro_ball,shadow_ball",
+      "oppo_team": "quagsire_shadow:aqua_tail,mud_shot,stone_edge/camerupt_shadow:earth_power,incinerate,rock_tomb/abomasnow_shadow:energy_ball,powder_snow,weather_ball_ice"
+    },
+    {
+      "time": 1797019018.544,
+      "set_key": "agtnb2JhdHRsZWxvZ3I5CxIEVXNlciIcbmw5NXhTV2duUlVuZjFxNG5BS1dES1lSTlh2MgwLEgZCYXR0bGUYgICIhdOHiQoM",
+      "idx": 0,
+      "result": "L",
+      "rating": 2100,
+      "note": "",
+      "team": "swampert:earthquake,hydro_cannon,mud_shot/quagsire_shadow:aqua_tail,mud_shot,stone_edge/aegislash_shield:aegislash_charge_psycho_cut,gyro_ball,shadow_ball",
+      "oppo_team": "walrein_shadow:earthquake,icicle_spear,powder_snow/escavalier_shadow:bug_bite,drill_run,razor_shell/?:"
+    },
+    {
+      "time": 1797018882.542,
+      "set_key": "agtnb2JhdHRsZWxvZ3I5CxIEVXNlciIcbmw5NXhTV2duUlVuZjFxNG5BS1dES1lSTlh2MgwLEgZCYXR0bGUYgICIlbaVgwoM",
+      "idx": 0,
+      "result": "W",
+      "rating": 2100,
+      "note": "",
+      "team": "swampert:earthquake,hydro_cannon,mud_shot/quagsire_shadow:aqua_tail,mud_shot,stone_edge/aegislash_shield:aegislash_charge_psycho_cut,gyro_ball,shadow_ball",
+      "oppo_team": "diggersby:dig,fire_punch,mud_shot/empoleon:drill_peck,hydro_cannon,waterfall/corviknight:air_cutter,payback,sand_attack"
+    },
+    {
+      "time": 1797018616.67,
+      "set_key": "agtnb2JhdHRsZWxvZ3I5CxIEVXNlciIcbmw5NXhTV2duUlVuZjFxNG5BS1dES1lSTlh2MgwLEgZCYXR0bGUYgICIxeK1nQoM",
+      "idx": 0,
+      "result": "L",
+      "rating": 2100,
+      "note": "",
+      "team": "swampert:earthquake,hydro_cannon,mud_shot/quagsire_shadow:aqua_tail,mud_shot,stone_edge/aegislash_shield:aegislash_charge_psycho_cut,gyro_ball,shadow_ball",
+      "oppo_team": "torterra:frenzy_plant,mud_slap,sand_tomb/melmetal:double_iron_bash,dynamic_punch,thunder_shock/empoleon:drill_peck,hydro_cannon,waterfall"
+    },
+    {
+      "time": 1797018382.798,
+      "set_key": "agtnb2JhdHRsZWxvZ3I5CxIEVXNlciIcbmw5NXhTV2duUlVuZjFxNG5BS1dES1lSTlh2MgwLEgZCYXR0bGUYgICI5dOqmQoM",
+      "idx": 0,
+      "result": "W",
+      "rating": 2100,
+      "note": "",
+      "team": "swampert:earthquake,hydro_cannon,mud_shot/quagsire_shadow:aqua_tail,mud_shot,stone_edge/aegislash_shield:aegislash_charge_psycho_cut,gyro_ball,shadow_ball",
+      "oppo_team": "corviknight:air_cutter,payback,sand_attack/empoleon:drill_peck,hydro_cannon,waterfall/lucario:aura_sphere,blaze_kick,force_palm"
+    },
+    {
+      "time": 1797018187.011,
+      "set_key": "agtnb2JhdHRsZWxvZ3I5CxIEVXNlciIcbmw5NXhTV2duUlVuZjFxNG5BS1dES1lSTlh2MgwLEgZCYXR0bGUYgICIpfT0pwkM",
+      "idx": 0,
+      "result": "W",
+      "rating": 2100,
+      "note": "",
+      "team": "swampert:earthquake,hydro_cannon,mud_shot/quagsire_shadow:aqua_tail,mud_shot,stone_edge/aegislash_shield:aegislash_charge_psycho_cut,gyro_ball,shadow_ball",
+      "oppo_team": "whiscash:mud_bomb,mud_shot,scald/corviknight:air_cutter,payback,sand_attack/magcargo:heat_wave,incinerate,rock_tomb"
+    },
+    {
+      "time": 1797017969.857,
+      "set_key": "agtnb2JhdHRsZWxvZ3I5CxIEVXNlciIcbmw5NXhTV2duUlVuZjFxNG5BS1dES1lSTlh2MgwLEgZCYXR0bGUYgICIpYXYkAoM",
+      "idx": 0,
+      "result": "W",
+      "rating": 2100,
+      "note": "",
+      "team": "swampert:earthquake,hydro_cannon,mud_shot/quagsire_shadow:aqua_tail,mud_shot,stone_edge/aegislash_shield:aegislash_charge_psycho_cut,gyro_ball,shadow_ball",
+      "oppo_team": "swampert_shadow:earthquake,hydro_cannon,mud_shot/corviknight:air_cutter,payback,sand_attack/stunfisk_galarian:earthquake,mud_shot,rock_slide"
+    },
+    {
+      "time": 1797017744.852,
+      "set_key": "agtnb2JhdHRsZWxvZ3I5CxIEVXNlciIcbmw5NXhTV2duUlVuZjFxNG5BS1dES1lSTlh2MgwLEgZCYXR0bGUYgICIpcDshgoM",
+      "idx": 0,
+      "result": "W",
+      "rating": 2100,
+      "note": "",
+      "team": "swampert:earthquake,hydro_cannon,mud_shot/quagsire_shadow:aqua_tail,mud_shot,stone_edge/aegislash_shield:aegislash_charge_psycho_cut,gyro_ball,shadow_ball",
+      "oppo_team": "camerupt_shadow:earth_power,incinerate,rock_tomb/gligar_shadow:dig,fury_cutter,night_slash/abomasnow_shadow:energy_ball,powder_snow,weather_ball_ice"
+    },
+    {
+      "time": 1797017501.831,
+      "set_key": "agtnb2JhdHRsZWxvZ3I5CxIEVXNlciIcbmw5NXhTV2duUlVuZjFxNG5BS1dES1lSTlh2MgwLEgZCYXR0bGUYgICIpfv_iAoM",
+      "idx": 0,
+      "result": "L",
+      "rating": 2000,
+      "note": "",
+      "team": "swampert:earthquake,hydro_cannon,mud_shot/quagsire_shadow:aqua_tail,mud_shot,stone_edge/aegislash_shield:aegislash_charge_psycho_cut,gyro_ball,shadow_ball",
+      "oppo_team": "swampert:earthquake,hydro_cannon,mud_shot/gastrodon:body_slam,earth_power,mud_slap/lucario:aura_sphere,blaze_kick,force_palm"
+    },
+    {
+      "time": 1797017258.576,
+      "set_key": "agtnb2JhdHRsZWxvZ3I5CxIEVXNlciIcbmw5NXhTV2duUlVuZjFxNG5BS1dES1lSTlh2MgwLEgZCYXR0bGUYgICI5amT9AgM",
+      "idx": 0,
+      "result": "W",
+      "rating": 2000,
+      "note": "",
+      "team": "swampert:earthquake,hydro_cannon,mud_shot/quagsire_shadow:aqua_tail,mud_shot,stone_edge/aegislash_shield:aegislash_charge_psycho_cut,gyro_ball,shadow_ball",
+      "oppo_team": "whiscash:mud_bomb,mud_shot,scald/ferrothorn:bullet_seed,power_whip,thunder/camerupt_shadow:earth_power,incinerate,rock_tomb"
+    },
+    {
+      "time": 1797017111.49,
+      "set_key": "agtnb2JhdHRsZWxvZ3I5CxIEVXNlciIcbmw5NXhTV2duUlVuZjFxNG5BS1dES1lSTlh2MgwLEgZCYXR0bGUYgICIpablgQoM",
+      "idx": 0,
+      "result": "L",
+      "rating": 2000,
+      "note": "",
+      "team": "swampert:earthquake,hydro_cannon,mud_shot/quagsire_shadow:aqua_tail,mud_shot,stone_edge/aegislash_shield:aegislash_charge_psycho_cut,gyro_ball,shadow_ball",
+      "oppo_team": "corviknight:air_cutter,payback,sand_attack/seismitoad:earth_power,icy_wind,mud_shot/empoleon:drill_peck,hydro_cannon,waterfall"
+    },
+    {
+      "time": 1797016861.901,
+      "set_key": "agtnb2JhdHRsZWxvZ3I5CxIEVXNlciIcbmw5NXhTV2duUlVuZjFxNG5BS1dES1lSTlh2MgwLEgZCYXR0bGUYgICI5dj9lQoM",
+      "idx": 0,
+      "result": "W",
+      "rating": 2000,
+      "note": "",
+      "team": "swampert:earthquake,hydro_cannon,mud_shot/quagsire_shadow:aqua_tail,mud_shot,stone_edge/aegislash_shield:aegislash_charge_psycho_cut,gyro_ball,shadow_ball",
+      "oppo_team": "marowak_shadow:bone_club,mud_slap,rock_slide/metang:fury_cutter,gyro_ball,psyshock/dewgong:drill_run,ice_shard,icy_wind"
+    },
+    {
+      "time": 1797016660.997,
+      "set_key": "agtnb2JhdHRsZWxvZ3I5CxIEVXNlciIcbmw5NXhTV2duUlVuZjFxNG5BS1dES1lSTlh2MgwLEgZCYXR0bGUYgICI5diZhAoM",
+      "idx": 0,
+      "result": "L",
+      "rating": 2000,
+      "note": "",
+      "team": "swampert:earthquake,hydro_cannon,mud_shot/quagsire_shadow:aqua_tail,mud_shot,stone_edge/aegislash_shield:aegislash_charge_psycho_cut,gyro_ball,shadow_ball",
+      "oppo_team": "lucario:aura_sphere,blaze_kick,force_palm/swampert:earthquake,hydro_cannon,mud_shot/quagsire_shadow:aqua_tail,mud_shot,stone_edge"
+    },
+    {
+      "time": 1797015670.194,
+      "set_key": "agtnb2JhdHRsZWxvZ3I5CxIEVXNlciIcbmw5NXhTV2duUlVuZjFxNG5BS1dES1lSTlh2MgwLEgZCYXR0bGUYgICIldbnmAkM",
+      "idx": 0,
+      "result": "W",
+      "rating": 2000,
+      "note": "",
+      "team": "swampert:earthquake,hydro_cannon,mud_shot/quagsire_shadow:aqua_tail,mud_shot,stone_edge/aegislash_shield:aegislash_charge_psycho_cut,gyro_ball,shadow_ball",
+      "oppo_team": "lapras:psywave,skull_bash,sparkling_aria/quagsire_shadow:aqua_tail,mud_shot,stone_edge/corviknight:air_cutter,payback,sand_attack"
+    },
+    {
+      "time": 1797015337.987,
+      "set_key": "agtnb2JhdHRsZWxvZ3I5CxIEVXNlciIcbmw5NXhTV2duUlVuZjFxNG5BS1dES1lSTlh2MgwLEgZCYXR0bGUYgICIxb6_iwoM",
+      "idx": 0,
+      "result": "W",
+      "rating": 2000,
+      "note": "",
+      "team": "swampert:earthquake,hydro_cannon,mud_shot/quagsire_shadow:aqua_tail,mud_shot,stone_edge/aegislash_shield:aegislash_charge_psycho_cut,gyro_ball,shadow_ball",
+      "oppo_team": "seismitoad:earth_power,icy_wind,mud_shot/cradily:bullet_seed,grass_knot,rock_slide/camerupt:earth_power,incinerate,rock_tomb"
+    },
+    {
+      "time": 1797015160.317,
+      "set_key": "agtnb2JhdHRsZWxvZ3I5CxIEVXNlciIcbmw5NXhTV2duUlVuZjFxNG5BS1dES1lSTlh2MgwLEgZCYXR0bGUYgICIpfTPkQoM",
+      "idx": 0,
+      "result": "W",
+      "rating": 2000,
+      "note": "",
+      "team": "swampert:earthquake,hydro_cannon,mud_shot/quagsire_shadow:aqua_tail,mud_shot,stone_edge/aegislash_shield:aegislash_charge_psycho_cut,gyro_ball,shadow_ball",
+      "oppo_team": "diggersby:dig,fire_punch,mud_shot/quagsire:aqua_tail,mud_shot,stone_edge/lucario:aura_sphere,blaze_kick,force_palm"
+    },
+    {
+      "time": 1797014245.316,
+      "set_key": "agtnb2JhdHRsZWxvZ3I5CxIEVXNlciIcbmw5NXhTV2duUlVuZjFxNG5BS1dES1lSTlh2MgwLEgZCYXR0bGUYgICIpcDwmwoM",
+      "idx": 0,
+      "result": "W",
+      "rating": 2000,
+      "note": "",
+      "team": "swampert:earthquake,hydro_cannon,mud_shot/quagsire_shadow:aqua_tail,mud_shot,stone_edge/aegislash_shield:aegislash_charge_psycho_cut,gyro_ball,shadow_ball",
+      "oppo_team": "scizor_shadow:fury_cutter,night_slash,trailblaze/dewgong:drill_run,ice_shard,icy_wind/corviknight:air_cutter,payback,sand_attack"
+    },
+    {
+      "time": 1797014013.061,
+      "set_key": "agtnb2JhdHRsZWxvZ3I5CxIEVXNlciIcbmw5NXhTV2duUlVuZjFxNG5BS1dES1lSTlh2MgwLEgZCYXR0bGUYgICI5YqDjQoM",
+      "idx": 0,
+      "result": "L",
+      "rating": 2000,
+      "note": "",
+      "team": "swampert:earthquake,hydro_cannon,mud_shot/quagsire_shadow:aqua_tail,mud_shot,stone_edge/aegislash_shield:aegislash_charge_psycho_cut,gyro_ball,shadow_ball",
+      "oppo_team": "aerodactyl_shadow:brutal_swing,dragon_breath,rock_slide/abomasnow_shadow:energy_ball,powder_snow,weather_ball_ice/corviknight_shadow:air_cutter,payback,sand_attack"
+    },
+    {
+      "time": 1797008306.718,
+      "set_key": "agtnb2JhdHRsZWxvZ3I5CxIEVXNlciIcTDhMeXVPNDNQeVpqNG9XNlZ3V3BhcDRkbU9uMQwLEgZCYXR0bGUYgICIhdPdkAoM",
+      "idx": 0,
+      "result": "L",
+      "rating": 0,
+      "note": "",
+      "team": "corviknight:air_cutter,payback,sand_attack/whiscash:mud_bomb,mud_shot,scald/ferrothorn:bullet_seed,power_whip,thunder",
+      "oppo_team": "quagsire_shadow:aqua_tail,mud_shot,stone_edge/corviknight:air_cutter,payback,sand_attack/diggersby:dig,fire_punch,mud_shot"
+    },
+    {
+      "time": 1797007775.406,
+      "set_key": "agtnb2JhdHRsZWxvZ3I5CxIEVXNlciIcVlJibWl2alpQMGdHTVBoN2tZZk9HZTNjcWg5MgwLEgZCYXR0bGUYgICIlbbajQoM",
+      "idx": 0,
+      "result": "L",
+      "rating": 0,
+      "note": "",
+      "team": "magcargo:heat_wave,incinerate,rock_tomb/kingambit:iron_head,kowtow_cleave,low_kick/abomasnow_shadow:energy_ball,leafage,weather_ball_ice",
+      "oppo_team": "camerupt:earth_power,incinerate,rock_tomb/lucario:aura_sphere,blaze_kick,force_palm/?:"
+    },
+    {
+      "time": 1797007775.406,
+      "set_key": "agtnb2JhdHRsZWxvZ3I5CxIEVXNlciIcVlJibWl2alpQMGdHTVBoN2tZZk9HZTNjcWg5MgwLEgZCYXR0bGUYgICIlbbajQoM",
+      "idx": 1,
+      "result": "L",
+      "rating": 0,
+      "note": "",
+      "team": "magcargo:heat_wave,incinerate,rock_tomb/kingambit:iron_head,kowtow_cleave,low_kick/abomasnow_shadow:energy_ball,leafage,weather_ball_ice",
+      "oppo_team": "swampert_shadow:earthquake,hydro_cannon,mud_shot/mawile_shadow:fairy_wind,iron_head,vice_grip/marowak_shadow:bone_club,mud_slap,rock_slide"
+    },
+    {
+      "time": 1797007775.406,
+      "set_key": "agtnb2JhdHRsZWxvZ3I5CxIEVXNlciIcVlJibWl2alpQMGdHTVBoN2tZZk9HZTNjcWg5MgwLEgZCYXR0bGUYgICIlbbajQoM",
+      "idx": 2,
+      "result": "L",
+      "rating": 0,
+      "note": "",
+      "team": "magcargo:heat_wave,incinerate,rock_tomb/kingambit:iron_head,kowtow_cleave,low_kick/abomasnow_shadow:energy_ball,leafage,weather_ball_ice",
+      "oppo_team": "magcargo:heat_wave,incinerate,rock_tomb/flygon_shadow:dragon_tail,sand_tomb,twister/empoleon:drill_peck,hydro_cannon,waterfall"
+    },
+    {
+      "time": 1797007775.406,
+      "set_key": "agtnb2JhdHRsZWxvZ3I5CxIEVXNlciIcVlJibWl2alpQMGdHTVBoN2tZZk9HZTNjcWg5MgwLEgZCYXR0bGUYgICIlbbajQoM",
+      "idx": 3,
+      "result": "W",
+      "rating": 0,
+      "note": "",
+      "team": "magcargo:heat_wave,incinerate,rock_tomb/kingambit:iron_head,kowtow_cleave,low_kick/abomasnow_shadow:energy_ball,leafage,weather_ball_ice",
+      "oppo_team": "cryogonal:ice_shard,night_slash,triple_axel/nidoqueen:earth_power,mud_slap,poison_fang/golem:earthquake,mud_slap,stone_edge"
+    },
+    {
+      "time": 1797007775.406,
+      "set_key": "agtnb2JhdHRsZWxvZ3I5CxIEVXNlciIcVlJibWl2alpQMGdHTVBoN2tZZk9HZTNjcWg5MgwLEgZCYXR0bGUYgICIlbbajQoM",
+      "idx": 4,
+      "result": "W",
+      "rating": 0,
+      "note": "",
+      "team": "magcargo:heat_wave,incinerate,rock_tomb/kingambit:iron_head,kowtow_cleave,low_kick/abomasnow_shadow:energy_ball,leafage,weather_ball_ice",
+      "oppo_team": "froslass:powder_snow,shadow_ball,triple_axel/walrein_shadow:earthquake,icicle_spear,powder_snow/pawniard:fury_cutter,iron_head,night_slash"
+    },
+    {
+      "time": 1797001155.383,
+      "set_key": "agtnb2JhdHRsZWxvZ3I5CxIEVXNlciIcVlJibWl2alpQMGdHTVBoN2tZZk9HZTNjcWg5MgwLEgZCYXR0bGUYgICI5enRiwkM",
+      "idx": 0,
+      "result": "L",
+      "rating": 0,
+      "note": "",
+      "team": "magcargo:heat_wave,incinerate,rock_tomb/kingambit:iron_head,kowtow_cleave,low_kick/abomasnow_shadow:energy_ball,leafage,weather_ball_ice",
+      "oppo_team": "swampert:earthquake,hydro_cannon,mud_shot/wormadam_trash:bug_buzz,iron_head,sucker_punch/?:"
+    },
+    {
+      "time": 1797001155.383,
+      "set_key": "agtnb2JhdHRsZWxvZ3I5CxIEVXNlciIcVlJibWl2alpQMGdHTVBoN2tZZk9HZTNjcWg5MgwLEgZCYXR0bGUYgICI5enRiwkM",
+      "idx": 1,
+      "result": "W",
+      "rating": 0,
+      "note": "",
+      "team": "magcargo:heat_wave,incinerate,rock_tomb/kingambit:iron_head,kowtow_cleave,low_kick/abomasnow_shadow:energy_ball,leafage,weather_ball_ice",
+      "oppo_team": "lucario:aura_sphere,blaze_kick,force_palm/whiscash:mud_bomb,mud_shot,scald/cradily:bullet_seed,grass_knot,rock_slide"
+    },
+    {
+      "time": 1796992261.299,
+      "set_key": "agtnb2JhdHRsZWxvZ3I5CxIEVXNlciIcSnJrSERvM1FFblRqQ2NTOFVHV3NMdGRpb1R2MgwLEgZCYXR0bGUYgICIhdPJgQoM",
+      "idx": 0,
+      "result": "L",
+      "rating": 0,
+      "note": "",
+      "team": "quagsire:aqua_tail,mud_shot,stone_edge/stunfisk_galarian:earthquake,mud_shot,rock_slide/corviknight:air_cutter,payback,sand_attack",
+      "oppo_team": "ferrothorn:bullet_seed,power_whip,thunder/lucario:aura_sphere,blaze_kick,force_palm/camerupt:earth_power,incinerate,rock_tomb"
+    }
+  ]
+}

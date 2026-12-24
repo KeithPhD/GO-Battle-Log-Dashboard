@@ -1,0 +1,15 @@
+{
+  "league": "master-mega",
+  "records": [
+    {
+      "time": 1796759139.973,
+      "set_key": "agtnb2JhdHRsZWxvZ3I5CxIEVXNlciIcdzhXalFyZHhldVdqcm1RS2thQ01JOGNyMkgzMgwLEgZCYXR0bGUYgICI5Y-7mQoM",
+      "idx": 0,
+      "result": "W",
+      "rating": 0,
+      "note": "",
+      "team": "metagross:earthquake,meteor_mash,shadow_claw/ursaluna:high_horsepower,ice_punch,scratch/kyogre_primal:avalanche,thunder,waterfall",
+      "oppo_team": "kyogre_primal:avalanche,thunder,waterfall/dialga:draco_meteor,dragon_breath,iron_head/mewtwo:psycho_cut,psystrike,shadow_ball"
+    }
+  ]
+}
